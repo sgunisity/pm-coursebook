@@ -12,7 +12,11 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Agent loop**: the cycle an AI agent repeats: think, call a tool, read the result, decide the next step. See [B1.3](../part-b/01-building-blocks/03-agents-tool-use-and-mcp.md).
 
+**AI fluency round**: an interview round that checks you understand models, RAG, agents and evals well enough to make product decisions with engineers. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
+
 **AI governance**: the internal roles, policies and checks a company uses to keep its AI safe, fair and legal as features change. See [B4.3](../part-b/04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md).
+
+**AI product sense interview**: a product design case where the answer may use AI, judged on how you handle uncertain output, failure and cost. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
 
 **AI-native**: a product designed around what AI makes possible, rather than an old product with an AI button added. See [B5.2](../part-b/05-strategy-and-business/02-ai-native-strategy-and-moats.md).
 
@@ -164,6 +168,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Drip pricing**: showing a low price first and adding fees step by step until checkout; named as a dark pattern in India's 2023 guidelines. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
 
+**Eight-beat AI answer**: this book's structure for AI product cases: clarify, user and job, AI fit, design and failure path, evals, metrics, risks and rollout, summary. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
+
 **Embedding**: a list of numbers that captures the meaning of a piece of text, so similar meanings sit close together. Used for meaning-based search. See [B1.2](../part-b/01-building-blocks/02-rag-giving-ai-your-knowledge.md).
 
 **Empathy (in product work)**: understanding a user's situation, feelings and goals from their point of view, well enough to predict what they'll do. See [A1.1](../part-a/01-understanding-users-user-sense/01-building-user-sense-and-empathy.md).
@@ -200,9 +206,13 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Five Whys**: asking "why?" about five times to dig from a symptom towards a root cause; credited to Toyota. See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
 
+**Flattening (retention curve)**: when a cohort's retention curve stops falling and levels off; the clearest single sign of product-market fit. See [A4.4](../part-a/04-strategy-and-vision/04-product-market-fit.md).
+
 **Fluff (strategy)**: impressive-sounding words that say nothing; one of Rumelt's four hallmarks of bad strategy. See [A4.2](../part-a/04-strategy-and-vision/02-good-strategy-vs-bad-strategy-the-kernel.md).
 
 **Follow-me-home**: watching a user do a real task in their own setting instead of asking them about it; a practice made well known by Intuit. See [A1.1](../part-a/01-understanding-users-user-sense/01-building-user-sense-and-empathy.md).
+
+**Four Fits**: Brian Balfour's growth framework: product-market, product-channel, channel-model and model-market fit must work together. See [A4.4](../part-a/04-strategy-and-vision/04-product-market-fit.md).
 
 **Four forces of progress**: push and pull that drive someone to switch products; anxiety and habit that hold them back (Moesta and Spiek). See [A1.3](../part-a/01-understanding-users-user-sense/03-personas-and-jobs-to-be-done.md).
 
@@ -370,6 +380,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Platform risk**: the danger that a company you depend on (a model provider, an app store) changes terms, prices, or competes with you. See [B5.2](../part-b/05-strategy-and-business/02-ai-native-strategy-and-moats.md).
 
+**PMF collapse**: when a product that had product-market fit loses it, usually because a new technology resets what customers expect. See [A4.4](../part-a/04-strategy-and-vision/04-product-market-fit.md).
+
 **Point-of-view (POV) statement**: a design-thinking format for a problem: user + need + insight. See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
 
 **Positioning**: the context you put a product in so the right customers see why it is the best choice for them. See [A3.3](../part-a/03-market-research/03-positioning.md).
@@ -406,6 +418,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Product Vision Board**: Roman Pichler's one-page canvas: vision, target group, needs, product and business goals. See [A4.1](../part-a/04-strategy-and-vision/01-vision-and-mission.md).
 
+**Product-market fit (PMF)**: being in a good market with a product that satisfies it, shown by a segment of users who stay, pay and recommend it. See [A4.4](../part-a/04-strategy-and-vision/04-product-market-fit.md).
+
 **Program**: a group of related projects managed together to achieve a benefit none could achieve alone. See [A0.3](../part-a/00-the-pm-role/03-product-vs-project-vs-program-management-types-o.md).
 
 **Project**: a temporary piece of work with a start, an end and a defined result. See [A0.3](../part-a/00-the-pm-role/03-product-vs-project-vs-program-management-types-o.md).
@@ -421,6 +435,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Proximate objective**: a near-term target clear and close enough that the team can actually achieve it. See [A4.2](../part-a/04-strategy-and-vision/02-good-strategy-vs-bad-strategy-the-kernel.md).
 
 **Proxy metric**: a number tracked because the real thing (like happiness) is hard to measure directly. See [A8.1](../part-a/08-product-metrics/01-metric-basics-leading-lagging-input-output-vanit.md).
+
+**Pull vs push**: pull: customers come and stay on their own; push: you need discounts, ads or sales effort to keep them. See [A4.4](../part-a/04-strategy-and-vision/04-product-market-fit.md).
 
 **RAG (retrieval-augmented generation)**: finding relevant text from your own documents and adding it to the prompt so the model can answer from it. See [B1.2](../part-b/01-building-blocks/02-rag-giving-ai-your-knowledge.md).
 
@@ -456,6 +472,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Screener**: a short questionnaire used to recruit the right research participants. See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
 
+**Sean Ellis test (40% test)**: a survey asking how users would feel if they could no longer use a product; 40%+ "very disappointed" is the common benchmark for fit. See [A4.4](../part-a/04-strategy-and-vision/04-product-market-fit.md).
+
 **Service blueprint**: a journey map extended to show the staff, processes and systems behind each step. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
 
 **SFT (supervised fine-tuning)**: fine-tuning with input and ideal-output pairs. See [B1.4](../part-b/01-building-blocks/04-prompting-vs-rag-vs-fine-tuning-how-to-decide.md).
@@ -467,6 +485,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **SOM (serviceable obtainable market)**: the part of the SAM you can realistically win in the next few years. See [A3.1](../part-a/03-market-research/01-market-sizing-tam-sam-som.md).
 
 **Span**: one step inside a trace, such as a single model call or tool call. See [B3.2](../part-b/03-quality/02-ai-product-metrics-and-production-monitoring.md).
+
+**STAR method**: a shape for behavioural interview answers: situation, task, action, result. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
 
 **Status quo (competitor)**: the customer carrying on with what they do today; often the alternative that wins most deals. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
 
@@ -495,6 +515,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **System prompt**: standing instructions a product team writes for an AI model, applied to every conversation. See [B1.1](../part-b/01-building-blocks/01-prompt-engineering-for-pms.md).
 
 **Table stakes**: features every option must have just to be considered; missing them loses deals, having them doesn't win them. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
+
+**Take-home (interview)**: an assignment done outside the interview, such as a short PRD or a prototype link. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
 
 **TAM (total addressable market)**: everyone who could ever pay for this kind of product, if you had no limits. See [A3.1](../part-a/03-market-research/01-market-sizing-tam-sam-som.md).
 

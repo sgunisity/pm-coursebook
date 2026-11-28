@@ -1,6 +1,6 @@
 {
   "status": "building",
-  "next_track": "B",
+  "next_track": "A",
   "chapters": [
     {
       "id": "A0.1",
@@ -188,9 +188,9 @@
       "section": "A4 Strategy and Vision",
       "title": "Product-market fit",
       "path": "docs/part-a/04-strategy-and-vision/04-product-market-fit.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-11-29",
+      "summary": "Product-market fit: Andreessen's good market + satisfying product; pull vs push; fit per segment; flattening retention curves, Sean Ellis 40% survey, money/efficiency signals; First Round levels and 4Ps; Superhuman engine; subsidised fit; PMF collapse (Chegg); Meesho case."
     },
     {
       "id": "A5.1",
@@ -718,9 +718,9 @@
       "section": "B6 The AI PM Role",
       "title": "AI PM interviews",
       "path": "docs/part-b/06-the-ai-pm-role/02-ai-pm-interviews.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-11-29",
+      "summary": "AI PM interviews: rounds (AI product sense, fluency, evals/metrics, strategy, vibe-coding prototyping, behavioural); eight-beat AI answer; failure paths, eval thresholds, cost per successful task; AI-in-interview rules (Anthropic, Meta); India hiring shifts; refund-assistant worked example."
     },
     {
       "id": "B7.1",
@@ -734,11 +734,6 @@
     }
   ],
   "runs": [
-    {
-      "date": "2026-11-18",
-      "mode": "DAILY",
-      "did": "Added B2.2 and A2.2"
-    },
     {
       "date": "2026-11-19",
       "mode": "DAILY",
@@ -783,6 +778,11 @@
       "date": "2026-11-28",
       "mode": "DAILY",
       "did": "Added A4.3 and B6.1"
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "DAILY",
+      "did": "Added B6.2 and A4.4"
     }
   ]
 }

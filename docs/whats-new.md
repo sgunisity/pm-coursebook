@@ -4,6 +4,12 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 29 Nov 2026 — Two new chapters: AI PM interviews, and product-market fit
+
+- **[B6.2 AI PM interviews](part-b/06-the-ai-pm-role/02-ai-pm-interviews.md):** the rounds you'll meet (AI product sense, AI fluency, evals and metrics, AI strategy, vibe-coding prototypes, behavioural), the eight-beat AI answer, designing failure paths, eval thresholds and cost per successful task, rules on using AI during interviews, and India-specific hiring shifts, with a food-delivery refund-assistant worked example and the Meta/Anthropic and Indian PM hiring cases.
+- **[A4.4 Product-market fit](part-a/04-strategy-and-vision/04-product-market-fit.md):** Andreessen's definition, pull vs push, fit per segment, flattening retention curves, the Sean Ellis 40% survey, money and efficiency signals, First Round's levels and 4Ps, Superhuman's PMF engine, subsidised fit and PMF collapse, with an invoicing-app worked example and the Chegg and Meesho cases.
+- 11 new glossary terms, two new templates (product-market fit check, AI PM interview answer sheet) and new reading-list entries.
+
 ## 28 Nov 2026 — Two new chapters: OKRs and goal setting, and AI PM careers and teams
 
 - **[A4.3 OKRs and goal setting](part-a/04-strategy-and-vision/03-okrs-and-goal-setting.md):** objectives vs outcome key results vs initiatives, committed vs aspirational OKRs, health metrics and backstops, two-way goal setting, the weekly check-in and grading cycle, why OKRs shouldn't drive bonuses, and OKRs for AI features, with a bill-payments AutoPay worked example and the Blinkit dark-store target and Microsoft Viva Goals cases.

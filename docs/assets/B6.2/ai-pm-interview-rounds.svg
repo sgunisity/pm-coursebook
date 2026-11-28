@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" font-family="Inter, Arial, sans-serif">
+  <rect width="640" height="520" fill="#ffffff"/>
+  <text x="320" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">The AI PM interview loop: classic skill + AI twist</text>
+  <g font-size="12" fill="#374151">
+    <rect x="30" y="55" width="280" height="130" rx="10" fill="#F3F4F6" stroke="#9CA3AF"/>
+    <text x="48" y="80" font-size="14" font-weight="700" fill="#111827">AI product sense</text>
+    <text x="48" y="104">Classic: user, problem, solution</text>
+    <text x="48" y="128" font-weight="700" fill="#4F46E5">AI twist: is AI the right tool?</text>
+    <text x="48" y="146" fill="#4F46E5">What does the user see when</text>
+    <text x="48" y="164" fill="#4F46E5">it is wrong?</text>
+
+    <rect x="330" y="55" width="280" height="130" rx="10" fill="#F3F4F6" stroke="#9CA3AF"/>
+    <text x="348" y="80" font-size="14" font-weight="700" fill="#111827">AI fluency</text>
+    <text x="348" y="104">Classic: technical trade-offs</text>
+    <text x="348" y="128" font-weight="700" fill="#4F46E5">AI twist: explain RAG, agents,</text>
+    <text x="348" y="146" fill="#4F46E5">hallucination simply, then name</text>
+    <text x="348" y="164" fill="#4F46E5">the decision each one drives</text>
+
+    <rect x="30" y="200" width="280" height="130" rx="10" fill="#F3F4F6" stroke="#9CA3AF"/>
+    <text x="48" y="225" font-size="14" font-weight="700" fill="#111827">Evals and metrics</text>
+    <text x="48" y="249">Classic: success metric + guardrail</text>
+    <text x="48" y="273" font-weight="700" fill="#4F46E5">AI twist: eval set, grader,</text>
+    <text x="48" y="291" fill="#4F46E5">pass threshold, cost per</text>
+    <text x="48" y="309" fill="#4F46E5">successful task</text>
+
+    <rect x="330" y="200" width="280" height="130" rx="10" fill="#F3F4F6" stroke="#9CA3AF"/>
+    <text x="348" y="225" font-size="14" font-weight="700" fill="#111827">Prototyping (vibe coding)</text>
+    <text x="348" y="249">Classic: wireframe or PRD</text>
+    <text x="348" y="273" font-weight="700" fill="#4F46E5">AI twist: build a working demo,</text>
+    <text x="348" y="291" fill="#4F46E5">test bad inputs, critique</text>
+    <text x="348" y="309" fill="#4F46E5">your own output</text>
+
+    <rect x="30" y="345" width="280" height="130" rx="10" fill="#F3F4F6" stroke="#9CA3AF"/>
+    <text x="48" y="370" font-size="14" font-weight="700" fill="#111827">AI strategy</text>
+    <text x="48" y="394">Classic: market, moat, pricing</text>
+    <text x="48" y="418" font-weight="700" fill="#4F46E5">AI twist: build vs buy model,</text>
+    <text x="48" y="436" fill="#4F46E5">survive the next model release,</text>
+    <text x="48" y="454" fill="#4F46E5">margin per use</text>
+
+    <rect x="330" y="345" width="280" height="130" rx="10" fill="#F3F4F6" stroke="#9CA3AF"/>
+    <text x="348" y="370" font-size="14" font-weight="700" fill="#111827">Behavioural</text>
+    <text x="348" y="394">Classic: STAR stories</text>
+    <text x="348" y="418" font-weight="700" fill="#4F46E5">AI twist: an AI feature that</text>
+    <text x="348" y="436" fill="#4F46E5">failed, a quality bar you held,</text>
+    <text x="348" y="454" fill="#4F46E5">how you check AI output</text>
+  </g>
+  <text x="320" y="505" text-anchor="middle" font-size="12" fill="#6B7280">Grey: what any PM interview tests. Purple: what AI PM interviewers listen for on top.</text>
+</svg>

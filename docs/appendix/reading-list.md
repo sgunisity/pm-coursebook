@@ -324,3 +324,21 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [Lenny's Podcast: Tomer Cohen on LinkedIn's "full stack builders"](https://www.lennysnewsletter.com/p/why-linkedin-is-replacing-pms) (December 2025): why LinkedIn replaced its APM programme.
 - [Elevation Capital: Scaling AI across product teams, lessons from Razorpay](https://elevationcapital.com/scaling-ai-across-product-teams-lessons-from-razorpay) (2025): an Indian case study of an AI rollout.
 - [METR: AI and experienced developers](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) (2025) and its [2026 update](https://metr.org/blog/2026-02-24-uplift-update/): perceived vs measured productivity.
+
+## Added with B6.2 AI PM interviews
+
+- [IGotAnOffer: AI product sense interview](https://igotanoffer.com/en/advice/ai-product-sense-interview): formats, reported questions and answer structures (a coaching company's guide).
+- [Aakash Gupta: The vibe coding interview](https://www.news.aakashg.com/p/vibe-coding-interview) (July 2025): prototyping round formats for PMs.
+- [Anthropic: Guidance on candidates' AI usage](https://www.anthropic.com/candidate-ai-guidance) (2025): one company's rules on AI in hiring.
+- [Lenny's Podcast: Becoming an AI PM, with Aman Khan](https://www.lennysnewsletter.com/p/becoming-an-ai-pm-aman-khan) (November 2024): types of AI PM and the skills that matter.
+- [Lenny's Newsletter: How to use AI in your next job interview](https://www.lennysnewsletter.com/p/how-to-use-ai-in-your-next-job-interview) (February 2026): Noam Segal on preparing with AI.
+- [Lenny's Newsletter: State of the product job market in early 2026](https://lennysnewsletter.com/p/state-of-the-product-job-market-in-ee9): PM and AI role openings data.
+
+## Added with A4.4 Product-market fit
+
+- [Marc Andreessen: The only thing that matters](https://web.stanford.edu/class/ee204/ProductMarketFit.html) (2007): the essay that popularised product-market fit.
+- [Rahul Vohra: How Superhuman built an engine to find product-market fit](https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit) (2018): the Ellis survey turned into a roadmap process.
+- [First Round: Levels of PMF](https://pmf.firstround.com/levels): four levels, three dimensions and the 4Ps.
+- [Brian Balfour: The Four Fits](https://blog.brianbalfour.com/p/the-four-fits-a-growth-framework) (2025): product, channel, model and market fit for the AI era.
+- [Reforge Unsolicited Feedback: Product-market fit collapse](https://www.reforge.com/podcast/unsolicited-feedback/product-market-fit-collapse) (January 2025): how AI can undo fit.
+- [a16z: The Cinderella "glass slipper" effect](https://a16z.com/the-cinderella-glass-slipper-effect-retention-rules-in-the-ai-era/) (December 2025): retention of early AI cohorts.

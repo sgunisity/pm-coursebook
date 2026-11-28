@@ -631,3 +631,38 @@ Trial (2 weeks): time before | time with AI incl. checking | errors caught
 Approved tool used? Personal data removed? yes / no
 Keep / drop, and what I'll do with the saved time:
 ```
+
+## Product-market fit check
+
+Use this to judge fit for one segment and plan the next quarter. See [A4.4](../part-a/04-strategy-and-vision/04-product-market-fit.md).
+
+```text
+Segment (specific: who, context, job):
+Who we surveyed (recent active users, how defined) · responses:
+Ellis score: very disappointed % overall | by segment:
+Main benefit, in fans' words:
+What holds back "somewhat disappointed" users:
+Retention: natural frequency · month-3 / month-6 by segment · does it flatten?
+Money signal (NRR, payback, contribution margin):
+Without discounts/ads, would usage hold? evidence:
+Lever to change next (persona / problem / promise / product):
+Roadmap split: 50% double down on ______ | 50% fix ______
+Target score and re-survey date:
+What could cause PMF collapse here:
+```
+
+## AI PM interview answer sheet
+
+Use this to practise AI product cases. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
+
+```text
+1 Clarify: goal · platform · constraints (privacy, cost)
+2 User + job (one each) · top pain point:
+3 AI fit: fuzzy task? cost of a wrong answer? easy for user to check?
+  Parts I would NOT use AI for:
+4 Pattern (chat / copilot / agent / ambient) · happy path · unsure path · wrong path
+5 Evals: # cases · tricky cases · grader · launch bar (hard bar on worst error)
+6 Metrics: primary (task success) · inputs · guardrails · cost per successful task
+7 Risks (wrong info, injection, privacy, bias) · rollout stages · human fallback
+8 Two-sentence summary:
+```
