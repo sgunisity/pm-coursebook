@@ -342,3 +342,18 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [Brian Balfour: The Four Fits](https://blog.brianbalfour.com/p/the-four-fits-a-growth-framework) (2025): product, channel, model and market fit for the AI era.
 - [Reforge Unsolicited Feedback: Product-market fit collapse](https://www.reforge.com/podcast/unsolicited-feedback/product-market-fit-collapse) (January 2025): how AI can undo fit.
 - [a16z: The Cinderella "glass slipper" effect](https://a16z.com/the-cinderella-glass-slipper-effect-retention-rules-in-the-ai-era/) (December 2025): retention of early AI cohorts.
+
+## Added with A5.1 Outcome-based roadmaps: Now/Next/Later
+
+- [Janna Bastow: Why I invented the Now-Next-Later roadmap](https://www.prodpad.com/blog/invented-now-next-later-roadmap/) (ProdPad): origin and rules of the format.
+- [ProdPad: The birth of the modern roadmap](https://www.prodpad.com/blog/the-birth-of-the-modern-roadmap/): how roadmaps moved from timelines to horizons.
+- [Marty Cagan: Team Objectives – Commitments](https://svpg.com/team-objectives-commitments) (SVPG, 2020): when to make high-integrity commitments.
+- [Product Thinking podcast: Mapping Out Now, Next, and Later with Janna Bastow](https://melissaperri.substack.com/p/mapping-out-now-next-and-later-with-332): Melissa Perri's episode with the format's creator.
+- [GitHub public roadmap](https://github.com/github/roadmap): a real public roadmap to browse.
+
+## Added with B7.1 Living research tracker
+
+- [Stanford AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report) (April 2026): annual overview of AI progress, adoption and policy.
+- [METR: Task-completion time horizons](https://metr.org/time-horizons/): independent tracker of how long a task AI agents can handle.
+- [METR: Changing our developer productivity experiment design](https://metr.org/blog/2026-02-24-uplift-update/) (February 2026): why measuring AI's effect on work is getting harder.
+- [Anthropic Economic Index: Cadences](https://www.anthropic.com/research/economic-index-june-2026-report) (June 2026): how AI use varies across the day, week and year.

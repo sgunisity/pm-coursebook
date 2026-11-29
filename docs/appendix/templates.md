@@ -666,3 +666,33 @@ Use this to practise AI product cases. See [B6.2](../part-b/06-the-ai-pm-role/02
 7 Risks (wrong info, injection, privacy, bias) · rollout stages · human fallback
 8 Two-sentence summary:
 ```
+
+## Now / Next / Later roadmap card
+
+Use one card per problem on an outcome-based roadmap. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
+
+```text
+Horizon: Now / Next / Later        Theme:
+Problem (who struggles with what):
+Outcome (metric: from → to, by when):
+Objective / OKR it serves:
+Current bets (Now/Next only):
+Confidence: high / medium / low     Why:
+Real deadline? (what happens if it slips 2 weeks):
+Changelog (date · what moved · why):
+```
+
+## Research filter card
+
+Use before a research finding shapes a product decision. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
+
+```text
+Item (title · date · link):
+1 What exactly was tested (models, tasks, people, when):
+2 How measured (behaviour / self-report / benchmark):
+3 Who did it · any stake:
+4 How solid (peer-reviewed / preprint / survey / law) · interval:
+5 What I'd change if true (model / guardrail / metric / roadmap / nothing):
+Test in our product (pass/fail threshold):
+Re-check date:
+```

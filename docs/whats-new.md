@@ -4,6 +4,12 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 30 Nov 2026 — Two new chapters: outcome-based roadmaps, and the living research tracker
+
+- **[A5.1 Outcome-based roadmaps: Now/Next/Later](part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md):** why feature-and-date roadmaps break, Janna Bastow's Now/Next/Later format, problem and outcome cards instead of features, themes and the five roadmap components from *Product Roadmaps Relaunched*, Cagan's high-integrity commitments for real deadlines, B2B sales pressure, public roadmaps and roadmap theatre, with a bus-ticketing worked example and the Apple Siri and Ola Roadster X cases.
+- **[B7.1 Living research tracker](part-b/07-living-research-tracker/01-living-research-tracker.md):** a weekly-refreshed page of AI research, surveys and rules that matter to PMs (agent time horizons, the AI Index 2026, developer-productivity measurement, AI usage patterns, prompt-injection preprints, the EU Digital Omnibus and the New Delhi Declaration), plus an evidence ladder and a five-question filter for judging any study. Part B is now complete.
+- 12 new glossary terms, two new templates (Now/Next/Later roadmap card, research filter card) and new reading-list entries.
+
 ## 29 Nov 2026 — Two new chapters: AI PM interviews, and product-market fit
 
 - **[B6.2 AI PM interviews](part-b/06-the-ai-pm-role/02-ai-pm-interviews.md):** the rounds you'll meet (AI product sense, AI fluency, evals and metrics, AI strategy, vibe-coding prototypes, behavioural), the eight-beat AI answer, designing failure paths, eval thresholds and cost per successful task, rules on using AI during interviews, and India-specific hiring shifts, with a food-delivery refund-assistant worked example and the Meta/Anthropic and Indian PM hiring cases.

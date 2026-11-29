@@ -1,6 +1,6 @@
 {
   "status": "building",
-  "next_track": "A",
+  "next_track": "B",
   "chapters": [
     {
       "id": "A0.1",
@@ -198,9 +198,9 @@
       "section": "A5 Roadmaps and Prioritisation",
       "title": "Outcome-based roadmaps: Now/Next/Later",
       "path": "docs/part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-11-30",
+      "summary": "Outcome-based roadmaps: roadmap vs release plan vs backlog; why timelines break; Now/Next/Later (Bastow) with detail and confidence fading; problem/outcome cards not features; themes and Lombardo's five components; Cagan's high-integrity commitments for real deadlines; audiences, B2B sales promises, public roadmaps, roadmap theatre, AI speed trap; bus-ticketing worked example; Apple Siri and Ola Roadster X cases."
     },
     {
       "id": "A5.2",
@@ -728,17 +728,12 @@
       "section": "B7 Living Research Tracker",
       "title": "Living research tracker",
       "path": "docs/part-b/07-living-research-tracker/01-living-research-tracker.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-11-30",
+      "summary": "Living research tracker (refreshed weekly): evidence ladder, benchmarks and saturation, self-report vs measured, preprints, five-question research filter; items on METR time horizons and uplift, AI Index 2026, Anthropic Economic Index, Atlassian State of Product, prompt-injection preprints, EU Digital Omnibus, New Delhi Declaration; email-agent injection worked example."
     }
   ],
   "runs": [
-    {
-      "date": "2026-11-19",
-      "mode": "DAILY",
-      "did": "Added A2.3 and B2.3"
-    },
     {
       "date": "2026-11-21",
       "mode": "DAILY",
@@ -783,6 +778,11 @@
       "date": "2026-11-29",
       "mode": "DAILY",
       "did": "Added B6.2 and A4.4"
+    },
+    {
+      "date": "2026-11-30",
+      "mode": "DAILY",
+      "did": "Added A5.1 and B7.1"
     }
   ]
 }

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="Inter, Arial, sans-serif">
+  <rect width="720" height="480" fill="#ffffff"/>
+  <text x="360" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">Outcome roadmap: Now / Next / Later</text>
+  <text x="360" y="48" text-anchor="middle" font-size="11" fill="#6B7280">Detail and confidence fade from left to right</text>
+  <!-- column headers -->
+  <g font-size="13" font-weight="700">
+    <rect x="130" y="62" width="186" height="30" rx="6" fill="#4F46E5"/>
+    <text x="223" y="82" text-anchor="middle" fill="#ffffff">NOW · ~6 weeks</text>
+    <rect x="326" y="62" width="186" height="30" rx="6" fill="#EEF2FF" stroke="#4F46E5"/>
+    <text x="419" y="82" text-anchor="middle" fill="#4F46E5">NEXT · 1–3 months</text>
+    <rect x="522" y="62" width="186" height="30" rx="6" fill="#F3F4F6" stroke="#9CA3AF"/>
+    <text x="615" y="82" text-anchor="middle" fill="#374151">LATER · 3–12 months</text>
+  </g>
+  <!-- theme labels -->
+  <g font-size="12" font-weight="700" fill="#111827">
+    <rect x="12" y="104" width="108" height="150" rx="6" fill="#F9FAFB" stroke="#D1D5DB"/>
+    <text x="66" y="172" text-anchor="middle">Theme:</text>
+    <text x="66" y="190" text-anchor="middle">Refund trust</text>
+    <rect x="12" y="266" width="108" height="150" rx="6" fill="#F9FAFB" stroke="#D1D5DB"/>
+    <text x="66" y="334" text-anchor="middle">Theme:</text>
+    <text x="66" y="352" text-anchor="middle">Second trip</text>
+  </g>
+  <!-- row 1 cards -->
+  <g font-size="11" fill="#374151">
+    <rect x="130" y="104" width="186" height="150" rx="8" fill="#ffffff" stroke="#4F46E5" stroke-width="2"/>
+    <text x="142" y="124" font-weight="700" fill="#111827">Refund status is invisible</text>
+    <text x="142" y="144">Contacts: 45k → 27k a month</text>
+    <text x="142" y="164">Bet: status page + SMS</text>
+    <text x="142" y="184">Objective: O2 support cost</text>
+    <rect x="142" y="222" width="92" height="20" rx="10" fill="#EEF2FF"/>
+    <text x="188" y="236" text-anchor="middle" font-weight="700" fill="#4F46E5">High confidence</text>
+
+    <rect x="326" y="104" width="186" height="150" rx="8" fill="#ffffff" stroke="#9CA3AF"/>
+    <text x="338" y="124" font-weight="700" fill="#111827">Refunds are slow</text>
+    <text x="338" y="144">Median refund: 6 days → 1</text>
+    <text x="338" y="164">Options: instant UPI refund</text>
+    <rect x="338" y="178" width="162" height="34" rx="6" fill="#ffffff" stroke="#4F46E5" stroke-dasharray="5 3"/>
+    <text x="419" y="192" text-anchor="middle" font-weight="700" fill="#4F46E5">Commitment: live by 8 Mar</text>
+    <text x="419" y="206" text-anchor="middle" font-size="10" fill="#6B7280">(real partner + festival date)</text>
+    <rect x="338" y="222" width="104" height="20" rx="10" fill="#F3F4F6"/>
+    <text x="390" y="236" text-anchor="middle">Medium confidence</text>
+
+    <rect x="522" y="104" width="186" height="150" rx="8" fill="#ffffff" stroke="#D1D5DB"/>
+    <text x="534" y="124" font-weight="700" fill="#111827">Overall support volume</text>
+    <text x="534" y="144" fill="#6B7280">Problem only.</text>
+    <text x="534" y="164" fill="#6B7280">Discovery: top 5 reasons</text>
+    <text x="534" y="180" fill="#6B7280">people call?</text>
+    <rect x="534" y="222" width="92" height="20" rx="10" fill="#F3F4F6"/>
+    <text x="580" y="236" text-anchor="middle">Low confidence</text>
+  </g>
+  <!-- row 2 cards -->
+  <g font-size="11" fill="#374151">
+    <rect x="130" y="266" width="186" height="150" rx="8" fill="#ffffff" stroke="#4F46E5" stroke-width="2"/>
+    <text x="142" y="286" font-weight="700" fill="#111827">New users don't rebook</text>
+    <text x="142" y="306">Outcome: 90-day repeat</text>
+    <text x="142" y="322">22% → 25%</text>
+    <text x="142" y="342">Bets: saved passengers,</text>
+    <text x="142" y="358">"book return trip" prompt</text>
+    <rect x="142" y="384" width="104" height="20" rx="10" fill="#F3F4F6"/>
+    <text x="194" y="398" text-anchor="middle">Medium confidence</text>
+
+    <rect x="326" y="266" width="186" height="150" rx="8" fill="#ffffff" stroke="#9CA3AF"/>
+    <text x="338" y="286" font-weight="700" fill="#111827">Repeat rate, step two</text>
+    <text x="338" y="306">Outcome: 25% → 28%</text>
+    <text x="338" y="326">Options: festival route</text>
+    <text x="338" y="342">reminders, offer test</text>
+    <rect x="338" y="384" width="80" height="20" rx="10" fill="#F3F4F6"/>
+    <text x="378" y="398" text-anchor="middle">Low–medium</text>
+
+    <rect x="522" y="266" width="186" height="150" rx="8" fill="#ffffff" stroke="#D1D5DB"/>
+    <text x="534" y="286" font-weight="700" fill="#111827">Is my bus late?</text>
+    <text x="534" y="306" fill="#6B7280">Problem only.</text>
+    <text x="534" y="326" fill="#6B7280">Needs operator GPS data</text>
+    <rect x="534" y="384" width="92" height="20" rx="10" fill="#F3F4F6"/>
+    <text x="580" y="398" text-anchor="middle">Low confidence</text>
+  </g>
+  <!-- disclaimer -->
+  <rect x="12" y="430" width="696" height="36" rx="6" fill="#F9FAFB" stroke="#D1D5DB"/>
+  <text x="360" y="453" text-anchor="middle" font-size="11" fill="#374151">Disclaimer: this roadmap shows current priorities and will change as we learn. Changelog below.</text>
+</svg>

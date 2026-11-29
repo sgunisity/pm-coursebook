@@ -58,6 +58,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Beachhead market**: the first small, specific group of customers a product aims to win completely. See [A3.1](../part-a/03-market-research/01-market-sizing-tam-sam-som.md).
 
+**Benchmark (AI)**: a fixed set of test tasks used to compare AI models; useful for shortlisting, not for deciding what ships. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
+
+**Benchmark saturation**: when top models score near 100% on a benchmark, so it can no longer tell them apart. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
+
 **Best-fit customer**: the group of customers who care most about your product's value and buy fastest. See [A3.3](../part-a/03-market-research/03-positioning.md).
 
 **BHAG (Big Hairy Audacious Goal)**: a bold, clear, long-range goal with a finish line that unites a company's effort (Collins and Porras). See [A4.1](../part-a/04-strategy-and-vision/01-vision-and-mission.md).
@@ -250,6 +254,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Heavy tail (power users)**: the small share of users who consume a large share of usage, and of AI cost. See [B5.1](../part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md).
 
+**High-integrity commitment**: Marty Cagan's term for a rare delivery date a team promises only after enough discovery to be confident, and then keeps. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
+
 **High-risk AI system**: under the EU AI Act, an AI use that can seriously affect safety or rights, such as hiring, credit or education. See [B4.3](../part-b/04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md).
 
 **How Might We (HMW)**: a question that turns a problem into an open invitation for ideas, e.g. "How might we help first-time sellers finish their listing?" See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
@@ -342,6 +348,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **North Star metric**: the one number that best captures the value customers get from your product. See [A8.2](../part-a/08-product-metrics/02-north-star-metric-and-metric-trees.md).
 
+**Now / Next / Later roadmap**: a roadmap with three time horizons instead of dates: being worked on, coming soon, further out; detail and confidence fade left to right. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
+
 **NRR (net revenue retention)**: this year's revenue from last year's customers ÷ their revenue last year; above 100% means existing customers grew. See [A8.5](../part-a/08-product-metrics/05-funnels-cohorts-and-retention-curves.md).
 
 **OKR (Objectives and Key Results)**: a goal-setting method pairing a qualitative objective with 2–4 measurable key results, usually set quarterly. See [A4.3](../part-a/04-strategy-and-vision/03-okrs-and-goal-setting.md).
@@ -360,6 +368,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Outcome-based pricing**: charging only when the product achieves a defined result, such as a support ticket resolved. See [B5.1](../part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md).
 
+**Outcome-based roadmap**: a roadmap whose items are problems to solve and results to achieve, not features with dates. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
+
 **Over-refusal**: when an AI refuses or waters down a reasonable request; a real cost to users, not a safe default. See [B4.2](../part-b/04-data-safety-and-law/02-responsible-ai-safety-and-guardrails.md).
 
 **Pain point**: a moment where a user is confused, slowed down, worried or annoyed. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
@@ -369,6 +379,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Payback period**: how long a customer's profit takes to repay the cost of acquiring them. See [A8.4](../part-a/08-product-metrics/04-lean-analytics-one-metric-that-matters-and-stage.md).
 
 **Peak–end rule**: people judge an experience mostly by its most intense moment and its ending. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
+
+**Peer review**: independent experts check a paper before a journal or conference publishes it. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
 
 **Penetration**: the share of possible customers who actually use a kind of product. See [A3.1](../part-a/03-market-research/01-market-sizing-tam-sam-som.md).
 
@@ -391,6 +403,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Positioning statement**: a short internal sentence naming the target customer, need, category, key value, main alternative and key difference. See [A3.3](../part-a/03-market-research/03-positioning.md).
 
 **Power (7 Powers)**: Hamilton Helmer's term for a moat: a benefit to you plus a barrier that stops rivals getting it. See [B5.2](../part-b/05-strategy-and-business/02-ai-native-strategy-and-moats.md).
+
+**Preprint**: a research paper shared publicly (often on arXiv) before formal peer review; fast and useful, but not yet checked. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
 
 **Pretotyping**: Alberto Savoia's term for faking a product cheaply to test whether people will really use it, before building a prototype. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
 
@@ -458,6 +472,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **RLHF (reinforcement learning from human feedback)**: training a model towards answers that people ranked as better. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
 
+**Roadmap disclaimer**: a plain note on a roadmap that it shows current priorities and will change; a primary component in *Product Roadmaps Relaunched*. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
+
 **Root cause**: the underlying reason a problem happens, as opposed to its visible symptom. See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
 
 **Rule of Two (agents)**: Meta's guideline that an agent session should have at most two of: untrusted input, sensitive data access, and the ability to act externally. See [B1.3](../part-b/01-building-blocks/03-agents-tool-use-and-mcp.md).
@@ -522,7 +538,13 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Temperature**: a setting that controls how varied an AI model's answers are; low is predictable, high is creative. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
 
+**Theme (roadmap)**: a named group of related customer problems, such as "refund trust"; themes sit on the roadmap and features sit under them. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
+
+**Time horizon (AI agents)**: METR's measure of the length of task, in skilled-human time, that an AI agent completes about half the time. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
+
 **Time to first token (TTFT)**: seconds from sending a request to an AI model until the first word of the reply arrives. See [B0.3](../part-b/00-foundations/03-choosing-models-capability-cost-latency-open-vs.md).
+
+**Timeline roadmap**: the classic roadmap of features placed on a calendar; tidy-looking but built on guesses. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
 
 **Token**: a small chunk of text that AI models read and write; providers usually charge per token. See [B0.1](../part-b/00-foundations/01-what-makes-ai-products-different.md).
 
@@ -559,6 +581,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Vanity metric**: a number that looks good but doesn't help you make a decision (e.g. total downloads ever). See [A8.1](../part-a/08-product-metrics/01-metric-basics-leading-lagging-input-output-vanit.md).
 
 **Vector database**: a store built to quickly find the chunks whose embeddings are closest to a question's embedding. See [B1.2](../part-b/01-building-blocks/02-rag-giving-ai-your-knowledge.md).
+
+**Vendor survey**: a survey run by a company that sells products in the area; directional, but the publisher has a stake. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
 
 **Verification cost**: the time and skill a person needs to check whether an AI output is right. See [B2.1](../part-b/02-discovery-and-design/01-finding-ai-opportunities-and-when-not-to-use-ai.md).
 

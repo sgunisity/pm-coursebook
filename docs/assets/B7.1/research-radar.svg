@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" font-family="Inter, Arial, sans-serif">
+  <rect width="640" height="500" fill="#ffffff"/>
+  <text x="320" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">Research radar: what to act on</text>
+  <!-- quadrants -->
+  <rect x="90" y="50" width="260" height="190" fill="#F9FAFB" stroke="#D1D5DB"/>
+  <rect x="350" y="50" width="260" height="190" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <rect x="90" y="240" width="260" height="190" fill="#ffffff" stroke="#D1D5DB"/>
+  <rect x="350" y="240" width="260" height="190" fill="#F9FAFB" stroke="#D1D5DB"/>
+  <g font-size="12" font-weight="700">
+    <text x="100" y="70" fill="#6B7280">WATCH</text>
+    <text x="600" y="70" text-anchor="end" fill="#4F46E5">ACT NOW</text>
+    <text x="100" y="260" fill="#6B7280">IGNORE (for now)</text>
+    <text x="600" y="260" text-anchor="end" fill="#6B7280">TEST IN YOUR PRODUCT</text>
+  </g>
+  <g font-size="11" fill="#374151">
+    <circle cx="140" cy="110" r="6" fill="#9CA3AF"/><text x="152" y="114">AI Index: adoption at 88%</text>
+    <circle cx="140" cy="150" r="6" fill="#9CA3AF"/><text x="152" y="154">New Delhi Declaration</text>
+    <circle cx="140" cy="190" r="6" fill="#9CA3AF"/><text x="152" y="194">Usage rhythms (Economic Index)</text>
+    <circle cx="380" cy="110" r="6" fill="#4F46E5"/><text x="392" y="114">EU content-labelling deadline</text>
+    <circle cx="380" cy="150" r="6" fill="#4F46E5"/><text x="392" y="154">EU high-risk dates (Dec 2027)</text>
+    <circle cx="380" cy="190" r="6" fill="#4F46E5"/><text x="392" y="194">Agent task horizons growing</text>
+    <circle cx="140" cy="300" r="6" fill="#D1D5DB"/><text x="152" y="304">Vendor claims of "X% faster"</text>
+    <circle cx="140" cy="340" r="6" fill="#D1D5DB"/><text x="152" y="344">One-off viral agent demos</text>
+    <circle cx="380" cy="300" r="6" fill="#9CA3AF"/><text x="392" y="304">Prompt injection 11–30% (preprint)</text>
+    <circle cx="380" cy="340" r="6" fill="#9CA3AF"/><text x="392" y="344">Safety differs by domain (preprint)</text>
+    <circle cx="380" cy="380" r="6" fill="#9CA3AF"/><text x="392" y="384">Ship faster ≠ value faster (survey)</text>
+  </g>
+  <!-- axes -->
+  <line x1="90" y1="440" x2="610" y2="440" stroke="#111827" stroke-width="1.5"/>
+  <line x1="80" y1="430" x2="80" y2="50" stroke="#111827" stroke-width="1.5"/>
+  <text x="350" y="462" text-anchor="middle" font-size="12" font-weight="600" fill="#111827">How much it should change your product decisions →</text>
+  <text x="90" y="480" font-size="10" fill="#6B7280">low</text>
+  <text x="610" y="480" text-anchor="end" font-size="10" fill="#6B7280">high</text>
+  <text x="40" y="240" text-anchor="middle" font-size="12" font-weight="600" fill="#111827" transform="rotate(-90 40 240)">Strength of evidence →</text>
+</svg>
