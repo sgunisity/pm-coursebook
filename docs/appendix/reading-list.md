@@ -357,3 +357,19 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [METR: Task-completion time horizons](https://metr.org/time-horizons/): independent tracker of how long a task AI agents can handle.
 - [METR: Changing our developer productivity experiment design](https://metr.org/blog/2026-02-24-uplift-update/) (February 2026): why measuring AI's effect on work is getting harder.
 - [Anthropic Economic Index: Cadences](https://www.anthropic.com/research/economic-index-june-2026-report) (June 2026): how AI use varies across the day, week and year.
+
+## Added with A5.2 Prioritisation frameworks: RICE, ICE, MoSCoW, Kano
+
+- [Intercom: RICE, simple prioritization for product managers](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/): the original explanation of RICE.
+- [Itamar Gilad: ICE scores](https://itamargilad.com/ice-scores/): using ICE with evidence-based confidence.
+- [Agile Business Consortium: What is MoSCoW prioritisation?](https://www.agilebusiness.org/resource/what-is-moscow-prioritization/): official DSDM guidance, including the 60% Must rule.
+- [SAFe: Weighted Shortest Job First](https://framework.scaledagile.com/wsjf/): cost of delay and WSJF.
+- [Breakout Growth Podcast: Prioritizing high-impact growth experiments with ICE](https://the-breakout-growth-podcast.castos.com/episodes/growth-snack-prioritizing-high-impact-growth-experiments-with-ice): Sean Ellis's podcast episode on ICE.
+
+## Added with A5.3 Managing the backlog and saying no
+
+- [Shape Up](https://basecamp.com/shapeup) (2019), Ryan Singer: free online book; "Bets, Not Backlogs" makes the case against big backlogs.
+- [The Scrum Guide 2020](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf): the official definition of the product backlog and refinement.
+- [Mike Cohn: Make the product backlog DEEP](https://www.mountaingoatsoftware.com/blog/make-the-product-backlog-deep): the DEEP checklist.
+- [The Changelog #357](https://changelog.com/podcast/357): podcast episode on Shape Up's shaping, betting and building.
+

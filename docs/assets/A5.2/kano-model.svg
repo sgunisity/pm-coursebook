@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="Inter, Arial, sans-serif">
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- axes -->
+  <line x1="60" y1="220" x2="600" y2="220" stroke="#6B7280" stroke-width="2"/>
+  <line x1="330" y1="30" x2="330" y2="410" stroke="#6B7280" stroke-width="2"/>
+  <text x="600" y="212" font-size="13" fill="#374151" text-anchor="end">Feature fully done →</text>
+  <text x="62" y="245" font-size="13" fill="#374151">← Feature missing / poorly done</text>
+  <text x="320" y="42" font-size="13" fill="#374151" text-anchor="end">Customer delighted ↑</text>
+  <text x="320" y="405" font-size="13" fill="#374151" text-anchor="end">Customer frustrated ↓</text>
+  <!-- performance: straight line -->
+  <line x1="90" y1="380" x2="580" y2="60" stroke="#9CA3AF" stroke-width="3"/>
+  <!-- delighter: curve upward -->
+  <path d="M90 205 C 330 200, 450 170, 580 40" fill="none" stroke="#4F46E5" stroke-width="3"/>
+  <!-- must-be: curve from bottom flattening below axis -->
+  <path d="M90 400 C 210 270, 330 245, 580 235" fill="none" stroke="#374151" stroke-width="3" stroke-dasharray="8 5"/>
+  <!-- decay arrow -->
+  <rect x="70" y="60" width="210" height="70" rx="8" fill="#F3F4F6" stroke="#D1D5DB"/>
+  <text x="82" y="82" font-size="12" fill="#374151">Over time:</text>
+  <text x="82" y="100" font-size="12" fill="#4F46E5">Delighter → Performance</text>
+  <text x="82" y="118" font-size="12" fill="#374151">→ Must-be</text>
+  <rect x="370" y="285" width="250" height="125" rx="8" fill="#F9FAFB" stroke="#D1D5DB"/>
+  <line x1="384" y1="306" x2="414" y2="306" stroke="#4F46E5" stroke-width="3"/>
+  <text x="422" y="310" font-size="12" fill="#4F46E5">Delighter: surprise, not expected</text>
+  <line x1="384" y1="332" x2="414" y2="332" stroke="#9CA3AF" stroke-width="3"/>
+  <text x="422" y="336" font-size="12" fill="#374151">Performance: more is better</text>
+  <line x1="384" y1="358" x2="414" y2="358" stroke="#374151" stroke-width="3" stroke-dasharray="8 5"/>
+  <text x="422" y="356" font-size="12" fill="#374151">Must-be: missing = angry,</text>
+  <text x="422" y="371" font-size="12" fill="#374151">present = unnoticed</text>
+  <text x="384" y="397" font-size="12" fill="#6B7280">Indifferent: stays near the axis</text>
+</svg>

@@ -48,6 +48,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Background error (AI)**: an AI mistake that nobody notices, so it only shows up in evals, audits or sampling. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
 
+**Backlog**: the team's ordered list of work it might do next; a list of options, not promises. See [A5.3](../part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md).
+
+**Backlog bankruptcy**: closing or archiving most of a bloated backlog at once and starting fresh. See [A5.3](../part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md).
+
 **Bargaining power**: how much one side (a supplier or a buyer) can push prices or terms in its favour. See [A3.4](../part-a/03-market-research/04-industry-analysis-porter-s-five-forces-and-swot.md).
 
 **Barriers to entry**: things that make it hard for new companies to start competing, such as scale, network effects, licences or switching costs. See [A3.4](../part-a/03-market-research/04-industry-analysis-porter-s-five-forces-and-swot.md).
@@ -118,6 +122,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Core ideology**: the part of a company meant never to change: its core purpose plus its core values (Collins and Porras). See [A4.1](../part-a/04-strategy-and-vision/01-vision-and-mission.md).
 
+**Cost of delay**: how much value you lose for each week something isn't shipped. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
+
 **Cost per successful task**: total AI cost divided by tasks that actually succeeded, ideally including human fallback. See [B3.2](../part-b/03-quality/02-ai-product-metrics-and-production-monitoring.md).
 
 **Counter metric (guardrail metric)**: a metric you watch to make sure improving one number isn't quietly hurting something else. See [A8.2](../part-a/08-product-metrics/02-north-star-metric-and-metric-trees.md).
@@ -145,6 +151,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Data provenance**: where a piece of data came from, under what permission, and what has been done to it. See [B4.1](../part-b/04-data-safety-and-law/01-data-strategy-and-feedback-loops.md).
 
 **DAU / MAU**: daily active users / monthly active users. DAU ÷ MAU shows how often people come back ("stickiness"). See [A8.1](../part-a/08-product-metrics/01-metric-basics-leading-lagging-input-output-vanit.md).
+
+**DEEP backlog**: a healthy backlog: Detailed appropriately, Estimated, Emergent, Prioritised. See [A5.3](../part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md).
 
 **Degenerate feedback loop**: when a model's own outputs shape the data it later learns from, so its mistakes or biases grow. See [B4.1](../part-b/04-data-safety-and-law/01-data-strategy-and-feedback-loops.md).
 
@@ -268,6 +276,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Hybrid search**: running keyword search and meaning-based (embedding) search together and merging the results. See [B1.2](../part-b/01-building-blocks/02-rag-giving-ai-your-knowledge.md).
 
+**ICE score**: Impact × Confidence × Ease, each rated 1–10; a quick way to rank small experiments. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
+
 **Impact (business)**: the big business result that outcomes add up to, such as revenue, profit or market share. See [A2.4](../part-a/02-problem-discovery/04-outcomes-over-outputs-escaping-the-build-trap.md).
 
 **Implicit feedback**: what users' actions reveal about an AI answer: copying, editing, retrying, giving up or asking for a human. See [B3.2](../part-b/03-quality/02-ai-product-metrics-and-production-monitoring.md).
@@ -295,6 +305,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Jobs-to-be-done (JTBD)**: the progress a person is trying to make in a particular situation; they "hire" a product to get it. See [A1.3](../part-a/01-understanding-users-user-sense/03-personas-and-jobs-to-be-done.md).
 
 **Journey map**: a picture of the steps one person takes to reach a goal, with what they do, think and feel at each. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
+
+**Kano model**: classifies features by their effect on satisfaction: must-be, performance, delighter, indifferent, reverse. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
 
 **Keep-the-lights-on (KTLO) work**: necessary work that keeps a product running (fixes, upgrades, compliance) but isn't aimed at a new outcome. See [A2.4](../part-a/02-problem-discovery/04-outcomes-over-outputs-escaping-the-build-trap.md).
 
@@ -343,6 +355,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Model routing**: sending each request to a different AI model depending on how hard or important it is, to save cost and time. See [B0.3](../part-b/00-foundations/03-choosing-models-capability-cost-latency-open-vs.md).
 
 **Moment that matters**: a step in a journey that strongly shapes how users feel about the whole experience. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
+
+**MoSCoW**: sorting work for a fixed deadline into Must, Should, Could and Won't have this time. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
 
 **MVP (minimum viable product)**: the smallest thing you can put in front of real users to learn whether they'll use or pay for it (Eric Ries). See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
 
@@ -468,6 +482,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Retention**: the share of users who keep coming back over time. See [A8.5](../part-a/08-product-metrics/05-funnels-cohorts-and-retention-curves.md).
 
+**RICE score**: (Reach × Impact × Confidence) ÷ Effort; a prioritisation score created at Intercom. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
+
 **Riskiest assumption**: the belief behind an idea that is most important and has the least evidence; test it first. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
 
 **RLHF (reinforcement learning from human feedback)**: training a model towards answers that people ranked as better. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
@@ -562,6 +578,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Transformer**: the model design behind almost all modern LLMs, built around "attention" to earlier tokens. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
 
+**Triage (backlog)**: quickly sorting new requests: duplicate or not, which problem, which goal, and now / next / maybe / no. See [A5.3](../part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md).
+
 **TTFT (time to first token)**: how long before the first word of an AI answer appears. See [B3.2](../part-b/03-quality/02-ai-product-metrics-and-production-monitoring.md).
 
 **Two-pizza team**: Amazon's idea that a team should be small enough for two pizzas to feed, ideally under ten people. See [A0.2](../part-a/00-the-pm-role/02-product-teams-the-trio-empowered-vs-feature-team.md).
@@ -600,11 +618,14 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Win-loss analysis**: interviewing buyers after a decision to learn why they chose you or a rival. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
 
+**WIP limit**: a cap on how many items a team works on at the same time. See [A5.3](../part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md).
+
 **Wizard of Oz test**: a real-looking product where humans secretly do the work behind the screen. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
 
 **Workflow (AI)**: an AI system where your code fixes the steps in advance and the model fills in parts; the simpler alternative to an agent. See [B1.3](../part-b/01-building-blocks/03-agents-tool-use-and-mcp.md).
 
 **Wrapper (AI)**: a product that is mostly an interface on top of someone else's AI model, with little of its own underneath. See [B5.2](../part-b/05-strategy-and-business/02-ai-native-strategy-and-moats.md).
 
-**XYZ hypothesis**: Savoia's format for a testable belief: at least X% of Y will do Z. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
+**WSJF (Weighted Shortest Job First)**: cost of delay ÷ job size; do the highest first. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
 
+**XYZ hypothesis**: Savoia's format for a testable belief: at least X% of Y will do Z. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).

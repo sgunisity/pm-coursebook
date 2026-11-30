@@ -696,3 +696,32 @@ Item (title · date · link):
 Test in our product (pass/fail threshold):
 Re-check date:
 ```
+
+## Prioritisation scoring sheet
+
+Use in quarterly planning to score and commit. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
+
+```text
+Goal (metric: from → to, by when):           Capacity (person-months):
+Separate lane (legal / security / broken basics): 
+| Option (as a problem) | Kano | Reach/qtr (source) | Impact 3/2/1/0.5/0.25 | Confidence % (evidence) | Effort (range) | RICE | Cost of delay? |
+Sanity check: strategy fit · dependencies · one bigger bet?
+MoSCoW: Must (≤60%) · Should · Could (~20%) · Won't this time (+ reason)
+After launch: estimated vs actual reach and impact
+```
+
+## Backlog triage and "no" card
+
+Use in the weekly triage and when declining a request. See [A5.3](../part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md).
+
+```text
+Request (who · date · link):
+Duplicate of:                 Type: bug / usability / request / idea
+Problem behind it (who struggles with what):
+Goal it serves (or none):
+Decision: now / next / maybe / no      Kind of no: not now · not this way · not us · no
+Reply sent (date):
+  Reason (linked to goal):
+  Instead / workaround:
+  What would change our mind:
+```

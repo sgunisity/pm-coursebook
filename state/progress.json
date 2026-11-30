@@ -1,6 +1,6 @@
 {
   "status": "building",
-  "next_track": "B",
+  "next_track": "A",
   "chapters": [
     {
       "id": "A0.1",
@@ -208,9 +208,9 @@
       "section": "A5 Roadmaps and Prioritisation",
       "title": "Prioritisation frameworks: RICE, ICE, MoSCoW, Kano",
       "path": "docs/part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-01",
+      "summary": "Prioritisation frameworks: RICE (reach x impact x confidence / effort), ICE for quick experiments, MoSCoW with <=60% Musts, Kano categories and decay, cost of delay/WSJF; evidence-based confidence, portfolio buckets, separate lane for legal/security/broken basics."
     },
     {
       "id": "A5.3",
@@ -218,9 +218,9 @@
       "section": "A5 Roadmaps and Prioritisation",
       "title": "Managing the backlog and saying no",
       "path": "docs/part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-01",
+      "summary": "Backlog as ordered options not promises; why backlogs bloat; DEEP and layered funnel (inbox, opportunities, next up, ready); weekly triage, pruning (auto-close, backlog bankruptcy, Shape Up bets not backlogs); kinds of no (not now, not this way, not us, no) with reason, alternative and condition."
     },
     {
       "id": "A6.1",
@@ -735,11 +735,6 @@
   ],
   "runs": [
     {
-      "date": "2026-11-21",
-      "mode": "DAILY",
-      "did": "Added B3.1 and A2.4"
-    },
-    {
       "date": "2026-11-22",
       "mode": "DAILY",
       "did": "Added A3.1 and B3.2"
@@ -783,6 +778,11 @@
       "date": "2026-11-30",
       "mode": "DAILY",
       "did": "Added A5.1 and B7.1"
+    },
+    {
+      "date": "2026-12-01",
+      "mode": "DAILY",
+      "did": "Added A5.2 and A5.3 (Part B complete, both from track A)"
     }
   ]
 }

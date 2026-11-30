@@ -4,6 +4,12 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 1 Dec 2026 — Two new chapters: prioritisation frameworks, and managing the backlog
+
+- **[A5.2 Prioritisation frameworks: RICE, ICE, MoSCoW, Kano](part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md):** RICE scoring with real scales, ICE for fast experiments, MoSCoW with DSDM's 60% Must rule, the Kano model and how delighters decay into basics, cost of delay and WSJF, evidence-based confidence, portfolio buckets and a separate lane for legal, security and broken basics, with a bill-payments worked example and the Zomato Food Rescue and Microsoft Recall cases.
+- **[A5.3 Managing the backlog and saying no](part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md):** why a backlog is a list of options not promises, why backlogs bloat, the DEEP checklist and a layered backlog funnel, weekly triage, pruning (auto-close, backlog bankruptcy, Shape Up's bets not backlogs), four kinds of no and how to say each, with a payroll-app clean-up worked example and the Zomato shutdowns and Apple car cases.
+- 11 new glossary terms, two new templates (prioritisation scoring sheet, backlog triage and "no" card) and new reading-list entries.
+
 ## 30 Nov 2026 — Two new chapters: outcome-based roadmaps, and the living research tracker
 
 - **[A5.1 Outcome-based roadmaps: Now/Next/Later](part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md):** why feature-and-date roadmaps break, Janna Bastow's Now/Next/Later format, problem and outcome cards instead of features, themes and the five roadmap components from *Product Roadmaps Relaunched*, Cagan's high-integrity commitments for real deadlines, B2B sales pressure, public roadmaps and roadmap theatre, with a bus-ticketing worked example and the Apple Siri and Ola Roadster X cases.
