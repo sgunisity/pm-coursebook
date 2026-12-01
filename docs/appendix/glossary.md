@@ -46,6 +46,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Autonomy ladder (AI)**: the steps from AI that only suggests, to AI that drafts for review, acts then reports, or acts silently. Set per action. See [B2.2](../part-b/02-discovery-and-design/02-ai-ux-patterns-chat-copilot-agent-ambient.md).
 
+**Backbone (story map)**: the row of big user activities across the top of a story map, in the order users do them; every release needs something under each. See [A6.2](../part-a/06-product-design-and-ux/02-user-story-mapping.md).
+
 **Background error (AI)**: an AI mistake that nobody notices, so it only shows up in evals, audits or sampling. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
 
 **Backlog**: the team's ordered list of work it might do next; a list of options, not promises. See [A5.3](../part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md).
@@ -116,6 +118,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Contribution margin**: revenue from an order minus its direct variable costs (delivery, payment fees, discounts). See [A8.4](../part-a/08-product-metrics/04-lean-analytics-one-metric-that-matters-and-stage.md).
 
+**Convergent thinking**: narrowing down: sorting, comparing and choosing the most important problem or best idea. See [A6.1](../part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md).
+
 **Conway's law**: organisations tend to build products that mirror their own team structure and communication lines. See [A0.2](../part-a/00-the-pm-role/02-product-teams-the-trio-empowered-vs-feature-team.md).
 
 **Copilot (pattern)**: AI that sits inside the user's own work and offers suggestions in context while the user stays in charge. See [B2.2](../part-b/02-discovery-and-design/02-ai-ux-patterns-chat-copilot-agent-ambient.md).
@@ -158,6 +162,12 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Delivery**: the work of building and shipping a product well: planning, building, testing and launching. See [A0.1](../part-a/00-the-pm-role/01-what-a-pm-actually-does.md).
 
+**Design brief**: a short, agreed description of the problem to solve, for whom, and how you'll know it's solved; the narrow point between the two diamonds. See [A6.1](../part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md).
+
+**Design sprint**: a five-day process from Google Ventures that takes a team from a big question to a prototype tested with real users. See [A6.1](../part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md).
+
+**Design thinking**: a people-first way of solving problems: understand users, frame the problem, try many ideas, test cheap versions, learn, repeat. See [A6.1](../part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md).
+
 **Desired outcome**: the one measurable change a product team is trying to cause, such as a higher renewal rate; the root of an opportunity solution tree. See [A2.1](../part-a/02-problem-discovery/01-continuous-discovery-and-opportunity-solution-tr.md).
 
 **Deterministic software**: software that gives the same output for the same input every time, because people wrote the rules. See [B2.1](../part-b/02-discovery-and-design/01-finding-ai-opportunities-and-when-not-to-use-ai.md).
@@ -171,6 +181,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Discussion guide**: the plan for a user interview: goals, main questions and follow-up prompts. See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
 
 **Distillation**: using a large model's good answers to train a smaller, cheaper model for one task. See [B1.4](../part-b/01-building-blocks/04-prompting-vs-rag-vs-fine-tuning-how-to-decide.md).
+
+**Divergent thinking**: opening up: collecting many facts or ideas without judging them yet. See [A6.1](../part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md).
+
+**Double Diamond**: the UK Design Council's picture of the design process: Discover and Define (the problem), then Develop and Deliver (the solution). See [A6.1](../part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md).
 
 **DPDP Act**: India's Digital Personal Data Protection Act, 2023, which sets rules for notice, consent, purpose, children's data, breaches and erasure. See [B4.3](../part-b/04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md).
 
@@ -428,6 +442,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Probabilistic**: producing a likely guess that can vary and can be wrong, as most AI does (the opposite of deterministic). See [B0.1](../part-b/00-foundations/01-what-makes-ai-products-different.md).
 
+**Problem space / solution space**: everything about the user's situation and struggle, before a solution is chosen / all the possible ways to solve the chosen problem. See [A6.1](../part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md).
+
 **Problem statement**: a short, evidence-backed description of who is struggling, in what situation, why, and how you'll know it's fixed, without naming a solution. See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
 
 **Product kata**: Melissa Perri's routine for working towards an outcome: direction, current state, target condition, obstacles, experiments, repeat. See [A2.4](../part-a/02-problem-discovery/04-outcomes-over-outputs-escaping-the-build-trap.md).
@@ -476,6 +492,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Reframing**: looking at a problem from a different angle (for example "the wait is annoying" instead of "the elevator is slow") so new solutions appear. See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
 
+**Release slice**: a horizontal line across a story map; everything above it goes into that release. See [A6.2](../part-a/06-product-design-and-ux/02-user-story-mapping.md).
+
 **Repositioning**: deliberately changing a product's frame because the market, the alternatives or the product has changed. See [A3.3](../part-a/03-market-research/03-positioning.md).
 
 **Reranker**: a second model that re-reads the top search results and orders them by real relevance. See [B1.2](../part-b/01-building-blocks/02-rag-giving-ai-your-knowledge.md).
@@ -521,6 +539,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **STAR method**: a shape for behavioural interview answers: situation, task, action, result. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
 
 **Status quo (competitor)**: the customer carrying on with what they do today; often the alternative that wins most deals. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
+
+**Story map (user story map)**: a layout of user stories with the user's journey left to right and priority top to bottom, used to plan releases. See [A6.2](../part-a/06-product-design-and-ux/02-user-story-mapping.md).
 
 **Story-based interviewing**: asking participants about a specific past event ("Tell me about the last time…") instead of general opinions. See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
 
@@ -611,6 +631,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Vision narrative**: a short written story of a customer's day once the product vision has come true. See [A4.1](../part-a/04-strategy-and-vision/01-vision-and-mission.md).
 
 **Visiontype**: a prototype or video showing what a product vision could look and feel like. See [A4.1](../part-a/04-strategy-and-vision/01-vision-and-mission.md).
+
+**Walking skeleton**: the thinnest version of a product that works end to end, from the first user activity to the last. See [A6.2](../part-a/06-product-design-and-ux/02-user-story-mapping.md).
 
 **Why–how ladder**: asking "why?" to broaden a problem towards the user's goal, or "how?" to narrow it towards solutions. See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
 

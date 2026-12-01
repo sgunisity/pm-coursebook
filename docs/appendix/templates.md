@@ -725,3 +725,37 @@ Reply sent (date):
   Instead / workaround:
   What would change our mind:
 ```
+
+## Double Diamond plan
+
+Use when a brief arrives as a solution, or a problem isn't well understood. See [A6.1](../part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md).
+
+```text
+Brief as given (who · what · by when):
+Hidden hypothesis in the brief:
+DISCOVER (dates):   users to talk to · data to pull · tickets/reviews to read
+DEFINE:             problem statement (who, situation, struggle, cause, evidence)
+                    success measure (from → to, by when) · signed off by:
+                    HMW 1 / 2 / 3:
+DEVELOP:            concept A / B / C (genuinely different)
+                    riskiest assumption · cheapest test · pass threshold · result
+DELIVER:            chosen concept · first slice · rollout plan · counter metric
+Loop back if:       (what result would send us back to Discover/Define)
+```
+
+## Story map session card
+
+Use to run and record a story-mapping session. See [A6.2](../part-a/06-product-design-and-ux/02-user-story-mapping.md).
+
+```text
+User(s) and goal:
+Outcome we want:
+Constraints (devices, compliance, "must not break"):
+Backbone (left → right): 1 ___ → 2 ___ → 3 ___ → 4 ___ → 5 ___ → 6 ___
+Failure paths found by walking it:
+Slice 1 (walking skeleton): name · outcome to learn · stories · rough size
+  Crutches (manual workarounds):
+Slice 2: name · outcome · stories · rough size
+Later:
+Next re-walk date (after release 1):
+```

@@ -1,6 +1,6 @@
 {
   "status": "building",
-  "next_track": "A",
+  "next_track": "B",
   "chapters": [
     {
       "id": "A0.1",
@@ -228,9 +228,9 @@
       "section": "A6 Product Design and UX",
       "title": "Design thinking and the Double Diamond",
       "path": "docs/part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-02",
+      "summary": "Design thinking (people first, many cheap ideas, judged by outcomes) and the Double Diamond (Discover, Define, Develop, Deliver; diverge then converge twice); the narrow waist problem statement; d.school/NN/g modes; prototypes as questions; effort by cost of being wrong; continuous not waterfall; design sprints; innovation-theatre critique; systemic design; AI-cheap prototyping; school-fee reminders worked example; UPI Circle and Sonos cases."
     },
     {
       "id": "A6.2",
@@ -238,9 +238,9 @@
       "section": "A6 Product Design and UX",
       "title": "User story mapping",
       "path": "docs/part-a/06-product-design-and-ux/02-user-story-mapping.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-02",
+      "summary": "User story mapping (Patton): journey left to right, priority top to bottom; backbone of activities, steps, details; walking the map for gaps and failures; thin, wide release slices and the walking skeleton on crutches; slicing techniques; map to backlog/roadmap; skeleton vs MVP; learning vs delivery slices; two-sided maps; scope negotiation; society-maintenance worked example; Rapido Ownly and Threads cases."
     },
     {
       "id": "A6.3",
@@ -735,11 +735,6 @@
   ],
   "runs": [
     {
-      "date": "2026-11-22",
-      "mode": "DAILY",
-      "did": "Added A3.1 and B3.2"
-    },
-    {
       "date": "2026-11-23",
       "mode": "DAILY",
       "did": "Added B4.1 and A3.2"
@@ -783,6 +778,11 @@
       "date": "2026-12-01",
       "mode": "DAILY",
       "did": "Added A5.2 and A5.3 (Part B complete, both from track A)"
+    },
+    {
+      "date": "2026-12-02",
+      "mode": "DAILY",
+      "did": "Added A6.1 and A6.2 (both from track A; Part B complete)"
     }
   ]
 }

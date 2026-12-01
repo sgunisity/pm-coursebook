@@ -4,6 +4,12 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 2 Dec 2026 — Two new chapters: design thinking and the Double Diamond, and user story mapping
+
+- **[A6.1 Design thinking and the Double Diamond](part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md):** design thinking as people-first habits judged by outcomes, diverge then converge, Design Council's Discover–Define–Develop–Deliver and the narrow-waist problem statement, the d.school and NN/g modes, prototypes as questions, matching effort to the cost of being wrong, design sprints, the "innovation theatre" critique, systemic design and AI-cheap prototyping, with a school-fee reminders worked example and the UPI Circle and Sonos cases.
+- **[A6.2 User story mapping](part-a/06-product-design-and-ux/02-user-story-mapping.md):** Jeff Patton's map (journey left to right, priority top to bottom), backbone, steps and details, walking the map to find gaps, thin-and-wide release slices, the walking skeleton on crutches, slicing techniques, skeleton vs MVP, two-sided maps and negotiating scope, with a society-maintenance worked example and the Rapido Ownly and Threads cases.
+- 11 new glossary terms, two new templates (Double Diamond plan, story map session card) and new reading-list entries.
+
 ## 1 Dec 2026 — Two new chapters: prioritisation frameworks, and managing the backlog
 
 - **[A5.2 Prioritisation frameworks: RICE, ICE, MoSCoW, Kano](part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md):** RICE scoring with real scales, ICE for fast experiments, MoSCoW with DSDM's 60% Must rule, the Kano model and how delighters decay into basics, cost of delay and WSJF, evidence-based confidence, portfolio buckets and a separate lane for legal, security and broken basics, with a bill-payments worked example and the Zomato Food Rescue and Microsoft Recall cases.

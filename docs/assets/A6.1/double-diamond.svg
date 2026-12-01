@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" font-family="Inter, Arial, sans-serif">
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text x="360" y="28" font-size="16" fill="#111827" text-anchor="middle" font-weight="bold">The Double Diamond: open up, then narrow down — twice</text>
+  <!-- first diamond -->
+  <polygon points="40,180 190,70 340,180 190,290" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.5"/>
+  <line x1="190" y1="70" x2="190" y2="290" stroke="#D1D5DB" stroke-dasharray="4 4"/>
+  <!-- second diamond -->
+  <polygon points="380,180 530,70 680,180 530,290" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5"/>
+  <line x1="530" y1="70" x2="530" y2="290" stroke="#C7D2FE" stroke-dasharray="4 4"/>
+  <!-- bridge -->
+  <line x1="340" y1="180" x2="380" y2="180" stroke="#4F46E5" stroke-width="2"/>
+  <!-- phase labels -->
+  <text x="125" y="172" font-size="15" fill="#374151" text-anchor="middle" font-weight="bold">Discover</text>
+  <text x="125" y="192" font-size="11" fill="#6B7280" text-anchor="middle">widen: research,</text>
+  <text x="125" y="206" font-size="11" fill="#6B7280" text-anchor="middle">talk to users</text>
+  <text x="258" y="172" font-size="15" fill="#374151" text-anchor="middle" font-weight="bold">Define</text>
+  <text x="258" y="192" font-size="11" fill="#6B7280" text-anchor="middle">narrow: pick</text>
+  <text x="258" y="206" font-size="11" fill="#6B7280" text-anchor="middle">the real problem</text>
+  <text x="465" y="172" font-size="15" fill="#4F46E5" text-anchor="middle" font-weight="bold">Develop</text>
+  <text x="465" y="192" font-size="11" fill="#4B5563" text-anchor="middle">widen: many ideas,</text>
+  <text x="465" y="206" font-size="11" fill="#4B5563" text-anchor="middle">quick prototypes</text>
+  <text x="598" y="172" font-size="15" fill="#4F46E5" text-anchor="middle" font-weight="bold">Deliver</text>
+  <text x="598" y="192" font-size="11" fill="#4B5563" text-anchor="middle">narrow: test,</text>
+  <text x="598" y="206" font-size="11" fill="#4B5563" text-anchor="middle">pick, launch</text>
+  <!-- anchors -->
+  <text x="40" y="312" font-size="12" fill="#374151" text-anchor="start">Messy challenge</text>
+  <text x="360" y="312" font-size="12" fill="#4F46E5" text-anchor="middle" font-weight="bold">Problem statement</text>
+  <text x="360" y="328" font-size="11" fill="#6B7280" text-anchor="middle">(the brief)</text>
+  <text x="680" y="312" font-size="12" fill="#374151" text-anchor="end">Working solution</text>
+  <text x="190" y="58" font-size="12" fill="#6B7280" text-anchor="middle">The problem space</text>
+  <text x="530" y="58" font-size="12" fill="#4F46E5" text-anchor="middle">The solution space</text>
+  <!-- loop back -->
+  <path d="M 580 320 Q 360 390 160 320" fill="none" stroke="#9CA3AF" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <polygon points="160,320 172,317 168,328" fill="#9CA3AF"/>
+  <text x="360" y="370" font-size="11" fill="#6B7280" text-anchor="middle">learned something new? loop back</text>
+</svg>

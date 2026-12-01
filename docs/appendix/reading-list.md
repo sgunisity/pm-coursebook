@@ -373,3 +373,21 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [Mike Cohn: Make the product backlog DEEP](https://www.mountaingoatsoftware.com/blog/make-the-product-backlog-deep): the DEEP checklist.
 - [The Changelog #357](https://changelog.com/podcast/357): podcast episode on Shape Up's shaping, betting and building.
 
+
+## Added with A6.1 Design thinking and the Double Diamond
+
+- [Tim Brown, "Design Thinking", *Harvard Business Review* (June 2008)](https://store.hbr.org/product/design-thinking/R0806E): the article that brought design thinking into business.
+- [Design Council: Framework for Innovation](https://www.designcouncil.org.uk/our-resources/framework-for-innovation): the official Double Diamond, principles and methods bank.
+- [NN/g: Design Thinking 101](https://www.nngroup.com/articles/design-thinking/): a practical overview of the phases and why they loop.
+- [Stanford d.school: Design Thinking Bootleg](https://dschool.stanford.edu/resources/design-thinking-bootleg): free method cards for each mode.
+- [GV: The Design Sprint](https://gv.com/sprint): both diamonds in five days.
+- [MIT Technology Review: "Design thinking was supposed to fix the world. Where did it go wrong?" (Feb 2023)](https://www.technologyreview.com/2023/02/09/1067821/design-thinking-retrospective-what-went-wrong/): the strongest recent critique.
+- [Natasha Jen: "Design Thinking is Bullsh*t" (99U, 2017)](https://vimeo.com/228126880): video of the talk that sparked a big debate in design.
+
+## Added with A6.2 User story mapping
+
+- [User Story Mapping](https://www.oreilly.com/library/view/user-story-mapping/9781491904893/) (2014), Jeff Patton: the original guide to story maps and release slicing.
+- [Jeff Patton: The New User Story Backlog is a Map (2008)](https://www.jpattonassociates.com/the-new-backlog/): the short article where the idea began.
+- [NN/g: User Story Mapping](https://www.nngroup.com/articles/user-story-mapping/): activities, steps, details and release lines.
+- [Gojko Adzic: Forget the walking skeleton, put it on crutches](https://gojko.net/2014/06/09/forget-the-walking-skeleton-put-it-on-crutches/): manual workarounds for thinner first slices.
+- [Atlassian: What is user story mapping?](https://www.atlassian.com/agile/product-management/story-mapping): a step-by-step guide for agile teams.
