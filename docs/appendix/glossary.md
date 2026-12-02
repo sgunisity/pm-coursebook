@@ -4,6 +4,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **AARRR (pirate metrics)**: five stages of a customer's life with your product: Acquisition, Activation, Retention, Referral, Revenue. See [A8.3](../part-a/08-product-metrics/03-aarrr-and-google-s-heart-framework.md).
 
+**Accessibility (a11y)**: designing so people with disabilities can perceive, understand, navigate and use a product. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
+
 **Activation**: the moment a new user first gets real value from your product (the "aha moment"). See [A8.3](../part-a/08-product-metrics/03-aarrr-and-google-s-heart-framework.md).
 
 **Agent (AI)**: a system where a language model decides, step by step, which tools to call and when the task is done. See [B1.3](../part-b/01-building-blocks/03-agents-tool-use-and-mcp.md).
@@ -22,6 +24,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Ambient AI**: AI that runs in the background and starts work when an event happens (a new ticket, an overdue invoice), rather than when a user asks. See [B2.2](../part-b/02-discovery-and-design/02-ai-ux-patterns-chat-copilot-agent-ambient.md).
 
+**Annotation (wireframe)**: a short numbered note on a wireframe explaining behaviour the picture can't show, such as rules, states, errors and data sources. See [A6.3](../part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md).
+
 **Anti-persona**: a description of a user you deliberately are not building for, so the team doesn't optimise for them. See [A1.3](../part-a/01-understanding-users-user-sense/03-personas-and-jobs-to-be-done.md).
 
 **Applied AI PM**: a PM who uses AI models to solve a user problem inside a product, such as a support assistant or AI search. See [B6.1](../part-b/06-the-ai-pm-role/01-ai-pm-careers-teams-and-using-ai-in-your-own-pm.md).
@@ -31,6 +35,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Articulation barrier**: the difficulty many people have in describing what they want in words, which makes typed prompts hard to use. See [B2.2](../part-b/02-discovery-and-design/02-ai-ux-patterns-chat-copilot-agent-ambient.md).
 
 **Aspirational OKR (stretch OKR)**: an ambitious goal where reaching about 70% (a score of 0.7) counts as success. See [A4.3](../part-a/04-strategy-and-vision/03-okrs-and-goal-setting.md).
+
+**Assistive technology**: tools people use to access digital products, such as screen readers, magnifiers, switch controls and voice control. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
 **Assumption mapping**: plotting assumptions on importance × evidence to find the riskiest ones to test first (David Bland). See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
 
@@ -92,6 +98,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Chunk**: a small piece of a document (often a few hundred tokens) stored and retrieved on its own in a RAG system. See [B1.2](../part-b/01-building-blocks/02-rag-giving-ai-your-knowledge.md).
 
+**Clickable prototype**: linked screens in a design tool where taps move between screens, but nothing real happens behind them. See [A6.3](../part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md).
+
+**Code prototype**: a quickly built working app or page (often made with AI tools) that feels real but is not built to production standards. See [A6.3](../part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md).
+
 **COGS (cost of goods sold)**: the direct cost of delivering a product; for AI it includes model calls, hosting and human review. See [B5.1](../part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md).
 
 **Coherent actions**: steps, money and people committed in ways that support each other and a strategy's guiding policy. See [A4.2](../part-a/04-strategy-and-vision/02-good-strategy-vs-bad-strategy-the-kernel.md).
@@ -115,6 +125,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Context window**: the maximum amount of text (in tokens) an AI model can look at in one request, including instructions, conversation and documents. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
 
 **Continuous discovery**: small, weekly customer touchpoints (interviews, prototype tests, experiments) by the team building the product, aimed at a clear outcome. See [A2.1](../part-a/02-problem-discovery/01-continuous-discovery-and-opportunity-solution-tr.md).
+
+**Contrast ratio**: how different text colour is from its background; WCAG asks for at least 4.5:1 for normal text. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
 **Contribution margin**: revenue from an order minus its direct variable costs (delivery, payment fees, discounts). See [A8.4](../part-a/08-product-metrics/04-lean-analytics-one-metric-that-matters-and-stage.md).
 
@@ -210,6 +222,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **EU AI Act**: the European Union's risk-based AI law: prohibited, high-risk, transparency and minimal-risk uses, plus duties for general-purpose model providers. See [B4.3](../part-b/04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md).
 
+**European Accessibility Act (EAA)**: EU law, applying since 28 June 2025, that sets accessibility requirements for many digital products and services offered in the EU. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
+
 **Eval (evaluation)**: a repeatable test that scores an AI's outputs across many real examples. See [B0.1](../part-b/00-foundations/01-what-makes-ai-products-different.md).
 
 **Explicit feedback**: feedback users give on purpose, such as thumbs up/down, ratings or 'report a problem'. See [B4.1](../part-b/04-data-safety-and-law/01-data-strategy-and-feedback-loops.md).
@@ -275,6 +289,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **HEART**: Google's user-experience metric framework: Happiness, Engagement, Adoption, Retention, Task success. See [A8.3](../part-a/08-product-metrics/03-aarrr-and-google-s-heart-framework.md).
 
 **Heavy tail (power users)**: the small share of users who consume a large share of usage, and of AI cost. See [B5.1](../part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md).
+
+**Heuristic evaluation**: three to five experts independently inspect a design against usability heuristics, then merge and rate the problems. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
 **High-integrity commitment**: Marty Cagan's term for a rare delivery date a team promises only after enough discovery to be confident, and then keeps. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
 
@@ -366,6 +382,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Moat**: anything that lets you keep earning good margins even when rivals try to copy you. See [B5.2](../part-b/05-strategy-and-business/02-ai-native-strategy-and-moats.md).
 
+**Mockup**: a static, realistic-looking picture of a screen with final colours and fonts that you can't click. See [A6.3](../part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md).
+
 **Model routing**: sending each request to a different AI model depending on how hard or important it is, to save cost and time. See [B0.3](../part-b/00-foundations/03-choosing-models-capability-cost-latency-open-vs.md).
 
 **Moment that matters**: a step in a journey that strongly shapes how users feel about the whole experience. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
@@ -402,6 +420,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Pain point**: a moment where a user is confused, slowed down, worried or annoyed. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
 
+**Paper prototype**: hand-drawn screens on paper; a teammate plays "the computer" and swaps screens as the user taps. See [A6.3](../part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md).
+
 **pass@k and pass^k**: pass@k: the AI succeeds at least once in k tries; pass^k: it succeeds every time in k tries. See [B3.1](../part-b/03-quality/01-evals-the-ai-pm-s-most-important-skill.md).
 
 **Payback period**: how long a customer's profit takes to repay the cost of acquiring them. See [A8.4](../part-a/08-product-metrics/04-lean-analytics-one-metric-that-matters-and-stage.md).
@@ -413,6 +433,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Penetration**: the share of possible customers who actually use a kind of product. See [A3.1](../part-a/03-market-research/01-market-sizing-tam-sam-som.md).
 
 **Persona**: a short, research-based description of one type of user: goals, behaviours, context and frustrations. See [A1.3](../part-a/01-understanding-users-user-sense/03-personas-and-jobs-to-be-done.md).
+
+**Persona spectrum**: Microsoft's idea that a limitation can be permanent, temporary or situational, so accessible design helps many more people. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
 **Pilot purgatory**: when an AI project works in a demo or pilot but never reaches real use or measurable value. See [B2.1](../part-b/02-discovery-and-design/01-finding-ai-opportunities-and-when-not-to-use-ai.md).
 
@@ -429,6 +451,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Positioning map (perceptual map)**: a chart placing options on two dimensions customers care about, to reveal gaps. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
 
 **Positioning statement**: a short internal sentence naming the target customer, need, category, key value, main alternative and key difference. See [A3.3](../part-a/03-market-research/03-positioning.md).
+
+**POUR**: the four WCAG principles: content must be Perceivable, Operable, Understandable and Robust. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
 **Power (7 Powers)**: Hamilton Helmer's term for a moat: a benefit to you plus a barrier that stops rivals getting it. See [B5.2](../part-b/05-strategy-and-business/02-ai-native-strategy-and-moats.md).
 
@@ -520,11 +544,17 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Say–do gap**: the difference between what people say they do and what they actually do. See [A1.1](../part-a/01-understanding-users-user-sense/01-building-user-sense-and-empathy.md).
 
+**Screen reader**: software that reads the screen aloud (for example TalkBack on Android, VoiceOver on iPhone) for blind and low-vision users. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
+
+**Screen states**: the versions of a screen users actually meet: empty, loading, error, partial and full. See [A6.3](../part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md).
+
 **Screener**: a short questionnaire used to recruit the right research participants. See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
 
 **Sean Ellis test (40% test)**: a survey asking how users would feel if they could no longer use a product; 40%+ "very disappointed" is the common benchmark for fit. See [A4.4](../part-a/04-strategy-and-vision/04-product-market-fit.md).
 
 **Service blueprint**: a journey map extended to show the staff, processes and systems behind each step. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
+
+**Severity rating**: Nielsen's 0-4 score for a usability problem, from 0 (not a problem) to 4 (catastrophe: fix before release). See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
 **SFT (supervised fine-tuning)**: fine-tuning with input and ideal-output pairs. See [B1.4](../part-b/01-building-blocks/04-prompting-vs-rag-vs-fine-tuning-how-to-decide.md).
 
@@ -576,6 +606,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Theme (roadmap)**: a named group of related customer problems, such as "refund trust"; themes sit on the roadmap and features sit under them. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
 
+**Throwaway vs evolutionary prototype**: a throwaway prototype is built only to learn and then discarded; an evolutionary one is meant to grow into the real product. See [A6.3](../part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md).
+
 **Time horizon (AI agents)**: METR's measure of the length of task, in skilled-human time, that an AI agent completes about half the time. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
 
 **Time to first token (TTFT)**: seconds from sending a request to an AI model until the first word of the reply arrives. See [B0.3](../part-b/00-foundations/03-choosing-models-capability-cost-latency-open-vs.md).
@@ -610,6 +642,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Unit economics**: the money made or lost on one unit of the business, such as one customer or one task. See [B5.1](../part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md).
 
+**Usability heuristics (Nielsen's 10)**: Jakob Nielsen's ten rules of thumb for interface design, unchanged since 1994, such as visibility of system status and error prevention. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
+
 **Usability test**: watching someone try real tasks with a product or prototype, usually while thinking aloud. See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
 
 **Usage-based pricing**: charging for what a customer actually uses: tokens, calls, minutes or messages. See [B5.1](../part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md).
@@ -634,6 +668,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Walking skeleton**: the thinnest version of a product that works end to end, from the first user activity to the last. See [A6.2](../part-a/06-product-design-and-ux/02-user-story-mapping.md).
 
+**WCAG**: the W3C's Web Content Accessibility Guidelines; version 2.2 (October 2023) is current, with levels A, AA and AAA. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
+
 **Why–how ladder**: asking "why?" to broaden a problem towards the user's goal, or "how?" to narrow it towards solutions. See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
 
 **Willingness to pay (WTP)**: the most a customer would pay for the value they get. See [B5.1](../part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md).
@@ -641,6 +677,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Win-loss analysis**: interviewing buyers after a decision to learn why they chose you or a rival. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
 
 **WIP limit**: a cap on how many items a team works on at the same time. See [A5.3](../part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md).
+
+**Wireframe**: a simple grey-box drawing of a screen showing layout, content and actions, without final styling. See [A6.3](../part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md).
 
 **Wizard of Oz test**: a real-looking product where humans secretly do the work behind the screen. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
 

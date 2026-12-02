@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 540" width="780" height="540" font-family="Inter, Arial, sans-serif">
+<rect width="780" height="540" fill="#ffffff"/>
+<text x="20" y="28" font-size="15" fill="#111827" font-weight="bold">Annotated wireframe: "Set up refill reminder" (pharmacy app, mobile)</text>
+<text x="20" y="48" font-size="11" fill="#6B7280">Grey boxes, real words, numbered notes. The notes carry the behaviour a picture can't show.</text>
+<!-- phone -->
+<rect x="40" y="64" width="270" height="456" rx="22" fill="#F9FAFB" stroke="#9CA3AF" stroke-width="2"/>
+<rect x="56" y="84" width="238" height="30" rx="4" fill="#E5E7EB"/>
+<text x="68" y="104" font-size="12" fill="#111827" font-weight="bold">&#8592;  Refill reminder</text>
+<!-- prescription block -->
+<rect x="56" y="126" width="238" height="70" rx="6" fill="#E5E7EB"/>
+<rect x="66" y="136" width="50" height="50" rx="4" fill="#D1D5DB"/>
+<text x="91" y="166" font-size="9" fill="#6B7280" text-anchor="middle">photo</text>
+<text x="126" y="152" font-size="11" fill="#111827">Prescription: Dr. A. Rao</text>
+<text x="126" y="170" font-size="10" fill="#6B7280">Uploaded 2 Dec · Valid till Mar</text>
+<circle cx="286" cy="134" r="10" fill="#4F46E5"/><text x="286" y="138" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<!-- medicines -->
+<text x="56" y="216" font-size="11" fill="#374151" font-weight="bold">Medicines (as written → matched)</text>
+<rect x="56" y="224" width="238" height="40" rx="4" fill="#ffffff" stroke="#D1D5DB"/>
+<text x="66" y="240" font-size="10" fill="#111827">Telma 40 → Telmisartan 40 mg</text>
+<text x="66" y="255" font-size="10" fill="#6B7280">30 tablets · ₹ 210</text>
+<rect x="56" y="270" width="238" height="40" rx="4" fill="#ffffff" stroke="#D1D5DB"/>
+<text x="66" y="286" font-size="10" fill="#111827">Metformin 500 → Metformin 500 mg</text>
+<text x="66" y="301" font-size="10" fill="#6B7280">60 tablets · ₹ 95</text>
+<circle cx="286" cy="230" r="10" fill="#4F46E5"/><text x="286" y="234" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<!-- date -->
+<text x="56" y="332" font-size="11" fill="#374151" font-weight="bold">Remind me every month on</text>
+<rect x="56" y="340" width="238" height="34" rx="4" fill="#ffffff" stroke="#D1D5DB"/>
+<text x="66" y="361" font-size="11" fill="#111827">25th  ▾</text>
+<circle cx="286" cy="346" r="10" fill="#4F46E5"/><text x="286" y="350" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<!-- reassurance -->
+<rect x="56" y="386" width="238" height="36" rx="4" fill="#EEF2FF"/>
+<text x="66" y="402" font-size="10" fill="#111827">We'll never order or charge</text>
+<text x="66" y="415" font-size="10" fill="#111827">without your tap.</text>
+<circle cx="286" cy="392" r="10" fill="#4F46E5"/><text x="286" y="396" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+<!-- CTA -->
+<rect x="56" y="440" width="238" height="44" rx="8" fill="#4F46E5"/>
+<text x="175" y="467" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Set reminder</text>
+<circle cx="286" cy="446" r="10" fill="#111827"/><text x="286" y="450" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">5</text>
+<!-- notes -->
+<text x="350" y="84" font-size="13" fill="#111827" font-weight="bold">Annotations</text>
+<g font-size="11" fill="#374151">
+<circle cx="362" cy="110" r="10" fill="#4F46E5"/><text x="362" y="114" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<text x="382" y="106">If no prescription yet: show "Upload prescription"</text>
+<text x="382" y="121">(empty state). If upload fails: keep photo, show Retry.</text>
+<circle cx="362" cy="160" r="10" fill="#4F46E5"/><text x="362" y="164" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<text x="382" y="156">Show the name as written on the prescription first,</text>
+<text x="382" y="171">then the matched product. Low-confidence matches go</text>
+<text x="382" y="186">to pharmacist review (target: within 2 hours).</text>
+<circle cx="362" cy="226" r="10" fill="#4F46E5"/><text x="362" y="230" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<text x="382" y="222">Default = 5 days before last order's run-out date.</text>
+<text x="382" y="237">Dates 29-31 not offered (shorter months).</text>
+<circle cx="362" cy="276" r="10" fill="#4F46E5"/><text x="362" y="280" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+<text x="382" y="272">Wording tested on paper: "auto-refill" made 2 of 5</text>
+<text x="382" y="287">people expect automatic charges. Keep this line.</text>
+<circle cx="362" cy="326" r="10" fill="#111827"/><text x="362" y="330" fill="#ffffff" text-anchor="middle" font-weight="bold">5</text>
+<text x="382" y="322">Disabled until at least one medicine is confirmed.</text>
+<text x="382" y="337">On tap: confirmation screen + event "refill_reminder_set".</text>
+</g>
+<rect x="350" y="370" width="410" height="110" rx="8" fill="#F9FAFB" stroke="#E5E7EB"/>
+<text x="366" y="394" font-size="12" fill="#111827" font-weight="bold">What this wireframe deliberately leaves out</text>
+<text x="366" y="414" font-size="11" fill="#374151">• Colours, icons, fonts (decided later, with the design system)</text>
+<text x="366" y="432" font-size="11" fill="#374151">• Exact spacing and animation</text>
+<text x="366" y="450" font-size="11" fill="#374151">Kept on purpose: real words, real prices, every state,</text>
+<text x="366" y="468" font-size="11" fill="#374151">and one clearly dominant action.</text>
+</svg>

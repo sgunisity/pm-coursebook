@@ -391,3 +391,21 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [NN/g: User Story Mapping](https://www.nngroup.com/articles/user-story-mapping/): activities, steps, details and release lines.
 - [Gojko Adzic: Forget the walking skeleton, put it on crutches](https://gojko.net/2014/06/09/forget-the-walking-skeleton-put-it-on-crutches/): manual workarounds for thinner first slices.
 - [Atlassian: What is user story mapping?](https://www.atlassian.com/agile/product-management/story-mapping): a step-by-step guide for agile teams.
+
+## Added with A6.3 Wireframes and prototypes
+
+- [Houde and Hill, "What do Prototypes Prototype?" (1997)](https://creativetech.mat.ucsb.edu/readings/Prototypes_prototype.pdf): role, look and feel, and implementation prototypes.
+- [Sketching User Experiences](https://shop.elsevier.com/books/sketching-user-experiences-getting-the-design-right-and-the-right-design/buxton/978-0-12-374037-3) (2007), Bill Buxton: sketch many options before prototyping one.
+- [NN/g: UX Prototypes, Low Fidelity vs High Fidelity](https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/): the dimensions of fidelity and when to use each.
+- [NN/g: Paper Prototyping](https://www.nngroup.com/articles/paper-prototyping/): getting user data before you code.
+- [Colin Matthews on Lenny's Newsletter: A guide to AI prototyping for product managers (Jan 2025)](https://www.lennysnewsletter.com/p/a-guide-to-ai-prototyping-for-product): matching AI tools to prototype types.
+- [NN/g: Good from Afar, But Far from Good: AI Prototyping in Real Design Contexts (Oct 2025)](https://www.nngroup.com/articles/ai-prototyping/): what AI prototyping tools can and can't do.
+
+## Added with A6.4 Usability heuristics and accessibility
+
+- [NN/g: 10 Usability Heuristics for User Interface Design](https://www.nngroup.com/articles/ten-usability-heuristics/): Nielsen's list with modern examples.
+- [NN/g: How to Conduct a Heuristic Evaluation (2023)](https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/?lm=slips&pt=article): the step-by-step method.
+- [W3C: What's New in WCAG 2.2](https://w3.org/WAI/standards-guidelines/wcag/new-in-22/): the nine newest success criteria explained.
+- [Microsoft Inclusive Design toolkit](https://download.microsoft.com/download/b/0/d/b0d4bf87-09ce-4417-8f28-d60703d672ed/inclusive_toolkit_manual_final.pdf): the persona spectrum and designing for exclusion.
+- [WebAIM Million](https://webaim.org/projects/million/): yearly data on the most common accessibility errors.
+- [Don't Make Me Think, Revisited](https://www.sensible.com/buythebook.html) (3rd ed. 2014), Steve Krug: a short classic on usability and do-it-yourself testing.

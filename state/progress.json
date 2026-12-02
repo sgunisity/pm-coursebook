@@ -1,6 +1,6 @@
 {
   "status": "building",
-  "next_track": "B",
+  "next_track": "A",
   "chapters": [
     {
       "id": "A0.1",
@@ -248,9 +248,9 @@
       "section": "A6 Product Design and UX",
       "title": "Wireframes and prototypes",
       "path": "docs/part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-03",
+      "summary": "Wireframes vs mockups vs prototypes; four fidelity dimensions (visuals, interactivity, content, data); Houde & Hill role/look-and-feel/implementation; Cagan prototype types; annotated wireframes and states; task-based tests (~5 users); question-first prototype plan; AI prototyping limits (NN/g 2025); throwaway vs evolutionary."
     },
     {
       "id": "A6.4",
@@ -258,9 +258,9 @@
       "section": "A6 Product Design and UX",
       "title": "Usability heuristics and accessibility",
       "path": "docs/part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-03",
+      "summary": "Nielsen's 10 heuristics; heuristic evaluation (3-5 evaluators alone) and 0-4 severity; accessibility and Microsoft persona spectrum; WCAG 2.2 and POUR; WebAIM top errors; India SC digital-KYC ruling and RBI 2025, EU Accessibility Act; pre-launch usability + accessibility review."
     },
     {
       "id": "A6.5",
@@ -735,11 +735,6 @@
   ],
   "runs": [
     {
-      "date": "2026-11-23",
-      "mode": "DAILY",
-      "did": "Added B4.1 and A3.2"
-    },
-    {
       "date": "2026-11-24",
       "mode": "DAILY",
       "did": "Added A3.3 and B4.2"
@@ -783,6 +778,11 @@
       "date": "2026-12-02",
       "mode": "DAILY",
       "did": "Added A6.1 and A6.2 (both from track A; Part B complete)"
+    },
+    {
+      "date": "2026-12-03",
+      "mode": "DAILY",
+      "did": "Added A6.3 and A6.4 (both from track A; Part B complete)"
     }
   ]
 }

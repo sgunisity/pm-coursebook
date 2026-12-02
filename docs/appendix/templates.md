@@ -759,3 +759,43 @@ Slice 2: name · outcome · stories · rough size
 Later:
 Next re-walk date (after release 1):
 ```
+
+## Prototype plan card
+
+Use to plan one prototype round before you build anything. See [A6.3](../part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md).
+
+```text
+Feature / flow:
+Question (ends with "?"):
+Type:            role · look and feel · implementation
+Fidelity:        visuals ___ · interactivity ___ · content ___ · data ___  (low / medium / high, one line why)
+Prototype:       paper · wireframe · clickable · code · live-data / beta
+Throwaway or evolutionary:
+States included: empty · loading · error · success
+Task for testers (don't name the button):
+Testers (who, how many, how recruited):
+Pass line (set before testing):
+Round 1 result → decision:
+Round 2 result → decision:
+What this prototype can NOT tell us:
+```
+
+## Usability and accessibility review sheet
+
+Use for a half-day pre-launch review of one flow. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
+
+```text
+Flow and critical tasks:
+Platform / device / font size tested:
+Evaluators (3-5, working alone):
+Accessibility checks:  automated scan [ ]  screen reader [ ]  largest font / 200% zoom [ ]
+                       keyboard or switch [ ]  time limits and gestures [ ]
+Issue | Where | Heuristic (H1-H10) or WCAG check | Severity (avg 0-4) | Owner
+  1.
+  2.
+  3.
+Release blockers (severity 4 + anything that blocks assistive-tech users):
+Next sprint (severity 3):
+Backlog with owner and date (severity 1-2):
+Verify with: ___ users, incl. ___ who use assistive technology daily
+```

@@ -4,6 +4,12 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 3 Dec 2026 — Two new chapters: wireframes and prototypes, and usability heuristics and accessibility
+
+- **[A6.3 Wireframes and prototypes](part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md):** wireframes vs mockups vs prototypes, the four dimensions of fidelity, Houde and Hill's role / look-and-feel / implementation, Cagan's prototype types, annotated wireframes with every state, task-based testing, a question-first prototype plan, AI prototyping and its limits, throwaway vs evolutionary prototypes and India-specific testing conditions, with a pharmacy refill-reminder worked example and the Figma Make Design and Zerodha Kite Terminal Mode cases.
+- **[A6.4 Usability heuristics and accessibility](part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md):** Nielsen's ten heuristics with Indian app examples, running a heuristic evaluation with 0–4 severity ratings, the persona spectrum, WCAG 2.2 and POUR, the most common accessibility errors, India's 2025 digital-access ruling and RBI follow-up, the EU Accessibility Act, overlays and AI interfaces, with a bank account-opening worked example and the Supreme Court eKYC and FTC accessiBe cases.
+- 19 new glossary terms, two new templates (prototype plan card, usability and accessibility review sheet) and new reading-list entries.
+
 ## 2 Dec 2026 — Two new chapters: design thinking and the Double Diamond, and user story mapping
 
 - **[A6.1 Design thinking and the Double Diamond](part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md):** design thinking as people-first habits judged by outcomes, diverge then converge, Design Council's Discover–Define–Develop–Deliver and the narrow-waist problem statement, the d.school and NN/g modes, prototypes as questions, matching effort to the cost of being wrong, design sprints, the "innovation theatre" critique, systemic design and AI-cheap prototyping, with a school-fee reminders worked example and the UPI Circle and Sonos cases.

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 540" width="780" height="540" font-family="Inter, Arial, sans-serif">
+<rect width="780" height="540" fill="#ffffff"/>
+<text x="20" y="28" font-size="15" fill="#111827" font-weight="bold">Heuristic + accessibility review of one sign-up screen (generic)</text>
+<text x="20" y="48" font-size="11" fill="#6B7280">Each pin = one problem, tagged with a heuristic (H#) or WCAG check, and a severity (0-4).</text>
+<!-- phone -->
+<rect x="40" y="64" width="270" height="456" rx="22" fill="#F9FAFB" stroke="#9CA3AF" stroke-width="2"/>
+<rect x="56" y="84" width="238" height="30" rx="4" fill="#E5E7EB"/>
+<text x="68" y="104" font-size="12" fill="#111827" font-weight="bold">Verify your number</text>
+<!-- pin A: no progress -->
+<circle cx="286" cy="92" r="10" fill="#4F46E5"/><text x="286" y="96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">A</text>
+<!-- placeholder field -->
+<rect x="56" y="132" width="238" height="40" rx="4" fill="#ffffff" stroke="#E5E7EB"/>
+<text x="68" y="157" font-size="11" fill="#C4C9D1">Enter mobile number</text>
+<circle cx="286" cy="140" r="10" fill="#4F46E5"/><text x="286" y="144" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+<!-- otp boxes -->
+<g fill="#ffffff" stroke="#D1D5DB">
+<rect x="56" y="194" width="34" height="40" rx="4"/><rect x="96" y="194" width="34" height="40" rx="4"/>
+<rect x="136" y="194" width="34" height="40" rx="4"/><rect x="176" y="194" width="34" height="40" rx="4"/>
+<rect x="216" y="194" width="34" height="40" rx="4"/><rect x="256" y="194" width="34" height="40" rx="4"/>
+</g>
+<text x="56" y="252" font-size="10" fill="#9CA3AF">OTP sent</text>
+<circle cx="286" cy="252" r="10" fill="#4F46E5"/><text x="286" y="256" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">C</text>
+<!-- info icon -->
+<circle cx="72" cy="282" r="9" fill="none" stroke="#6B7280"/><text x="72" y="286" font-size="10" fill="#6B7280" text-anchor="middle">i</text>
+<text x="88" y="286" font-size="10" fill="#6B7280">Why we need this</text>
+<circle cx="200" cy="282" r="10" fill="#4F46E5"/><text x="200" y="286" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">D</text>
+<!-- error -->
+<rect x="56" y="306" width="238" height="34" rx="4" fill="#FEF2F2" stroke="#FCA5A5"/>
+<text x="68" y="327" font-size="11" fill="#B91C1C">Validation failed (E-1042)</text>
+<circle cx="286" cy="312" r="10" fill="#4F46E5"/><text x="286" y="316" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">E</text>
+<!-- tiny link + button -->
+<text x="56" y="372" font-size="9" fill="#9CA3AF">Change number</text>
+<circle cx="140" cy="369" r="10" fill="#4F46E5"/><text x="140" y="373" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">F</text>
+<rect x="56" y="440" width="238" height="44" rx="8" fill="#4F46E5"/>
+<text x="175" y="467" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Continue</text>
+<!-- findings table -->
+<text x="340" y="84" font-size="13" fill="#111827" font-weight="bold">Findings</text>
+<g font-size="11" fill="#374151">
+<text x="340" y="106" font-weight="bold" fill="#111827">Pin</text><text x="372" y="106" font-weight="bold" fill="#111827">Problem</text><text x="608" y="106" font-weight="bold" fill="#111827">Tag</text><text x="712" y="106" font-weight="bold" fill="#111827">Sev.</text>
+<line x1="340" y1="114" x2="760" y2="114" stroke="#E5E7EB"/>
+<text x="348" y="136">A</text><text x="372" y="136">No "Step 1 of 6" progress shown</text><text x="608" y="136">H1</text><text x="720" y="136">2</text>
+<text x="348" y="166">B</text><text x="372" y="160">Placeholder used as label; vanishes</text><text x="372" y="174">when typing; contrast too low</text><text x="608" y="160">WCAG labels,</text><text x="608" y="174">contrast</text><text x="720" y="166">3</text>
+<text x="348" y="204">C</text><text x="372" y="198">OTP expires in 30 s; no timer;</text><text x="372" y="212">"Resend" hidden until expiry</text><text x="608" y="198">H1, H9;</text><text x="608" y="212">WCAG timing</text><text x="716" y="204" font-weight="bold" fill="#4F46E5">4</text>
+<text x="348" y="242">D</text><text x="372" y="236">Info icon unnamed: screen reader</text><text x="372" y="250">just says "button"</text><text x="608" y="236">WCAG name,</text><text x="608" y="250">role, value</text><text x="720" y="242">3</text>
+<text x="348" y="280">E</text><text x="372" y="274">Error gives a code, not the cause</text><text x="372" y="288">or the fix</text><text x="608" y="274">H9</text><text x="720" y="280">3</text>
+<text x="348" y="318">F</text><text x="372" y="312">Tiny link: tap target under</text><text x="372" y="326">24 × 24 px; easy to miss</text><text x="608" y="312">WCAG 2.2</text><text x="608" y="326">target size</text><text x="720" y="318">2</text>
+<line x1="340" y1="342" x2="760" y2="342" stroke="#E5E7EB"/>
+</g>
+<rect x="340" y="360" width="420" height="124" rx="8" fill="#EEF2FF"/>
+<text x="356" y="384" font-size="12" fill="#111827" font-weight="bold">Triage</text>
+<text x="356" y="404" font-size="11" fill="#374151">Release blocker: C (severity 4: stops people finishing).</text>
+<text x="356" y="422" font-size="11" fill="#374151">Next sprint: B, D, E (severity 3).</text>
+<text x="356" y="440" font-size="11" fill="#374151">Backlog with owner: A, F (severity 2).</text>
+<text x="356" y="466" font-size="11" fill="#4F46E5">Most fixes also help sighted users on slow phones.</text>
+</svg>
