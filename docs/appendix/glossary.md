@@ -28,6 +28,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Anti-persona**: a description of a user you deliberately are not building for, so the team doesn't optimise for them. See [A1.3](../part-a/01-understanding-users-user-sense/03-personas-and-jobs-to-be-done.md).
 
+**Appetite (Shape Up)**: how much time a team is willing to spend on a problem, decided before the solution is shaped. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
+
 **Applied AI PM**: a PM who uses AI models to solve a user problem inside a product, such as a support assistant or AI search. See [B6.1](../part-b/06-the-ai-pm-role/01-ai-pm-careers-teams-and-using-ai-in-your-own-pm.md).
 
 **Approval fatigue**: when users are asked to approve AI actions so often that they click "yes" without really checking. See [B2.2](../part-b/02-discovery-and-design/02-ai-ux-patterns-chat-copilot-agent-ambient.md).
@@ -41,6 +43,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Assumption mapping**: plotting assumptions on importance × evidence to find the riskiest ones to test first (David Bland). See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
 
 **Assumption types (discovery)**: the five kinds of belief a solution depends on: desirability, viability, feasibility, usability and ethical. See [A2.1](../part-a/02-problem-discovery/01-continuous-discovery-and-opportunity-solution-tr.md).
+
+**Atomic design**: Brad Frost's way of building interfaces from small parts up: atoms, molecules, organisms, templates, pages. See [A6.5](../part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md).
 
 **Attitudinal vs behavioural research**: what people *say* (opinions, beliefs) vs what people *do* (actions you can observe or log). See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
 
@@ -112,6 +116,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Competitive alternatives**: everything a customer would use if your product didn't exist, including doing nothing (April Dunford). See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
 
+**Component (design system)**: a reusable interface building block, such as a button or input, with its states, variants and accessibility built in. See [A6.5](../part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md).
+
 **Concierge test**: delivering a service by hand to a few customers who know it's manual, before building software. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
 
 **Confidence threshold**: a cut-off score above which the AI acts on its own and below which a human decides. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
@@ -168,6 +174,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **DAU / MAU**: daily active users / monthly active users. DAU ÷ MAU shows how often people come back ("stickiness"). See [A8.1](../part-a/08-product-metrics/01-metric-basics-leading-lagging-input-output-vanit.md).
 
+**Decision log**: a dated list in a PRD of what was decided, changed or ruled out, and why. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
+
 **DEEP backlog**: a healthy backlog: Detailed appropriately, Estimated, Emergent, Prioritised. See [A5.3](../part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md).
 
 **Degenerate feedback loop**: when a model's own outputs shape the data it later learns from, so its mistakes or biases grow. See [B4.1](../part-b/04-data-safety-and-law/01-data-strategy-and-feedback-loops.md).
@@ -176,9 +184,19 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Design brief**: a short, agreed description of the problem to solve, for whom, and how you'll know it's solved; the narrow point between the two diamonds. See [A6.1](../part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md).
 
+**Design critique**: a structured session where people give feedback on a design against its goals, kept separate from approval. See [A6.5](../part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md).
+
+**Design debt**: the pile-up of inconsistent or outdated design (many button styles, several date pickers) that slows teams and confuses users. See [A6.5](../part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md).
+
+**Design QA**: checking the built product against the agreed design on real devices before launch. See [A6.5](../part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md).
+
 **Design sprint**: a five-day process from Google Ventures that takes a team from a big question to a prototype tested with real users. See [A6.1](../part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md).
 
+**Design system**: shared design decisions, reusable components, patterns, guidelines and code, plus the people who maintain them. See [A6.5](../part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md).
+
 **Design thinking**: a people-first way of solving problems: understand users, frame the problem, try many ideas, test cheap versions, learn, repeat. See [A6.1](../part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md).
+
+**Design token**: a named design decision stored as data (such as color.action.primary) that tools turn into code for every platform. See [A6.5](../part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md).
 
 **Desired outcome**: the one measurable change a product team is trying to cause, such as a higher renewal rate; the root of an opportunity solution tree. See [A2.1](../part-a/02-problem-discovery/01-continuous-discovery-and-opportunity-solution-tr.md).
 
@@ -205,6 +223,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Drift**: quality slowly changing over time because users, data or the model changed. See [B3.2](../part-b/03-quality/02-ai-product-metrics-and-production-monitoring.md).
 
 **Drip pricing**: showing a low price first and adding fees step by step until checkout; named as a dark pattern in India's 2023 guidelines. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
+
+**Edge case**: an unusual but possible situation the product must handle, such as no internet, a partial payment or a very long name. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
 
 **Eight-beat AI answer**: this book's structure for AI product cases: clarify, user and job, AI fit, design and failure path, evals, metrics, risks and rollout, summary. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
 
@@ -283,6 +303,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Guiding policy**: the overall approach a strategy chooses to deal with a challenge; it rules some options out. See [A4.2](../part-a/04-strategy-and-vision/02-good-strategy-vs-bad-strategy-the-kernel.md).
 
 **Hallucination**: when an AI states something false as if it were true. See [B0.1](../part-b/00-foundations/01-what-makes-ai-products-different.md).
+
+**Handoff (design)**: the moment designs move to engineering; best done as a walkthrough of flows, states and edge cases. See [A6.5](../part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md).
 
 **Health metric**: a number you keep in a safe range (uptime, payment success) instead of putting it in OKRs; you act only when it leaves the range. See [A4.3](../part-a/04-strategy-and-vision/03-okrs-and-goal-setting.md).
 
@@ -392,6 +414,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **MVP (minimum viable product)**: the smallest thing you can put in front of real users to learn whether they'll use or pay for it (Eric Ries). See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
 
+**Non-functional requirement (NFR)**: a quality the product must have, such as speed, reliability, security, accessibility, language support or compliance. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
+
+**Non-goal**: something a piece of work deliberately won't do, written down with a reason to stop scope creep. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
+
 **North Star metric**: the one number that best captures the value customers get from your product. See [A8.2](../part-a/08-product-metrics/02-north-star-metric-and-metric-trees.md).
 
 **Now / Next / Later roadmap**: a roadmap with three time horizons instead of dates: being worked on, coming soon, further out; detail and confidence fade left to right. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
@@ -401,6 +427,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **OKR (Objectives and Key Results)**: a goal-setting method pairing a qualitative objective with 2–4 measurable key results, usually set quarterly. See [A4.3](../part-a/04-strategy-and-vision/03-okrs-and-goal-setting.md).
 
 **OMTM (One Metric That Matters)**: the single number a team focuses on for the current stage of the business (from *Lean Analytics*). See [A8.4](../part-a/08-product-metrics/04-lean-analytics-one-metric-that-matters-and-stage.md).
+
+**One-pager**: a short, early version of a PRD used to agree the problem and the bet before detailed work starts. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
 
 **Online eval**: an automatic quality check run on a sample of real production traffic. See [B3.2](../part-b/03-quality/02-ai-product-metrics-and-production-monitoring.md).
 
@@ -438,6 +466,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Pilot purgatory**: when an AI project works in a demo or pilot but never reaches real use or measurable value. See [B2.1](../part-b/02-discovery-and-design/01-finding-ai-opportunities-and-when-not-to-use-ai.md).
 
+**Pitch (Shape Up)**: Basecamp's alternative to a PRD: problem, appetite, solution, rabbit holes and no-gos. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
+
 **Platform (model) PM**: a PM for the AI itself (a model, an API or developer tools), whose users are mostly developers. See [B6.1](../part-b/06-the-ai-pm-role/01-ai-pm-careers-teams-and-using-ai-in-your-own-pm.md).
 
 **Platform risk**: the danger that a company you depend on (a model provider, an app store) changes terms, prices, or competes with you. See [B5.2](../part-b/05-strategy-and-business/02-ai-native-strategy-and-moats.md).
@@ -456,11 +486,15 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Power (7 Powers)**: Hamilton Helmer's term for a moat: a benefit to you plus a barrier that stops rivals getting it. See [B5.2](../part-b/05-strategy-and-business/02-ai-native-strategy-and-moats.md).
 
+**PRD (product requirements document)**: a living document explaining the problem, goals, non-goals, success metrics and requirements for a feature. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
+
 **Preprint**: a research paper shared publicly (often on arXiv) before formal peer review; fast and useful, but not yet checked. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
 
 **Pretotyping**: Alberto Savoia's term for faking a product cheaply to test whether people will really use it, before building a prototype. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
 
 **Pretraining**: the first, most expensive stage of building an LLM, where it learns to predict the next token across vast amounts of text. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
+
+**PR/FAQ**: Amazon's working-backwards document: an imagined press release plus FAQs, written before building. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
 
 **Pricing unit (value metric)**: the thing a customer is charged for: seats, usage, credits, tasks or outcomes. See [B5.1](../part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md).
 
@@ -566,6 +600,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Span**: one step inside a trace, such as a single model call or tool call. See [B3.2](../part-b/03-quality/02-ai-product-metrics-and-production-monitoring.md).
 
+**Spec-driven development**: building software with AI coding agents from a written spec, then a plan, then small tasks checked by a person. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
+
 **STAR method**: a shape for behavioural interview answers: situation, task, action, result. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
 
 **Status quo (competitor)**: the customer carrying on with what they do today; often the alternative that wins most deals. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
@@ -601,6 +637,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Take-home (interview)**: an assignment done outside the interview, such as a short PRD or a prototype link. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
 
 **TAM (total addressable market)**: everyone who could ever pay for this kind of product, if you had no limits. See [A3.1](../part-a/03-market-research/01-market-sizing-tam-sam-som.md).
+
+**Team models (design system)**: ways to run a design system: solitary (one team), centralised (a dedicated team) or federated (shared across teams). See [A6.5](../part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md).
+
+**Tech spec (engineering design doc)**: the engineers' document explaining how a feature will be built: architecture, data, APIs and risks. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
 
 **Temperature**: a setting that controls how varied an AI model's answers are; low is predictable, high is creative. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
 

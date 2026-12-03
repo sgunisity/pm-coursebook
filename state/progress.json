@@ -1,6 +1,6 @@
 {
   "status": "building",
-  "next_track": "A",
+  "next_track": "B",
   "chapters": [
     {
       "id": "A0.1",
@@ -268,9 +268,9 @@
       "section": "A6 Product Design and UX",
       "title": "Working with designers and design systems",
       "path": "docs/part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-04",
+      "summary": "Working with designers: problems not solutions, five-part brief, goal-based critique, handoff and design QA; design systems as tokens, components, patterns, docs and code; atomic design; W3C design tokens; follow/extend/break; team models (Curtis); adoption metrics; AI/MCP; Liquid Glass and Razorpay Blade cases."
     },
     {
       "id": "A7.1",
@@ -278,9 +278,9 @@
       "section": "A7 Execution and Delivery",
       "title": "PRDs and specs",
       "path": "docs/part-a/07-execution-and-delivery/01-prds-and-specs.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-04",
+      "summary": "PRDs and specs: shared understanding and decisions on record; one-pager to PRD to tech spec to stories; 14-section anatomy; testable P0/P1/P2 requirements; non-goals with reasons; non-functional requirements; living doc and decision log; PR/FAQ and Shape Up pitch; AI feature specs and spec-driven development; CrowdStrike and NPCI cases."
     },
     {
       "id": "A7.2",
@@ -735,11 +735,6 @@
   ],
   "runs": [
     {
-      "date": "2026-11-24",
-      "mode": "DAILY",
-      "did": "Added A3.3 and B4.2"
-    },
-    {
       "date": "2026-11-25",
       "mode": "DAILY",
       "did": "Added B4.3 and A3.4"
@@ -783,6 +778,11 @@
       "date": "2026-12-03",
       "mode": "DAILY",
       "did": "Added A6.3 and A6.4 (both from track A; Part B complete)"
+    },
+    {
+      "date": "2026-12-04",
+      "mode": "DAILY",
+      "did": "Added A6.5 and A7.1 (both from track A; Part B complete)"
     }
   ]
 }

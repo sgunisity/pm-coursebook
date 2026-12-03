@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Inter, Arial, sans-serif">
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text x="320" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">What a design system is made of</text>
+  <!-- layers -->
+  <rect x="40" y="60" width="380" height="64" rx="10" fill="#F3F4F6" stroke="#9CA3AF"/>
+  <text x="230" y="87" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Product screens</text>
+  <text x="230" y="108" text-anchor="middle" font-size="12" fill="#374151">Built by each squad: bill pay, KYC, loan offer</text>
+  <rect x="40" y="134" width="380" height="64" rx="10" fill="#F3F4F6" stroke="#9CA3AF"/>
+  <text x="230" y="161" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Patterns</text>
+  <text x="230" y="182" text-anchor="middle" font-size="12" fill="#374151">Recipes: login, checkout, filters, error page</text>
+  <rect x="40" y="208" width="380" height="64" rx="10" fill="#F3F4F6" stroke="#9CA3AF"/>
+  <text x="230" y="235" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Components (design + code)</text>
+  <text x="230" y="256" text-anchor="middle" font-size="12" fill="#374151">Button, input, card: all states and accessibility built in</text>
+  <rect x="40" y="282" width="380" height="64" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="230" y="309" text-anchor="middle" font-size="15" font-weight="700" fill="#4F46E5">Design tokens</text>
+  <text x="230" y="330" text-anchor="middle" font-size="12" fill="#374151">color.action.primary · spacing.4 · font.body · radius.md</text>
+  <text x="230" y="372" text-anchor="middle" font-size="12" font-style="italic" fill="#4F46E5">Change a token once → every component and screen updates</text>
+  <!-- side column -->
+  <rect x="440" y="60" width="170" height="286" rx="10" fill="#ffffff" stroke="#9CA3AF" stroke-dasharray="5 4"/>
+  <text x="525" y="86" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">Keeps it alive</text>
+  <text x="456" y="120" font-size="12" fill="#374151">• Guidelines and docs</text>
+  <text x="464" y="137" font-size="11" fill="#6B7280">(for people and AI agents)</text>
+  <text x="456" y="168" font-size="12" fill="#374151">• Contribution path</text>
+  <text x="464" y="185" font-size="11" fill="#6B7280">(follow, extend or break)</text>
+  <text x="456" y="216" font-size="12" fill="#374151">• Versions and</text>
+  <text x="464" y="233" font-size="12" fill="#374151">release notes</text>
+  <text x="456" y="264" font-size="12" fill="#374151">• Adoption metrics</text>
+  <text x="464" y="281" font-size="11" fill="#6B7280">(coverage, one-offs)</text>
+  <text x="456" y="312" font-size="12" fill="#374151">• A small owning team</text>
+  <!-- arrows -->
+  <path d="M230 278 L230 276" stroke="#4F46E5"/>
+  <text x="320" y="410" text-anchor="middle" font-size="12" fill="#6B7280">Read bottom to top: each layer is assembled from the one below it.</text>
+</svg>

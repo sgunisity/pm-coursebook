@@ -409,3 +409,23 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [Microsoft Inclusive Design toolkit](https://download.microsoft.com/download/b/0/d/b0d4bf87-09ce-4417-8f28-d60703d672ed/inclusive_toolkit_manual_final.pdf): the persona spectrum and designing for exclusion.
 - [WebAIM Million](https://webaim.org/projects/million/): yearly data on the most common accessibility errors.
 - [Don't Make Me Think, Revisited](https://www.sensible.com/buythebook.html) (3rd ed. 2014), Steve Krug: a short classic on usability and do-it-yourself testing.
+
+## Added with A6.5 Working with designers and design systems
+
+- [Atomic Design](https://atomicdesign.bradfrost.com/chapter-2/), Brad Frost: free online book on building interfaces from atoms to pages.
+- [NN/g: Design Systems 101](https://www.nngroup.com/articles/design-systems-101/): style guides vs component and pattern libraries.
+- [Nathan Curtis: Team models for scaling a design system](https://eightshapes.com/articles/team-models-for-scaling-a-design-system): solitary, centralised and federated models.
+- [Nathan Curtis: The fallacy of federated design systems](https://nathanacurtis.substack.com/p/the-fallacy-of-federated-design-systems-23b9a9a05542): why shared ownership still needs dedicated people.
+- [Design Tokens specification 2025.10](https://www.designtokens.org/tr/2025.10/) (W3C Community Group, Oct 2025): the first stable shared format for design tokens.
+- [Figma: How Razorpay sharpened developer workflows](https://www.figma.com/blog/how-razorpay-sharpened-developer-workflows/): an Indian design system with team sizes and adoption targets.
+- [zeroheight: State of AI in Design Systems](https://zeroheight.com/resources/state-of-ai-in-design-systems/) (2026): vendor survey on AI use, MCP servers and documentation readiness.
+
+## Added with A7.1 PRDs and specs
+
+- [Werner Vogels: Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html) (2006): Amazon's press release, FAQ and customer experience documents.
+- [Working Backwards](https://www.workingbackwards.com/), Colin Bryar & Bill Carr: Amazon's PR/FAQ and document culture.
+- [Shape Up](https://basecamp.com/shapeup/1.5-chapter-06), Ryan Singer: the pitch (problem, appetite, solution, rabbit holes, no-gos).
+- [Lenny's Newsletter: My favorite PM templates](https://www.lennysnewsletter.com/p/my-favorite-templates-issue-37): includes one-pagers and PRDs from well-known companies.
+- [Figma: Prototypes are the new PRDs](https://www.figma.com/blog/prototypes-are-the-new-prds/): the prototype-led view (from a tool vendor).
+- [GitHub Spec Kit](https://github.github.com/spec-kit/): spec-driven development with AI coding agents.
+- [Agarwal et al.: Spec-Driven Development as Prescribed and as Practiced](https://arxiv.org/pdf/2608.25202) (2026 preprint): how teams actually write and maintain specs for AI agents.

@@ -4,6 +4,12 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 4 Dec 2026 — Two new chapters: working with designers and design systems, and PRDs and specs
+
+- **[A6.5 Working with designers and design systems](part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md):** what product designers do, bringing problems not solutions, a five-part problem brief, goal-based design critique, handoff and design QA, design systems as tokens, components, patterns and shared code, atomic design, the W3C design tokens format, follow/extend/break decisions, Nathan Curtis's team models, running a system like a product, designing for Indian languages and devices, and AI agents using design systems, with a lending-app business case and the Apple Liquid Glass and Razorpay Blade cases.
+- **[A7.1 PRDs and specs](part-a/07-execution-and-delivery/01-prds-and-specs.md):** what a PRD is for, the one-pager to tech spec ladder, a 14-section anatomy, testable P0/P1/P2 requirements, non-goals with reasons, non-functional requirements, keeping specs alive, Amazon's PR/FAQ and Shape Up's pitch, extra sections for AI features, spec-driven development with AI coding agents and India-specific checks, with a digital-khata reminders worked example and the CrowdStrike and NPCI UPI-limits cases.
+- 20 new glossary terms, two new templates (design brief and system check card, one-page PRD) and new reading-list entries.
+
 ## 3 Dec 2026 — Two new chapters: wireframes and prototypes, and usability heuristics and accessibility
 
 - **[A6.3 Wireframes and prototypes](part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md):** wireframes vs mockups vs prototypes, the four dimensions of fidelity, Houde and Hill's role / look-and-feel / implementation, Cagan's prototype types, annotated wireframes with every state, task-based testing, a question-first prototype plan, AI prototyping and its limits, throwaway vs evolutionary prototypes and India-specific testing conditions, with a pharmacy refill-reminder worked example and the Figma Make Design and Zerodha Kite Terminal Mode cases.

@@ -799,3 +799,52 @@ Next sprint (severity 3):
 Backlog with owner and date (severity 1-2):
 Verify with: ___ users, incl. ___ who use assistive technology daily
 ```
+
+## Design brief and system check card
+
+Use when you bring a new problem to a designer, and again at design review. See [A6.5](../part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md).
+
+```text
+Problem brief
+  Who (user and situation):
+  What goes wrong today (evidence: data, quotes, recordings):
+  Why it matters (business number):
+  Constraints (deadline, tech, legal, brand):
+  Success metric + guardrail:
+
+Design review (goal -> observation -> why it matters -> question)
+  Goal restated:
+  Feedback 1:
+  Feedback 2:
+  Decision needed today? (critique or approval):
+
+System check, per new screen
+  Follow / extend / break:
+  New component or variant needed:      Contribute back to system? [ ]
+  All states designed: loading [ ] empty [ ] error [ ] offline [ ] large font [ ]
+  Design QA on real devices before launch: owner ___ date ___
+```
+
+## One-page PRD
+
+Use to agree the bet before detailed work, then grow it into a full PRD. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
+
+```text
+Title:                       Status: Draft / In review / Approved / Shipped
+Owner:                       Last updated:
+1. Summary (3 sentences: problem, idea, expected result):
+2. Problem and evidence (facts vs assumptions):
+3. Why now:
+4. Goals:
+   Non-goals (each with a reason):
+5. Success metrics: primary ___ (baseline -> target)  input ___  guardrails ___
+6. Users and use cases:
+7. Requirements:  # | requirement as testable user outcome | P0/P1/P2
+8. Non-functional: speed (device, network) | peak load | privacy/DPDP | accessibility | languages | compliance
+9. Design links:
+10. Edge cases and failure behaviour:
+11. Analytics events needed:
+12. Rollout: phases, feature flag, rollback, who is told
+13. Risks / open questions (owner, date):
+14. Decision log (date: decision, reason):
+```
