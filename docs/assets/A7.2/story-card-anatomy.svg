@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" font-family="Inter, Arial, sans-serif">
+  <rect width="640" height="520" fill="#ffffff"/>
+  <text x="320" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">Anatomy of a user story</text>
+  <!-- Front of card -->
+  <text x="40" y="62" font-size="12" font-weight="700" fill="#6B7280">FRONT: THE CARD (value)</text>
+  <rect x="40" y="70" width="270" height="250" rx="8" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.5"/>
+  <rect x="56" y="84" width="180" height="14" rx="3" fill="#D1D5DB"/>
+  <text x="56" y="122" font-size="12" font-weight="700" fill="#4F46E5">As a</text>
+  <text x="56" y="138" font-size="12" fill="#374151">weekly shopper (who)</text>
+  <text x="56" y="168" font-size="12" font-weight="700" fill="#4F46E5">I want</text>
+  <text x="56" y="184" font-size="12" fill="#374151">to add my last order to my</text>
+  <text x="56" y="200" font-size="12" fill="#374151">cart in one tap (what)</text>
+  <rect x="50" y="214" width="250" height="62" rx="6" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="62" y="234" font-size="12" font-weight="700" fill="#4F46E5">so that</text>
+  <text x="62" y="250" font-size="12" fill="#374151">my weekly shop takes seconds,</text>
+  <text x="62" y="266" font-size="12" fill="#374151">not minutes (why)</text>
+  <text x="56" y="302" font-size="11" fill="#6B7280">Links: PRD · design · story map slice</text>
+  <!-- Back of card -->
+  <text x="330" y="62" font-size="12" font-weight="700" fill="#6B7280">BACK: CONFIRMATION (checks)</text>
+  <rect x="330" y="70" width="270" height="250" rx="8" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.5"/>
+  <text x="346" y="96" font-size="12" font-weight="700" fill="#111827">Rules</text>
+  <text x="346" y="116" font-size="11" fill="#374151">✓ Adds last delivered order</text>
+  <text x="346" y="134" font-size="11" fill="#374151">✓ Uses today's prices</text>
+  <text x="346" y="152" font-size="11" fill="#374151">✓ Asks: add to or replace cart?</text>
+  <text x="346" y="170" font-size="11" fill="#374151">✓ Opens in 2 s on 2 GB phone, 4G</text>
+  <text x="346" y="196" font-size="12" font-weight="700" fill="#111827">Scenario (risky case)</text>
+  <rect x="346" y="204" width="238" height="70" rx="4" fill="#F3F4F6"/>
+  <text x="356" y="222" font-size="11" fill="#374151"><tspan font-weight="700" fill="#4F46E5">Given</tspan> atta was ₹62, now ₹65</text>
+  <text x="356" y="242" font-size="11" fill="#374151"><tspan font-weight="700" fill="#4F46E5">When</tspan> I reorder</text>
+  <text x="356" y="262" font-size="11" fill="#374151"><tspan font-weight="700" fill="#4F46E5">Then</tspan> cart shows ₹65 + a note</text>
+  <text x="346" y="302" font-size="11" fill="#6B7280">3–8 checks · each pass or fail</text>
+  <!-- conversation arrow -->
+  <line x1="310" y1="195" x2="330" y2="195" stroke="#4F46E5" stroke-width="2"/>
+  <text x="320" y="345" text-anchor="middle" font-size="12" fill="#374151">The <tspan font-weight="700">conversation</tspan> (PM + engineer + tester) connects the two sides</text>
+  <!-- DoD strip -->
+  <rect x="40" y="370" width="560" height="96" rx="8" fill="#F9FAFB" stroke="#9CA3AF" stroke-dasharray="5 4" stroke-width="1.5"/>
+  <text x="56" y="394" font-size="12" font-weight="700" fill="#111827">Definition of Done: the same for every story</text>
+  <rect x="56" y="408" width="120" height="40" rx="6" fill="#E5E7EB"/>
+  <text x="116" y="432" text-anchor="middle" font-size="11" fill="#374151">Code reviewed</text>
+  <rect x="186" y="408" width="120" height="40" rx="6" fill="#E5E7EB"/>
+  <text x="246" y="432" text-anchor="middle" font-size="11" fill="#374151">Tests pass</text>
+  <rect x="316" y="408" width="130" height="40" rx="6" fill="#E5E7EB"/>
+  <text x="381" y="432" text-anchor="middle" font-size="11" fill="#374151">Events verified</text>
+  <rect x="456" y="408" width="128" height="40" rx="6" fill="#E5E7EB"/>
+  <text x="520" y="432" text-anchor="middle" font-size="11" fill="#374151">Accessible</text>
+  <text x="320" y="498" text-anchor="middle" font-size="12" fill="#374151">Accepted = its own acceptance criteria <tspan font-weight="700" fill="#4F46E5">+</tspan> the Definition of Done</text>
+</svg>

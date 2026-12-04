@@ -4,6 +4,12 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 5 Dec 2026 — Two new chapters: user stories and acceptance criteria, and agile, Scrum and Kanban
+
+- **[A7.2 User stories and acceptance criteria](part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md):** stories as card, conversation and confirmation, the who / what / why template and job stories, INVEST, acceptance criteria as rules lists and Given / When / Then scenarios, an edge-case checklist, epics vs stories vs tasks, vertical splitting patterns, example mapping, acceptance criteria vs Definition of Done, AI-feature criteria as eval thresholds and using AI to draft stories, with a grocery reorder worked example and the New Zealand leap-day outage and NPCI UPI API-limits cases.
+- **[A7.3 Agile, Scrum and Kanban](part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md):** the Agile Manifesto and short feedback loops, Scrum's accountabilities, events, timeboxes and commitments, the PM's role at each event, Kanban's three practices, WIP limits and four flow metrics, Little's Law, Scrum vs Kanban vs Scrumban vs Shape Up, dual-track agile, velocity misuse, scaling, agile in Indian IT services and AI as an amplifier of delivery, with a payments-team worked example and the Cashfree and Shopify cases.
+- 24 new glossary terms, two new templates (user story card, delivery health check) and new reading-list entries.
+
 ## 4 Dec 2026 — Two new chapters: working with designers and design systems, and PRDs and specs
 
 - **[A6.5 Working with designers and design systems](part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md):** what product designers do, bringing problems not solutions, a five-part problem brief, goal-based design critique, handoff and design QA, design systems as tokens, components, patterns and shared code, atomic design, the W3C design tokens format, follow/extend/break decisions, Nathan Curtis's team models, running a system like a product, designing for Indian languages and devices, and AI agents using design systems, with a lending-app business case and the Apple Liquid Glass and Razorpay Blade cases.

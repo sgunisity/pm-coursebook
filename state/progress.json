@@ -1,6 +1,6 @@
 {
   "status": "building",
-  "next_track": "B",
+  "next_track": "A",
   "chapters": [
     {
       "id": "A0.1",
@@ -288,9 +288,9 @@
       "section": "A7 Execution and Delivery",
       "title": "User stories and acceptance criteria",
       "path": "docs/part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-05",
+      "summary": "User stories (3 Cs: card, conversation, confirmation; who/what/why; job stories), INVEST, acceptance criteria as rules lists and Given/When/Then, edge-case checklist, epic/story/task levels, vertical splitting patterns, example mapping, AC vs Definition of Done, AI-feature AC as eval thresholds, story points caveats; leap-day fuel outage and NPCI UPI API-limit cases."
     },
     {
       "id": "A7.3",
@@ -298,9 +298,9 @@
       "section": "A7 Execution and Delivery",
       "title": "Agile, Scrum and Kanban",
       "path": "docs/part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-05",
+      "summary": "Agile Manifesto values, short feedback loops/empiricism; Scrum (10 or fewer, PO/SM/Developers, five events with timeboxes, artifacts and commitments, PM's role, outcome Sprint Goals); Kanban (three practices, WIP limits, four flow metrics, SLE), Little's Law; Scrum vs Kanban vs Scrumban vs Shape Up; dual-track, velocity misuse, scaling, AI as amplifier (DORA); Cashfree and Shopify cases."
     },
     {
       "id": "A7.4",
@@ -735,11 +735,6 @@
   ],
   "runs": [
     {
-      "date": "2026-11-25",
-      "mode": "DAILY",
-      "did": "Added B4.3 and A3.4"
-    },
-    {
       "date": "2026-11-26",
       "mode": "DAILY",
       "did": "Added A4.1 and B5.1"
@@ -783,6 +778,11 @@
       "date": "2026-12-04",
       "mode": "DAILY",
       "did": "Added A6.5 and A7.1 (both from track A; Part B complete)"
+    },
+    {
+      "date": "2026-12-05",
+      "mode": "DAILY",
+      "did": "Added A7.2 and A7.3 (both from track A; Part B complete)"
     }
   ]
 }

@@ -848,3 +848,43 @@ Owner:                       Last updated:
 13. Risks / open questions (owner, date):
 14. Decision log (date: decision, reason):
 ```
+
+## User story card
+
+Use for any story with real risk (money, dates, limits, permissions). See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
+
+```text
+Title:
+Links: PRD ___  design ___  story map slice ___
+As a [specific type of user]
+I want [goal, not a button]
+so that [reason / value]
+
+Acceptance criteria (rules, 3-8):
+- 
+Scenarios (for risky cases):
+  Given ___  When ___  Then ___
+Edge-case check: empty state | errors | limits | dates | retries |
+  permissions | device & network | language & accessibility | tracking | outside rules
+Open questions (owner, date):
+INVEST: Independent / Negotiable / Valuable / Estimable / Small / Testable
+Done = these criteria + the team's Definition of Done
+```
+
+## Delivery health check
+
+Use every few sprints, or when a team feels busy but slow. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
+
+```text
+Team:                    Period:              Rhythm: Scrum / Kanban / hybrid
+Work in progress (WIP):         Throughput (items/week):
+Cycle time = WIP / throughput:   Median actual: ___  85th percentile: ___
+Oldest item in progress (age, column):
+Unplanned work share (% of capacity):
+Sprint goals met (last 6):      Committed items carried over (%):
+Where do items wait longest? (column):
+Current WIP limits:             Expedite lane limit:
+Discovery time protected this sprint? (yes/no, what):
+One change to try next (owner):
+How we'll know it worked (metric, by when):
+```

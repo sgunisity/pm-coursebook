@@ -429,3 +429,23 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [Figma: Prototypes are the new PRDs](https://www.figma.com/blog/prototypes-are-the-new-prds/): the prototype-led view (from a tool vendor).
 - [GitHub Spec Kit](https://github.github.com/spec-kit/): spec-driven development with AI coding agents.
 - [Agarwal et al.: Spec-Driven Development as Prescribed and as Practiced](https://arxiv.org/pdf/2608.25202) (2026 preprint): how teams actually write and maintain specs for AI agents.
+
+## Added with A7.2 User stories and acceptance criteria
+
+- [User Stories Applied](https://www.mountaingoatsoftware.com/books/user-stories-applied) (2004), Mike Cohn: the classic on writing, splitting and estimating stories.
+- [Ron Jeffries: Essential XP: Card, Conversation, Confirmation](https://ronjeffries.com/xprog/articles/expcardconversationconfirmation) (2001): the three Cs of a user story.
+- [Bill Wake: INVEST in Good Stories, and SMART Tasks](https://xp123.com/?p=67) (2003): the INVEST checklist.
+- [Mike Cohn: Why the three-part user story template works so well](https://www.mountaingoatsoftware.com/blog/why-the-three-part-user-story-template-works-so-well): origins of "As a… I want… so that…".
+- [Martin Fowler: Given When Then](https://martinfowler.com/bliki/GivenWhenThen.html) (2013): the BDD scenario format.
+- [Matt Wynne: Introducing Example Mapping](https://cucumber.io/blog/example-mapping-introduction): rules, examples and questions for a story.
+- [The Humanizing Work Show: How to split a user story](https://the-humanizing-work-show.castos.com/episodes/175-how-to-split-a-user-story): story-splitting patterns.
+
+## Added with A7.3 Agile, Scrum and Kanban
+
+- [Manifesto for Agile Software Development](https://agilemanifesto.org/) (2001) and its [principles](https://agilemanifesto.org/principles.html).
+- [The Scrum Guide 2020](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf), Ken Schwaber & Jeff Sutherland: the official definition of Scrum.
+- [The Kanban Guide](https://kanbanguides.org/english/), Daniel Vacanti, John Coleman and others: three practices and four flow metrics.
+- [Kanban: Successful Evolutionary Change for Your Technology Business](https://www.projectmanagement.com/books/461881/kanban--successful-evolutionary-change-for-your-technology-business) (2010), David J. Anderson: Kanban for software teams.
+- [Jeff Patton: Dual-track development](https://jpattonassociates.com/dual-track-development/) (2017): discovery and delivery as one team's work.
+- [Ron Jeffries: Story Points Revisited](https://ronjeffries.com/articles/019-01ff/story-points/Index.html) (2019): how story points get misused.
+- [DORA 2025: State of AI-assisted Software Development](https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf): how AI changes software delivery.

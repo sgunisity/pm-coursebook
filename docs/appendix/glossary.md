@@ -4,6 +4,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **AARRR (pirate metrics)**: five stages of a customer's life with your product: Acquisition, Activation, Retention, Referral, Revenue. See [A8.3](../part-a/08-product-metrics/03-aarrr-and-google-s-heart-framework.md).
 
+**Acceptance criteria (AC)**: the specific, testable conditions one user story must meet to be accepted as done. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
+
 **Accessibility (a11y)**: designing so people with disabilities can perceive, understand, navigate and use a product. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
 **Activation**: the moment a new user first gets real value from your product (the "aha moment"). See [A8.3](../part-a/08-product-metrics/03-aarrr-and-google-s-heart-framework.md).
@@ -13,6 +15,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Agent inbox**: one screen listing everything AI agents need from you (approvals, questions, alerts), modelled on an email inbox. See [B2.2](../part-b/02-discovery-and-design/02-ai-ux-patterns-chat-copilot-agent-ambient.md).
 
 **Agent loop**: the cycle an AI agent repeats: think, call a tool, read the result, decide the next step. See [B1.3](../part-b/01-building-blocks/03-agents-tool-use-and-mcp.md).
+
+**Agile**: a way of building software in small, frequent deliveries and changing course as you learn, set out in the 2001 Agile Manifesto. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
 **AI fluency round**: an interview round that checks you understand models, RAG, agents and evals well enough to make product decisions with engineers. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
 
@@ -162,6 +166,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Curse of knowledge**: once you know something, it's hard to imagine not knowing it, which makes experts poor judges of what confuses beginners. See [A1.1](../part-a/01-understanding-users-user-sense/01-building-user-sense-and-empathy.md).
 
+**Cycle time**: how long one work item takes from started to finished. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
+
 **Dark pattern**: a design that tricks or pressures users into something they didn't intend, like hidden fees or hard-to-cancel subscriptions. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
 
 **Data fiduciary / data principal**: under India's DPDP Act, the organisation that decides why and how personal data is used, and the person the data is about. See [B4.3](../part-b/04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md).
@@ -177,6 +183,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Decision log**: a dated list in a PRD of what was decided, changed or ruled out, and why. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
 
 **DEEP backlog**: a healthy backlog: Detailed appropriately, Estimated, Emergent, Prioritised. See [A5.3](../part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md).
+
+**Definition of Done (DoD)**: the team's quality checklist that every story or increment must meet (reviewed, tested, tracked, accessible). See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
 
 **Degenerate feedback loop**: when a model's own outputs shape the data it later learns from, so its mistakes or biases grow. See [B4.1](../part-b/04-data-safety-and-law/01-data-strategy-and-feedback-loops.md).
 
@@ -224,6 +232,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Drip pricing**: showing a low price first and adding fees step by step until checkout; named as a dark pattern in India's 2023 guidelines. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
 
+**Dual-track agile**: discovery (learning what to build) and delivery (building it) running side by side, done by the same team. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
+
 **Edge case**: an unusual but possible situation the product must handle, such as no internet, a partial payment or a very long name. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
 
 **Eight-beat AI answer**: this book's structure for AI product cases: clarify, user and job, AI fit, design and failure path, evals, metrics, risks and rollout, summary. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
@@ -236,6 +246,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Empowered product team**: a team handed a problem and a target outcome, trusted to find the best solution, and judged on results. See [A0.2](../part-a/00-the-pm-role/02-product-teams-the-trio-empowered-vs-feature-team.md).
 
+**Epic**: a large piece of work, too big for one sprint, that is split into many user stories. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
+
 **Error analysis**: reading real AI traces, noting what went wrong, and grouping the notes into failure modes you can count. See [B3.1](../part-b/03-quality/01-evals-the-ai-pm-s-most-important-skill.md).
 
 **Escalation (AI handoff)**: passing a case from an AI to a human, with the context the human needs. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
@@ -245,6 +257,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **European Accessibility Act (EAA)**: EU law, applying since 28 June 2025, that sets accessibility requirements for many digital products and services offered in the EU. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
 **Eval (evaluation)**: a repeatable test that scores an AI's outputs across many real examples. See [B0.1](../part-b/00-foundations/01-what-makes-ai-products-different.md).
+
+**Example mapping**: a short team session that breaks a story into rules, concrete examples and open questions. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
 
 **Explicit feedback**: feedback users give on purpose, such as thumbs up/down, ratings or 'report a problem'. See [B4.1](../part-b/04-data-safety-and-law/01-data-strategy-and-feedback-loops.md).
 
@@ -283,6 +297,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Funnel**: the series of steps a user takes toward a goal, showing how many drop off at each step. See [A8.5](../part-a/08-product-metrics/05-funnels-cohorts-and-retention-curves.md).
 
 **Generative vs evaluative research**: research to discover problems and opportunities vs research to check whether a specific design works. See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
+
+**Given / When / Then**: a way of writing a test scenario: the starting situation, the action, and the expected result. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
 
 **Golden dataset**: a set of real or realistic test cases with agreed correct answers or pass/fail labels. See [B3.1](../part-b/03-quality/01-evals-the-ai-pm-s-most-important-skill.md).
 
@@ -348,6 +364,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Interview snapshot**: a one-page summary of a single customer interview, made right after it: who, a key quote, the story and the opportunities heard. See [A2.1](../part-a/02-problem-discovery/01-continuous-discovery-and-opportunity-solution-tr.md).
 
+**INVEST**: Bill Wake's checklist for good user stories: Independent, Negotiable, Valuable, Estimable, Small, Testable. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
+
 **Jagged frontier**: AI being excellent at some tasks and surprisingly weak at others that look similar or easier. See [B0.1](../part-b/00-foundations/01-what-makes-ai-products-different.md).
 
 **Jailbreak**: a prompt written to talk an AI model out of its own safety rules, for example through role-play or slow escalation. See [B4.2](../part-b/04-data-safety-and-law/02-responsible-ai-safety-and-guardrails.md).
@@ -357,6 +375,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Jobs-to-be-done (JTBD)**: the progress a person is trying to make in a particular situation; they "hire" a product to get it. See [A1.3](../part-a/01-understanding-users-user-sense/03-personas-and-jobs-to-be-done.md).
 
 **Journey map**: a picture of the steps one person takes to reach a goal, with what they do, think and feel at each. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
+
+**Kanban**: managing work as a continuous flow: visualise it, limit work in progress, and improve using flow metrics. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
 **Kano model**: classifies features by their effect on satisfaction: must-be, performance, delighter, indifferent, reverse. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
 
@@ -381,6 +401,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Least privilege**: giving an agent or system only the permissions a task needs, and no more. See [B1.3](../part-b/01-building-blocks/03-agents-tool-use-and-mcp.md).
 
 **Lethal trifecta**: an AI agent with private data, exposure to untrusted content and a way to communicate externally: the combination that enables data leaks (Simon Willison). See [B1.3](../part-b/01-building-blocks/03-agents-tool-use-and-mcp.md).
+
+**Little's Law**: for a stable system, average cycle time = average work in progress ÷ average throughput. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
 **LLM (large language model)**: a model trained on huge amounts of text to predict the next token; the engine behind tools like ChatGPT, Claude and Gemini. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
 
@@ -558,6 +580,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Retention**: the share of users who keep coming back over time. See [A8.5](../part-a/08-product-metrics/05-funnels-cohorts-and-retention-curves.md).
 
+**Retrospective**: a regular team meeting to look at how the team works and pick one or two improvements. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
+
 **RICE score**: (Reach × Impact × Confidence) ÷ Effort; a prioritisation score created at Intercom. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
 
 **Riskiest assumption**: the belief behind an idea that is most important and has the least evidence; test it first. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
@@ -584,9 +608,15 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Screener**: a short questionnaire used to recruit the right research participants. See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
 
+**Scrum**: a framework for agile work in sprints, with three accountabilities, five events and three artifacts. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
+
+**Scrum Master**: the Scrum accountability for helping the team use Scrum well and removing blockers; a coach, not a boss. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
+
 **Sean Ellis test (40% test)**: a survey asking how users would feel if they could no longer use a product; 40%+ "very disappointed" is the common benchmark for fit. See [A4.4](../part-a/04-strategy-and-vision/04-product-market-fit.md).
 
 **Service blueprint**: a journey map extended to show the staff, processes and systems behind each step. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
+
+**Service level expectation (SLE)**: a forecast such as "85% of items finish within 8 days", based on past cycle times. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
 **Severity rating**: Nielsen's 0-4 score for a usability problem, from 0 (not a problem) to 4 (catastrophe: fix before release). See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
@@ -602,11 +632,19 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Spec-driven development**: building software with AI coding agents from a written spec, then a plan, then small tasks checked by a person. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
 
+**Spike**: a short, time-boxed piece of research to answer a question the team can't yet estimate. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
+
+**Sprint**: a fixed period of one month or less (usually two weeks) in which a Scrum team builds a usable increment. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
+
+**Sprint Goal**: the single objective for a sprint, ideally one outcome-linked sentence rather than a list of tickets. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
+
 **STAR method**: a shape for behavioural interview answers: situation, task, action, result. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
 
 **Status quo (competitor)**: the customer carrying on with what they do today; often the alternative that wins most deals. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
 
 **Story map (user story map)**: a layout of user stories with the user's journey left to right and priority top to bottom, used to plan releases. See [A6.2](../part-a/06-product-design-and-ux/02-user-story-mapping.md).
+
+**Story points**: a relative size estimate for user stories, useful for one team's planning but harmful as a target or comparison. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
 
 **Story-based interviewing**: asking participants about a specific past event ("Tell me about the last time…") instead of general opinions. See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
 
@@ -645,6 +683,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Temperature**: a setting that controls how varied an AI model's answers are; low is predictable, high is creative. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
 
 **Theme (roadmap)**: a named group of related customer problems, such as "refund trust"; themes sit on the roadmap and features sit under them. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
+
+**Throughput**: the number of work items a team finishes per week (or other period). See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
 **Throwaway vs evolutionary prototype**: a throwaway prototype is built only to learn and then discarded; an evolutionary one is meant to grow into the real product. See [A6.3](../part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md).
 
@@ -690,13 +730,19 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **User sense**: the trained ability to predict how real users will behave and feel, built from regular contact with them. See [A1.1](../part-a/01-understanding-users-user-sense/01-building-user-sense-and-empathy.md).
 
+**User story**: a short description of a user need (who, what, why), small enough to build in a few days, plus a conversation and acceptance criteria. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
+
 **Vanity metric**: a number that looks good but doesn't help you make a decision (e.g. total downloads ever). See [A8.1](../part-a/08-product-metrics/01-metric-basics-leading-lagging-input-output-vanit.md).
 
 **Vector database**: a store built to quickly find the chunks whose embeddings are closest to a question's embedding. See [B1.2](../part-b/01-building-blocks/02-rag-giving-ai-your-knowledge.md).
 
+**Velocity**: story points a Scrum team finishes per sprint; for that team's planning only. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
+
 **Vendor survey**: a survey run by a company that sells products in the area; directional, but the publisher has a stake. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
 
 **Verification cost**: the time and skill a person needs to check whether an AI output is right. See [B2.1](../part-b/02-discovery-and-design/01-finding-ai-opportunities-and-when-not-to-use-ai.md).
+
+**Vertical slice**: a story that cuts through every layer (screen, logic, data) to deliver something a user can actually use. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
 
 **Vibe coding**: building software by describing what you want to an AI tool in plain language, rather than writing code by hand. See [B6.1](../part-b/06-the-ai-pm-role/01-ai-pm-careers-teams-and-using-ai-in-your-own-pm.md).
 
@@ -721,6 +767,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Wireframe**: a simple grey-box drawing of a screen showing layout, content and actions, without final styling. See [A6.3](../part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md).
 
 **Wizard of Oz test**: a real-looking product where humans secretly do the work behind the screen. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
+
+**Work item age**: how long an unfinished item has been in progress; a key early warning in Kanban. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
 **Workflow (AI)**: an AI system where your code fixes the steps in advance and the model fills in parts; the simpler alternative to an agent. See [B1.3](../part-b/01-building-blocks/03-agents-tool-use-and-mcp.md).
 
