@@ -449,3 +449,20 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [Jeff Patton: Dual-track development](https://jpattonassociates.com/dual-track-development/) (2017): discovery and delivery as one team's work.
 - [Ron Jeffries: Story Points Revisited](https://ronjeffries.com/articles/019-01ff/story-points/Index.html) (2019): how story points get misused.
 - [DORA 2025: State of AI-assisted Software Development](https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf): how AI changes software delivery.
+
+## Added with A7.4 Working with engineers: estimates and tech debt
+
+- [Software Estimation: Demystifying the Black Art](https://www.oreilly.com/library/view/software-estimation-demystifying/0735605351/) (2006), Steve McConnell: targets vs estimates vs commitments, and the cone of uncertainty.
+- [Martin Fowler: Technical Debt](https://martinfowler.com/bliki/TechnicalDebt.html) and [Technical Debt Quadrant](https://martinfowler.com/bliki/TechnicalDebtQuadrant.html) (2009): the metaphor and its four kinds.
+- [Jaspan & Green: Defining, Measuring, and Managing Technical Debt](https://research.google/pubs/defining-measuring-and-managing-technical-debt/) (Google): ten kinds of debt and why no single metric captures it.
+- [Shape Up: Set Boundaries](https://basecamp.com/shapeup/1.2-chapter-03), Ryan Singer: appetite and fixed time, variable scope.
+- [Bent Flyvbjerg: From Nobel Prize to project management](https://www.pmi.org/learning/library/nobel-project-management-reference-class-forecasting-8068): reference class forecasting.
+- [Marion Wiese: A Practical Guide to Establishing Technical Debt Management](https://arxiv.org/abs/2601.11430) (2026, preprint): running a debt register in practice.
+
+## Added with A7.5 Launches and release management
+
+- [Google SRE book, Chapter 27: Reliable Product Launches at Scale](https://sre.google/sre-book/reliable-product-launches/) and the [Launch Coordination Checklist](https://sre.google/sre-book/launch-checklist/).
+- [Pete Hodgson: Feature Toggles (aka Feature Flags)](https://martinfowler.com/articles/feature-toggles.html): release, experiment, ops and permission flags.
+- [Pragmatic Institute: Launch tiers](https://www.pragmaticinstitute.com/resources/articles/product/prioritize-product-launch-resources-with-launch-tiers/), Jim Semick: matching launch effort to impact.
+- [Apple: Release a version update in phases](https://www.developer.apple.com/help/app-store-connect/update-your-app/release-a-version-update-in-phases) and [Google Play: staged rollouts](https://support.google.com/googleplay/android-developer/answer/6346149).
+- [Cloudflare: Code Orange: Fail Small](https://blog.cloudflare.com/fail-small-resilience-plan/) (2025): gated rollouts for configuration changes.

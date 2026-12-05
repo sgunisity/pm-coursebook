@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="Inter, Arial, sans-serif">
+  <rect width="640" height="480" fill="#ffffff"/>
+  <text x="340" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">Four kinds of technical debt</text>
+  <text x="340" y="50" text-anchor="middle" font-size="12" fill="#6B7280">After Martin Fowler's Technical Debt Quadrant (2009); examples are illustrative</text>
+  <!-- column headers -->
+  <text x="230" y="80" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">Reckless</text>
+  <text x="470" y="80" text-anchor="middle" font-size="14" font-weight="700" fill="#4F46E5">Prudent</text>
+  <!-- row headers -->
+  <text x="40" y="190" text-anchor="middle" font-size="14" font-weight="700" fill="#111827" transform="rotate(-90 40 190)">Deliberate</text>
+  <text x="40" y="370" text-anchor="middle" font-size="14" font-weight="700" fill="#111827" transform="rotate(-90 40 370)">Inadvertent</text>
+  <!-- boxes -->
+  <rect x="110" y="95" width="235" height="170" rx="8" fill="#F3F4F6" stroke="#9CA3AF"/>
+  <text x="227" y="125" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">"No time for tests"</text>
+  <text x="227" y="152" text-anchor="middle" font-size="11" fill="#374151">Skipping basics knowingly,</text>
+  <text x="227" y="168" text-anchor="middle" font-size="11" fill="#374151">with no plan to repay.</text>
+  <text x="227" y="200" text-anchor="middle" font-size="11" fill="#374151">PM move: refuse it, or</text>
+  <text x="227" y="216" text-anchor="middle" font-size="11" fill="#374151">write the cost down and</text>
+  <text x="227" y="232" text-anchor="middle" font-size="11" fill="#374151">get an owner to accept it.</text>
+
+  <rect x="355" y="95" width="235" height="170" rx="8" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="472" y="125" text-anchor="middle" font-size="13" font-weight="700" fill="#4F46E5">"Ship now, fix by June"</text>
+  <text x="472" y="152" text-anchor="middle" font-size="11" fill="#374151">A conscious shortcut to hit</text>
+  <text x="472" y="168" text-anchor="middle" font-size="11" fill="#374151">a real date, with a repay plan.</text>
+  <text x="472" y="200" text-anchor="middle" font-size="11" fill="#374151">PM move: log it in the debt</text>
+  <text x="472" y="216" text-anchor="middle" font-size="11" fill="#374151">register with owner, interest</text>
+  <text x="472" y="232" text-anchor="middle" font-size="11" fill="#374151">and a review date.</text>
+
+  <rect x="110" y="275" width="235" height="170" rx="8" fill="#F3F4F6" stroke="#9CA3AF"/>
+  <text x="227" y="305" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">"What's layering?"</text>
+  <text x="227" y="332" text-anchor="middle" font-size="11" fill="#374151">Debt from not knowing</text>
+  <text x="227" y="348" text-anchor="middle" font-size="11" fill="#374151">good practice at all.</text>
+  <text x="227" y="380" text-anchor="middle" font-size="11" fill="#374151">PM move: back code review,</text>
+  <text x="227" y="396" text-anchor="middle" font-size="11" fill="#374151">pairing and time for</text>
+  <text x="227" y="412" text-anchor="middle" font-size="11" fill="#374151">learning.</text>
+
+  <rect x="355" y="275" width="235" height="170" rx="8" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="472" y="305" text-anchor="middle" font-size="13" font-weight="700" fill="#4F46E5">"Now we know better"</text>
+  <text x="472" y="332" text-anchor="middle" font-size="11" fill="#374151">Good work that the product</text>
+  <text x="472" y="348" text-anchor="middle" font-size="11" fill="#374151">outgrew as you learned.</text>
+  <text x="472" y="380" text-anchor="middle" font-size="11" fill="#374151">PM move: normal; repay it</text>
+  <text x="472" y="396" text-anchor="middle" font-size="11" fill="#374151">when you next change that</text>
+  <text x="472" y="412" text-anchor="middle" font-size="11" fill="#374151">area, if interest is high.</text>
+  <text x="340" y="468" text-anchor="middle" font-size="11" fill="#6B7280">The right-hand column (prudent) is healthy. The left-hand column is the one to prevent.</text>
+</svg>

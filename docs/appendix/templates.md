@@ -888,3 +888,55 @@ Discovery time protected this sprint? (yes/no, what):
 One change to try next (owner):
 How we'll know it worked (metric, by when):
 ```
+
+## Estimate and tech debt card
+
+Use when a date leaves the team, or when proposing to pay down a piece of debt. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
+
+```text
+DATE QUESTION
+Asked by:            It is a: target / estimate / forecast / commitment
+Scope: ___ stories   Expected growth (from past projects): ___%
+Biggest unknowns (spike planned?):
+Throughput, last 8-12 weeks (items/week):
+Forecast: 50% by ___   85% by ___
+Date we commit to (only if needed) and why:
+Re-forecast checkpoint:
+
+DEBT ITEM
+What / where:                       Owner:
+Quadrant: deliberate|inadvertent x reckless|prudent
+Interest: ___ engineer-days per sprint, ___ incidents/month, ___ support cost
+How often we touch this area:
+Principal (best / likely / worst):  PERT = (B + 4L + W) / 6 = ___
+Risk if never paid:
+Payback = principal / interest saved per sprint = ___ sprints
+Repay style: capacity share / pay as you touch / project / cool-down
+Review date:
+```
+
+## Launch plan and go/no-go card
+
+Use for every Tier 1 and risky Tier 2 launch. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
+
+```text
+Feature:                     Tier: 1 / 2 / 3       Launch owner:
+Release strategy: staff | beta | city/segment | % rollout | A/B inside rollout
+Blast radius at 1% and 100% (users, money per day):
+What a flag can't undo (money, messages, data, app versions) and mitigation:
+
+Success metric (from -> to):
+Guardrails (2-4, with limits):
+Pause triggers:
+Rollback triggers:             Who can turn it off (no approval needed):
+
+Stages:  exposure | min. duration | gate to pass
+Timing check: peaks / sales / salary days / market hours / partner availability
+
+Readiness (owner, done?):
+  quality | load test | monitoring & alerts | kill switch tested |
+  support briefing | sales/partners | legal & compliance | comms | on-call
+Go / no-go decision, date, attendees:
+Hypercare period:           Announce after:
+Post-launch review date:    Release flag removal date:
+```

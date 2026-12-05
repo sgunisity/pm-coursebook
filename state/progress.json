@@ -308,9 +308,9 @@
       "section": "A7 Execution and Delivery",
       "title": "Working with engineers: estimates and tech debt",
       "path": "docs/part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-06",
+      "summary": "Estimates vs forecasts vs commitments vs targets; why estimates fail (planning fallacy, unknowns); cone of uncertainty; T-shirt, points, three-point/PERT, reference class; throughput Monte Carlo forecasts (50%/85% dates); appetite (fixed time, variable scope); tech debt as a loan (Cunningham), Google's ten kinds, Fowler's quadrant, interest vs principal, debt register, repayment styles, half-finished migrations, AI-written code debt; claims-tracking worked example; Southwest and Air India cases."
     },
     {
       "id": "A7.5",
@@ -318,9 +318,9 @@
       "section": "A7 Execution and Delivery",
       "title": "Launches and release management",
       "path": "docs/part-a/07-execution-and-delivery/05-launches-and-release-management.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-06",
+      "summary": "Deploy vs release vs launch; launch tiers (impact not effort); release strategies (staged %, canary, dark launch, segment/city-first, beta, A/B inside rollout); four flag types and flag debt; mobile phased releases; SRE launch checklist and go/no-go; success, guardrails, pause and rollback triggers; hypercare and review; irreversible effects, config as releases, India launch calendar, B2B and AI launches; instant-refunds worked example; JioCinema IPL 2023 and Google Cloud 2025 cases."
     },
     {
       "id": "A8.1",
@@ -735,11 +735,6 @@
   ],
   "runs": [
     {
-      "date": "2026-11-26",
-      "mode": "DAILY",
-      "did": "Added A4.1 and B5.1"
-    },
-    {
       "date": "2026-11-27",
       "mode": "DAILY",
       "did": "Added B5.2 and A4.2"
@@ -783,6 +778,11 @@
       "date": "2026-12-05",
       "mode": "DAILY",
       "did": "Added A7.2 and A7.3 (both from track A; Part B complete)"
+    },
+    {
+      "date": "2026-12-06",
+      "mode": "DAILY",
+      "did": "Added A7.4 and A7.5 (both from track A; Part B complete)"
     }
   ]
 }

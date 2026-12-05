@@ -86,6 +86,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **BHAG (Big Hairy Audacious Goal)**: a bold, clear, long-range goal with a finish line that unites a company's effort (Collins and Porras). See [A4.1](../part-a/04-strategy-and-vision/01-vision-and-mission.md).
 
+**Blast radius**: how many users, or how much money, a problem can affect before it is caught and stopped. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
+
 **Bottom-up sizing**: estimating a market by counting real buyers and multiplying by what each would pay. See [A3.1](../part-a/03-market-research/01-market-sizing-tam-sam-som.md).
 
 **Break-even accuracy**: the AI accuracy below which checking and fixing its output costs more than doing the task by hand. See [B2.1](../part-b/02-discovery-and-design/01-finding-ai-opportunities-and-when-not-to-use-ai.md).
@@ -97,6 +99,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Calibrated trust**: users trust an AI as much as its real accuracy deserves: more where it's good, less where it's weak. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
 
 **Canary case**: a known-wrong AI output slipped into a review queue to check that human reviewers still catch errors. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
+
+**Canary release**: sending a small slice of real traffic or users to a new version first, to catch problems before everyone gets it. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
 
 **Capability eval vs regression eval**: a capability eval checks whether the AI can do something hard yet (starts with a low pass rate); a regression eval checks it still does what it used to (should stay near 100%). See [B3.1](../part-b/03-quality/01-evals-the-ai-pm-s-most-important-skill.md).
 
@@ -123,6 +127,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Component (design system)**: a reusable interface building block, such as a button or input, with its states, variants and accessibility built in. See [A6.5](../part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md).
 
 **Concierge test**: delivering a service by hand to a few customers who know it's manual, before building software. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
+
+**Cone of uncertainty**: the idea that estimates are very wide at the start of a project and narrow as the team learns more. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
 
 **Confidence threshold**: a cut-off score above which the AI acts on its own and below which a human decides. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
 
@@ -168,6 +174,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Cycle time**: how long one work item takes from started to finished. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
+**Dark launch**: running new code in production without showing it to users, to test load and correctness safely. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
+
 **Dark pattern**: a design that tricks or pressures users into something they didn't intend, like hidden fees or hard-to-cancel subscriptions. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
 
 **Data fiduciary / data principal**: under India's DPDP Act, the organisation that decides why and how personal data is used, and the person the data is about. See [B4.3](../part-b/04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md).
@@ -189,6 +197,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Degenerate feedback loop**: when a model's own outputs shape the data it later learns from, so its mistakes or biases grow. See [B4.1](../part-b/04-data-safety-and-law/01-data-strategy-and-feedback-loops.md).
 
 **Delivery**: the work of building and shipping a product well: planning, building, testing and launching. See [A0.1](../part-a/00-the-pm-role/01-what-a-pm-actually-does.md).
+
+**Deploy vs release vs launch**: deploy puts code into production; release turns a feature on for users; launch is the business moment of announcing it. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
 
 **Design brief**: a short, agreed description of the problem to solve, for whom, and how you'll know it's solved; the narrow point between the two diamonds. See [A6.1](../part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md).
 
@@ -252,6 +262,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Escalation (AI handoff)**: passing a case from an AI to a human, with the context the human needs. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
 
+**Estimate vs forecast vs commitment**: an estimate sizes work; a forecast gives a probability of finishing by a date from real delivery data; a commitment is a promise. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
+
 **EU AI Act**: the European Union's risk-based AI law: prohibited, high-risk, transparency and minimal-risk uses, plus duties for general-purpose model providers. See [B4.3](../part-b/04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md).
 
 **European Accessibility Act (EAA)**: EU law, applying since 28 June 2025, that sets accessibility requirements for many digital products and services offered in the EU. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
@@ -269,6 +281,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Fake door test**: showing a button or offer for something not yet built, to measure how many people try it, then explaining honestly. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
 
 **Feature factory**: a team that turns out features on demand without checking whether they work. See [A2.4](../part-a/02-problem-discovery/04-outcomes-over-outputs-escaping-the-build-trap.md).
+
+**Feature flag (feature toggle)**: a switch in the code that turns a feature on or off for chosen users without a new deploy. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
 
 **Feature team**: a team handed a roadmap of features to build and judged mainly on shipping them. See [A0.2](../part-a/00-the-pm-role/02-product-teams-the-trio-empowered-vs-feature-team.md).
 
@@ -299,6 +313,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Generative vs evaluative research**: research to discover problems and opportunities vs research to check whether a specific design works. See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
 
 **Given / When / Then**: a way of writing a test scenario: the starting situation, the action, and the expected result. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
+
+**Go/no-go**: a short, explicit decision before a release proceeds, with the owners of each readiness area present. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
 
 **Golden dataset**: a set of real or realistic test cases with agreed correct answers or pass/fail labels. See [B3.1](../part-b/03-quality/01-evals-the-ai-pm-s-most-important-skill.md).
 
@@ -344,6 +360,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Hybrid search**: running keyword search and meaning-based (embedding) search together and merging the results. See [B1.2](../part-b/01-building-blocks/02-rag-giving-ai-your-knowledge.md).
 
+**Hypercare**: a period right after launch when the team watches metrics and support closely and fixes issues fast. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
+
 **ICE score**: Impact × Confidence × Ease, each rated 1–10; a quick way to rank small experiments. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
 
 **Impact (business)**: the big business result that outcomes add up to, such as revenue, profit or market share. See [A2.4](../part-a/02-problem-discovery/04-outcomes-over-outputs-escaping-the-build-trap.md).
@@ -361,6 +379,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Insight**: a non-obvious truth about users that explains what you observed and points to a decision. See [A1.1](../part-a/01-understanding-users-user-sense/01-building-user-sense-and-empathy.md).
 
 **Intent-based outcome specification**: Jakob Nielsen's name for the AI interface style where you say what result you want and the computer works out the steps. See [B2.2](../part-b/02-discovery-and-design/02-ai-ux-patterns-chat-copilot-agent-ambient.md).
+
+**Interest (technical debt)**: the ongoing extra time, bugs and incidents a team pays every time it works near a piece of technical debt. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
 
 **Interview snapshot**: a one-page summary of a single customer interview, made right after it: who, a key quote, the story and the opportunities heard. See [A2.1](../part-a/02-problem-discovery/01-continuous-discovery-and-opportunity-solution-tr.md).
 
@@ -394,6 +414,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Latency**: how long a user waits for a response, often split into time to first token and total response time. See [B0.3](../part-b/00-foundations/03-choosing-models-capability-cost-latency-open-vs.md).
 
+**Launch tier**: a label (Tier 1, 2 or 3) for how big a launch is, set by business and market impact, which decides how much launch effort it gets. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
+
 **Leading metric**: an early signal that predicts a future result. See [A8.1](../part-a/08-product-metrics/01-metric-basics-leading-lagging-input-output-vanit.md).
 
 **Leading question**: an interview question that hints at the answer you want ("Wouldn't it be easier if…?"). See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
@@ -420,6 +442,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Metric tree**: a diagram that breaks one big metric into the smaller metrics that add or multiply up to it. See [A8.2](../part-a/08-product-metrics/02-north-star-metric-and-metric-trees.md).
 
+**Migration**: moving from an old system, library or platform to a new one; half-finished migrations are an expensive kind of debt. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
+
 **Mission**: why a company exists: the lasting purpose it serves, which rarely changes. See [A4.1](../part-a/04-strategy-and-vision/01-vision-and-mission.md).
 
 **Mix shift**: an average changing because the share of each user segment changed, not their behaviour. See [A8.6](../part-a/08-product-metrics/06-diagnosing-a-metric-drop.md).
@@ -431,6 +455,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Model routing**: sending each request to a different AI model depending on how hard or important it is, to save cost and time. See [B0.3](../part-b/00-foundations/03-choosing-models-capability-cost-latency-open-vs.md).
 
 **Moment that matters**: a step in a journey that strongly shapes how users feel about the whole experience. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
+
+**Monte Carlo forecast**: a forecast made by simulating many possible futures from a team's past weekly throughput, giving dates with probabilities. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
 
 **MoSCoW**: sorting work for a fixed deadline into Must, Should, Could and Won't have this time. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
 
@@ -489,6 +515,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Pilot purgatory**: when an AI project works in a demo or pilot but never reaches real use or measurable value. See [B2.1](../part-b/02-discovery-and-design/01-finding-ai-opportunities-and-when-not-to-use-ai.md).
 
 **Pitch (Shape Up)**: Basecamp's alternative to a PRD: problem, appetite, solution, rabbit holes and no-gos. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
+
+**Planning fallacy**: the habit of underestimating how long our own tasks will take, even when similar past tasks ran late (Kahneman and Tversky, 1979). See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
 
 **Platform (model) PM**: a PM for the AI itself (a model, an API or developer tools), whose users are mostly developers. See [B6.1](../part-b/06-the-ai-pm-role/01-ai-pm-careers-teams-and-using-ai-in-your-own-pm.md).
 
@@ -570,6 +598,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Red teaming**: deliberately attacking your own AI product, by people or automated tools, to find failures before real users or attackers do. See [B4.2](../part-b/04-data-safety-and-law/02-responsible-ai-safety-and-guardrails.md).
 
+**Refactoring**: improving the internal structure of code without changing what it does for users. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
+
+**Reference class forecasting**: estimating from how long similar past projects actually took (the outside view), rather than building up from the plan. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
+
 **Reframing**: looking at a problem from a different angle (for example "the wait is annoying" instead of "the elevator is slow") so new solutions appear. See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
 
 **Release slice**: a horizontal line across a story map; everything above it goes into that release. See [A6.2](../part-a/06-product-design-and-ux/02-user-story-mapping.md).
@@ -589,6 +621,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **RLHF (reinforcement learning from human feedback)**: training a model towards answers that people ranked as better. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
 
 **Roadmap disclaimer**: a plain note on a roadmap that it shows current priorities and will change; a primary component in *Product Roadmaps Relaunched*. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
+
+**Rollback / roll forward**: rollback returns to the previous version; roll forward fixes a problem with a new change instead. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
 
 **Root cause**: the underlying reason a problem happens, as opposed to its visible symptom. See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
 
@@ -638,6 +672,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Sprint Goal**: the single objective for a sprint, ideally one outcome-linked sentence rather than a list of tickets. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
+**Staged rollout (phased release)**: releasing a change to a small percentage of users first, then growing step by step as checks pass. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
+
 **STAR method**: a shape for behavioural interview answers: situation, task, action, result. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
 
 **Status quo (competitor)**: the customer carrying on with what they do today; often the alternative that wins most deals. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
@@ -680,9 +716,15 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Tech spec (engineering design doc)**: the engineers' document explaining how a feature will be built: architecture, data, APIs and risks. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
 
+**Technical debt (tech debt)**: shortcuts or outdated design in code and systems that make future changes slower, riskier or costlier; a loan that charges interest. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
+
+**Technical debt quadrant**: Martin Fowler's 2x2 of debt: deliberate or inadvertent, reckless or prudent. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
+
 **Temperature**: a setting that controls how varied an AI model's answers are; low is predictable, high is creative. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
 
 **Theme (roadmap)**: a named group of related customer problems, such as "refund trust"; themes sit on the roadmap and features sit under them. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
+
+**Three-point estimate (PERT)**: asking for best, most likely and worst cases; the PERT formula combines them as (best + 4 × likely + worst) ÷ 6. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
 
 **Throughput**: the number of work items a team finishes per week (or other period). See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 

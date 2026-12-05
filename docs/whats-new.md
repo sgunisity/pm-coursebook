@@ -4,6 +4,12 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 6 Dec 2026 — Two new chapters: estimates and tech debt, and launches and release management
+
+- **[A7.4 Working with engineers: estimates and tech debt](part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md):** targets vs estimates vs forecasts vs commitments, why software estimates go wrong, the cone of uncertainty, three-point (PERT) and reference-class estimating, forecasting from real throughput with 50% and 85% dates, Shape Up's appetite, technical debt as a loan with interest, Google's ten kinds of debt, Fowler's debt quadrant, a debt register and repayment styles, half-finished migrations and AI-written code, with a health-insurance claims worked example and the Southwest Airlines and Air India cases.
+- **[A7.5 Launches and release management](part-a/07-execution-and-delivery/05-launches-and-release-management.md):** deploy vs release vs launch, launch tiers, staged rollouts, canaries and dark launches, the four kinds of feature flags, mobile phased releases, launch readiness and go/no-go, pause and rollback triggers, hypercare and post-launch reviews, irreversible changes, configuration as a release, India's launch calendar, B2B and AI launches, with an instant-refunds worked example and the JioCinema IPL 2023 and Google Cloud June 2025 cases.
+- 21 new glossary terms, two new templates (estimate and tech debt card, launch plan and go/no-go card) and new reading-list entries.
+
 ## 5 Dec 2026 — Two new chapters: user stories and acceptance criteria, and agile, Scrum and Kanban
 
 - **[A7.2 User stories and acceptance criteria](part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md):** stories as card, conversation and confirmation, the who / what / why template and job stories, INVEST, acceptance criteria as rules lists and Given / When / Then scenarios, an edge-case checklist, epics vs stories vs tasks, vertical splitting patterns, example mapping, acceptance criteria vs Definition of Done, AI-feature criteria as eval thresholds and using AI to draft stories, with a grocery reorder worked example and the New Zealand leap-day outage and NPCI UPI API-limits cases.
