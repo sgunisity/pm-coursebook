@@ -466,3 +466,18 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [Pragmatic Institute: Launch tiers](https://www.pragmaticinstitute.com/resources/articles/product/prioritize-product-launch-resources-with-launch-tiers/), Jim Semick: matching launch effort to impact.
 - [Apple: Release a version update in phases](https://www.developer.apple.com/help/app-store-connect/update-your-app/release-a-version-update-in-phases) and [Google Play: staged rollouts](https://support.google.com/googleplay/android-developer/answer/6346149).
 - [Cloudflare: Code Orange: Fail Small](https://blog.cloudflare.com/fail-small-resilience-plan/) (2025): gated rollouts for configuration changes.
+
+## Added with A9.1 A/B testing basics
+
+- [Trustworthy Online Controlled Experiments](https://www.cambridge.org/core/books/trustworthy-online-controlled-experiments/D97B26382EB0EB2DC2019A7A7B518F59) (2020), Ron Kohavi, Diane Tang and Ya Xu: the standard practical guide to A/B testing.
+- [The Surprising Power of Online Experiments](https://exp-platform.com/hbr-the-surprising-power-of-online-experiments/) (HBR, 2017), Kohavi and Thomke: the business case, with the Bing headline story.
+- [Microsoft Research: Diagnosing sample ratio mismatch in A/B testing](https://www.microsoft.com/en-us/research/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/): causes of broken splits.
+- [Lenny's Podcast: The ultimate guide to A/B testing, with Ronny Kohavi](https://www.lennysnewsletter.com/p/the-ultimate-guide-to-ab-testing) (2023).
+
+## Added with A9.2 Statistics in plain English
+
+- [The ASA's Statement on p-Values](https://tandfonline.com/doi/full/10.1080/00031305.2016.1154108) (2016): six principles on what p-values mean.
+- [A/B Testing Intuition Busters](https://exp-platform.com/abtestingintuitionbusters/) (KDD 2022), Kohavi, Deng and Vermeer: common misunderstandings, including false positive risk.
+- [Evan Miller: How Not To Run an A/B Test](https://www.evanmiller.org/how-not-to-run-an-ab-test.html) and [Evan's Awesome A/B Tools](https://www.evanmiller.org/ab-testing): peeking and sample-size calculators.
+- [Spotify: Choosing a sequential testing framework](https://engineering.atspotify.com/2023/3/choosing-sequential-testing-framework-comparisons-and-discussions) (2023) and [Risk-aware product decisions in A/B tests with multiple metrics](https://engineering.atspotify.com/2024/3/risk-aware-product-decisions-in-a-b-tests-with-multiple-metrics) (2024).
+- [Deng, Xu, Kohavi and Walker: CUPED](https://exp-platform.com/cuped/) (2013): variance reduction with pre-experiment data.

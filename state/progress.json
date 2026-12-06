@@ -1,6 +1,6 @@
 {
   "status": "building",
-  "next_track": "A",
+  "next_track": "B",
   "chapters": [
     {
       "id": "A0.1",
@@ -388,9 +388,9 @@
       "section": "A9 Experimentation",
       "title": "A/B testing basics",
       "path": "docs/part-a/09-experimentation/01-a-b-testing-basics.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-07",
+      "summary": "A/B tests as randomised coin flips that isolate cause; why before/after fools you (festivals, salary day); seven-part anatomy (hypothesis, variants, unit, population, split, metrics, duration); If/then/because hypotheses; primary metric (OEC), guardrails, quality checks; unit of randomisation and triggering; sizing rule and full weeks; win/loss/flat; when not to test; Kohavi lifecycle; SRM, A/A, Twyman's law, novelty, long-term holdouts, marketplace interference (geo, switchback), pricing tests, ethics, low traffic, AI features; fee-in-cart worked example; Zomato platform fee and OpenAI-Statsig cases."
     },
     {
       "id": "A9.2",
@@ -398,9 +398,9 @@
       "section": "A9 Experimentation",
       "title": "Statistics in plain English",
       "path": "docs/part-a/09-experimentation/02-statistics-in-plain-english.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-07",
+      "summary": "Experiment statistics for PMs: noise, null hypothesis, p-value and its misreadings (ASA), confidence intervals and four CI patterns, Type I/II errors, alpha and power, MDE and the square law for sample size, peeking and sequential tests, multiple comparisons and Bonferroni, statistical vs business significance; pre-registered decision rule (Spotify risk-aware rule); false positive risk, CUPED, ratio metrics, heavy tails, Bayesian vs frequentist, HARKing; UPI second-payment worked example; Spotify and Netflix cases."
     },
     {
       "id": "A9.3",
@@ -735,11 +735,6 @@
   ],
   "runs": [
     {
-      "date": "2026-11-27",
-      "mode": "DAILY",
-      "did": "Added B5.2 and A4.2"
-    },
-    {
       "date": "2026-11-28",
       "mode": "DAILY",
       "did": "Added A4.3 and B6.1"
@@ -783,6 +778,11 @@
       "date": "2026-12-06",
       "mode": "DAILY",
       "did": "Added A7.4 and A7.5 (both from track A; Part B complete)"
+    },
+    {
+      "date": "2026-12-07",
+      "mode": "DAILY",
+      "did": "Added A9.1 and A9.2 (both from track A; Part B complete)"
     }
   ]
 }

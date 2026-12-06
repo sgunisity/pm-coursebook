@@ -4,6 +4,12 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 7 Dec 2026 — Two new chapters: A/B testing basics, and statistics in plain English
+
+- **[A9.1 A/B testing basics](part-a/09-experimentation/01-a-b-testing-basics.md):** why random assignment isolates cause, why before/after comparisons are fooled by festivals and salary days, the seven parts of a test, writing hypotheses, primary metrics, guardrails and quality checks, choosing the unit of randomisation and triggering, sizing and full-week durations, reading wins, losses and flat results, when not to A/B test, sample ratio mismatch, A/A tests and Twyman's law, novelty effects and long-term holdouts, marketplace interference, pricing tests, ethics, low-traffic products and AI features, with a fee-in-cart worked example and the Zomato platform fee and OpenAI–Statsig cases.
+- **[A9.2 Statistics in plain English](part-a/09-experimentation/02-statistics-in-plain-english.md):** noise, p-values and how they're misread, confidence intervals and the four result patterns, false positives and false negatives, power and MDE, the square law for sample size, peeking and sequential testing, multiple comparisons, statistical vs business significance, a pre-registered decision rule, false positive risk, CUPED, ratio and heavy-tailed metrics, Bayesian vs frequentist results and HARKing, with a UPI onboarding worked example and the Spotify and Netflix cases.
+- 24 new glossary terms, two new templates (experiment brief, test sizing and decision rule card) and new reading-list entries.
+
 ## 6 Dec 2026 — Two new chapters: estimates and tech debt, and launches and release management
 
 - **[A7.4 Working with engineers: estimates and tech debt](part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md):** targets vs estimates vs forecasts vs commitments, why software estimates go wrong, the cone of uncertainty, three-point (PERT) and reference-class estimating, forecasting from real throughput with 50% and 85% dates, Shape Up's appetite, technical debt as a loan with interest, Google's ten kinds of debt, Fowler's debt quadrant, a debt register and repayment styles, half-finished migrations and AI-written code, with a health-insurance claims worked example and the Southwest Airlines and Air India cases.

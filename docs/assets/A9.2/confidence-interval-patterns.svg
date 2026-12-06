@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Inter, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <text x="320" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">Four ways a confidence interval can land</text>
+  <!-- axis -->
+  <line x1="220" y1="345" x2="600" y2="345" stroke="#9CA3AF"/>
+  <text x="230" y="365" font-size="11" fill="#6B7280">−3</text>
+  <text x="325" y="365" font-size="11" fill="#6B7280">−1.5</text>
+  <text x="406" y="365" font-size="11" fill="#111827" font-weight="700">0</text>
+  <text x="480" y="365" font-size="11" fill="#6B7280">+1.5</text>
+  <text x="580" y="365" font-size="11" fill="#6B7280">+3</text>
+  <text x="410" y="388" text-anchor="middle" font-size="11" fill="#6B7280">Effect on primary metric (percentage points)</text>
+  <!-- zero line -->
+  <line x1="410" y1="55" x2="410" y2="345" stroke="#111827" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- scale: 1 pt = 60 px, zero at 410 -->
+  <!-- row 1 clear win: +0.6 to +1.6, est +1.1 -->
+  <text x="20" y="92" font-size="13" font-weight="700" fill="#111827">Clear win</text>
+  <text x="20" y="110" font-size="11" fill="#374151">all of range above 0</text>
+  <line x1="446" y1="98" x2="506" y2="98" stroke="#4F46E5" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="476" cy="98" r="6" fill="#ffffff" stroke="#4F46E5" stroke-width="3"/>
+  <!-- row 2 clear loss: -2.1 to -0.4 -->
+  <text x="20" y="160" font-size="13" font-weight="700" fill="#111827">Clear loss</text>
+  <text x="20" y="178" font-size="11" fill="#374151">all of range below 0</text>
+  <line x1="284" y1="166" x2="386" y2="166" stroke="#6B7280" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="335" cy="166" r="6" fill="#ffffff" stroke="#6B7280" stroke-width="3"/>
+  <!-- row 3 flat precise: -0.2 to +0.3 -->
+  <text x="20" y="228" font-size="13" font-weight="700" fill="#111827">Flat and precise</text>
+  <text x="20" y="246" font-size="11" fill="#374151">narrow, hugging 0: no big effect</text>
+  <line x1="398" y1="234" x2="428" y2="234" stroke="#9CA3AF" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="413" cy="234" r="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="3"/>
+  <!-- row 4 flat vague: -1.5 to +2.5 -->
+  <text x="20" y="296" font-size="13" font-weight="700" fill="#111827">Flat and vague</text>
+  <text x="20" y="314" font-size="11" fill="#374151">wide, crossing 0: test too small</text>
+  <line x1="320" y1="302" x2="560" y2="302" stroke="#9CA3AF" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="440" cy="302" r="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="3"/>
+  <!-- legend -->
+  <circle cx="470" cy="62" r="5" fill="#ffffff" stroke="#4F46E5" stroke-width="2"/>
+  <text x="482" y="66" font-size="11" fill="#374151">best estimate; bar = 95% CI</text>
+</svg>

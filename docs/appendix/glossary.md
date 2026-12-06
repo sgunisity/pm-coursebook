@@ -4,6 +4,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **AARRR (pirate metrics)**: five stages of a customer's life with your product: Acquisition, Activation, Retention, Referral, Revenue. See [A8.3](../part-a/08-product-metrics/03-aarrr-and-google-s-heart-framework.md).
 
+**A/A test**: a test where both groups get the same product, used to check that the testing system and statistics are fair. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
+
+**A/B test (online controlled experiment)**: users are split at random into groups that see different versions, so a difference in a metric can be credited to the change. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
+
 **Acceptance criteria (AC)**: the specific, testable conditions one user story must meet to be accepted as done. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
 
 **Accessibility (a11y)**: designing so people with disabilities can perceive, understand, navigate and use a product. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
@@ -88,6 +92,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Blast radius**: how many users, or how much money, a problem can affect before it is caught and stopped. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
 
+**Bonferroni correction**: a simple fix for testing several success metrics: divide the significance level between them (0.05 ÷ 3 ≈ 0.017 each). See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
+
 **Bottom-up sizing**: estimating a market by counting real buyers and multiplying by what each would pay. See [A3.1](../part-a/03-market-research/01-market-sizing-tam-sam-som.md).
 
 **Break-even accuracy**: the AI accuracy below which checking and fixing its output costs more than doing the task by hand. See [B2.1](../part-b/02-discovery-and-design/01-finding-ai-opportunities-and-when-not-to-use-ai.md).
@@ -130,6 +136,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Cone of uncertainty**: the idea that estimates are very wide at the start of a project and narrow as the team learns more. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
 
+**Confidence interval (CI)**: the range of effect sizes that fit your test data; more useful than a p-value because it shows both direction and size. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
+
 **Confidence threshold**: a cut-off score above which the AI acts on its own and below which a human decides. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
 
 **Consent manager**: a registered company in India that lets people give, manage and withdraw data consent across many apps from one place (DPDP). See [B4.3](../part-b/04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md).
@@ -145,6 +153,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Contrast ratio**: how different text colour is from its background; WCAG asks for at least 4.5:1 for normal text. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
 **Contribution margin**: revenue from an order minus its direct variable costs (delivery, payment fees, discounts). See [A8.4](../part-a/08-product-metrics/04-lean-analytics-one-metric-that-matters-and-stage.md).
+
+**Control and treatment**: in an A/B test, control (A) sees the current product and treatment (B) sees the change. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
 
 **Convergent thinking**: narrowing down: sorting, comparing and choosing the most important problem or best idea. See [A6.1](../part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md).
 
@@ -169,6 +179,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Cross-functional team**: a team that mixes skills (product, design, engineering, data) so it can build end to end. See [A0.2](../part-a/00-the-pm-role/02-product-teams-the-trio-empowered-vs-feature-team.md).
 
 **Crux**: the part of a challenge that matters most and that you can actually solve (Rumelt). See [A4.2](../part-a/04-strategy-and-vision/02-good-strategy-vs-bad-strategy-the-kernel.md).
+
+**CUPED**: a variance-reduction method that uses each user's pre-test behaviour to remove noise, so tests need fewer users. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
 
 **Curse of knowledge**: once you know something, it's hard to imagine not knowing it, which makes experts poor judges of what confuses beginners. See [A1.1](../part-a/01-understanding-users-user-sense/01-building-user-sense-and-empathy.md).
 
@@ -280,6 +292,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Fake door test**: showing a button or offer for something not yet built, to measure how many people try it, then explaining honestly. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
 
+**False positive / false negative**: calling a useless change a winner (Type I error) / missing a change that really works (Type II error). See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
+
+**False positive risk**: the share of declared test wins that are actually noise; high when good ideas are rare. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
+
 **Feature factory**: a team that turns out features on demand without checking whether they work. See [A2.4](../part-a/02-problem-discovery/04-outcomes-over-outputs-escaping-the-build-trap.md).
 
 **Feature flag (feature toggle)**: a switch in the code that turns a feature on or off for chosen users without a new deploy. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
@@ -337,6 +353,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Hallucination**: when an AI states something false as if it were true. See [B0.1](../part-b/00-foundations/01-what-makes-ai-products-different.md).
 
 **Handoff (design)**: the moment designs move to engineering; best done as a walkthrough of flows, states and edge cases. See [A6.5](../part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md).
+
+**HARKing**: hypothesising after the results are known: inventing a story for a segment that happened to win. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
 
 **Health metric**: a number you keep in a safe range (uptime, payment success) instead of putting it in OKRs; you act only when it leaves the range. See [A4.3](../part-a/04-strategy-and-vision/03-okrs-and-goal-setting.md).
 
@@ -430,6 +448,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **LLM-as-judge**: using a language model to grade another AI's output against specific criteria; it must be checked against human labels. See [B3.1](../part-b/03-quality/01-evals-the-ai-pm-s-most-important-skill.md).
 
+**Long-term holdout**: a small group kept on the old product for months to measure slow effects of a launched change. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
+
 **LoRA (low-rank adaptation)**: a cheap fine-tuning method that trains small add-on pieces instead of the whole model. See [B1.4](../part-b/01-building-blocks/04-prompting-vs-rag-vs-fine-tuning-how-to-decide.md).
 
 **LTV (lifetime value)**: the total profit you expect from one customer over their whole relationship with you. See [A8.3](../part-a/08-product-metrics/03-aarrr-and-google-s-heart-framework.md).
@@ -437,6 +457,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Market category**: the label that tells buyers what kind of thing your product is, and so what to compare it with. See [A3.3](../part-a/03-market-research/03-positioning.md).
 
 **MCP (Model Context Protocol)**: an open standard for connecting AI apps to tools and data, so one integration works across many AI apps. See [B1.3](../part-b/01-building-blocks/03-agents-tool-use-and-mcp.md).
+
+**MDE (minimum detectable effect)**: the smallest effect a test is designed to detect reliably; halving it needs about four times the users. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
 
 **Messaging**: the exact words used to express a positioning on a page, in an ad or in a pitch. See [A3.3](../part-a/03-market-research/03-positioning.md).
 
@@ -468,9 +490,13 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **North Star metric**: the one number that best captures the value customers get from your product. See [A8.2](../part-a/08-product-metrics/02-north-star-metric-and-metric-trees.md).
 
+**Novelty effect**: a temporary lift because a feature is new; it fades as users get used to it. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
+
 **Now / Next / Later roadmap**: a roadmap with three time horizons instead of dates: being worked on, coming soon, further out; detail and confidence fade left to right. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
 
 **NRR (net revenue retention)**: this year's revenue from last year's customers ÷ their revenue last year; above 100% means existing customers grew. See [A8.5](../part-a/08-product-metrics/05-funnels-cohorts-and-retention-curves.md).
+
+**Null hypothesis**: the starting assumption in a test that the change has no effect. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
 
 **OKR (Objectives and Key Results)**: a goal-setting method pairing a qualitative objective with 2–4 measurable key results, usually set quarterly. See [A4.3](../part-a/04-strategy-and-vision/03-okrs-and-goal-setting.md).
 
@@ -503,6 +529,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Payback period**: how long a customer's profit takes to repay the cost of acquiring them. See [A8.4](../part-a/08-product-metrics/04-lean-analytics-one-metric-that-matters-and-stage.md).
 
 **Peak–end rule**: people judge an experience mostly by its most intense moment and its ending. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
+
+**Peeking**: checking a test repeatedly and stopping when it looks significant, which inflates false wins unless a sequential method is used. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
 
 **Peer review**: independent experts check a paper before a journal or conference publishes it. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
 
@@ -548,6 +576,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Pricing unit (value metric)**: the thing a customer is charged for: seats, usage, credits, tasks or outcomes. See [B5.1](../part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md).
 
+**Primary metric (OEC)**: the one metric agreed in advance that decides whether a test wins; Kohavi calls it the Overall Evaluation Criterion. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
+
 **Probabilistic**: producing a likely guess that can vary and can be wrong, as most AI does (the opposite of deterministic). See [B0.1](../part-b/00-foundations/01-what-makes-ai-products-different.md).
 
 **Problem space / solution space**: everything about the user's situation and struggle, before a solution is chosen / all the possible ways to solve the chosen problem. See [A6.1](../part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md).
@@ -590,6 +620,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Pull vs push**: pull: customers come and stay on their own; push: you need discounts, ads or sales effort to keep them. See [A4.4](../part-a/04-strategy-and-vision/04-product-market-fit.md).
 
+**p-value**: how often noise alone would produce a difference at least this big if the change did nothing; not the chance that B is better. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
+
 **RAG (retrieval-augmented generation)**: finding relevant text from your own documents and adding it to the prompt so the model can answer from it. See [B1.2](../part-b/01-building-blocks/02-rag-giving-ai-your-knowledge.md).
 
 **Reasoning model**: an AI model that produces hidden step-by-step "thinking" before answering; better on hard problems, slower and costlier. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
@@ -628,6 +660,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Rule of Two (agents)**: Meta's guideline that an agent session should have at most two of: untrusted input, sensitive data access, and the ability to act externally. See [B1.3](../part-b/01-building-blocks/03-agents-tool-use-and-mcp.md).
 
+**Sample ratio mismatch (SRM)**: when test groups end up with a different split from the one set (e.g. 52/48 instead of 50/50); a sign the test is broken. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
+
 **SAM (serviceable available market)**: the part of the TAM your product, price, language and reach can serve today. See [A3.1](../part-a/03-market-research/01-market-sizing-tam-sam-som.md).
 
 **Sandbagging**: setting targets low on purpose so you're sure to hit them. See [A4.3](../part-a/04-strategy-and-vision/03-okrs-and-goal-setting.md).
@@ -647,6 +681,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Scrum Master**: the Scrum accountability for helping the team use Scrum well and removing blockers; a coach, not a boss. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
 **Sean Ellis test (40% test)**: a survey asking how users would feel if they could no longer use a product; 40%+ "very disappointed" is the common benchmark for fit. See [A4.4](../part-a/04-strategy-and-vision/04-product-market-fit.md).
+
+**Sequential testing**: statistical methods that allow repeated looks at a test without inflating false positives. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
 
 **Service blueprint**: a journey map extended to show the staff, processes and systems behind each step. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
 
@@ -676,6 +712,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **STAR method**: a shape for behavioural interview answers: situation, task, action, result. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
 
+**Statistical power**: the chance a test detects a real effect of at least the MDE; usually set to 80%. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
+
+**Statistical significance**: a result unlikely to be produced by noise alone, usually p < 0.05; says nothing about whether the effect is worth having. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
+
 **Status quo (competitor)**: the customer carrying on with what they do today; often the alternative that wins most deals. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
 
 **Story map (user story map)**: a layout of user stories with the user's journey left to right and priority top to bottom, used to plan releases. See [A6.2](../part-a/06-product-design-and-ux/02-user-story-mapping.md).
@@ -691,6 +731,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Substitute**: a different way of meeting the same need, from outside your category (a paper ledger instead of billing software). See [A3.4](../part-a/03-market-research/04-industry-analysis-porter-s-five-forces-and-swot.md).
 
 **Success threshold**: the number, set before a test, that decides whether the assumption passed. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
+
+**Switchback test**: a marketplace test that flips a whole city or zone between versions over time slots, to avoid groups competing for the same supply. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
 
 **Switch interview**: a jobs-to-be-done interview about the moment someone recently switched to or from a product. See [A1.3](../part-a/01-understanding-users-user-sense/03-personas-and-jobs-to-be-done.md).
 
@@ -754,15 +796,21 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Triage (backlog)**: quickly sorting new requests: duplicate or not, which problem, which goal, and now / next / maybe / no. See [A5.3](../part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md).
 
+**Triggering**: analysing only the users who could actually see a change, so the effect isn't diluted by everyone else. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
+
 **TTFT (time to first token)**: how long before the first word of an AI answer appears. See [B3.2](../part-b/03-quality/02-ai-product-metrics-and-production-monitoring.md).
 
 **Two-pizza team**: Amazon's idea that a team should be small enough for two pizzas to feed, ideally under ten people. See [A0.2](../part-a/00-the-pm-role/02-product-teams-the-trio-empowered-vs-feature-team.md).
 
 **Two-way door decision**: a decision that is easy to reverse, so it should be made quickly; a one-way door is hard to undo and deserves more care. See [A2.1](../part-a/02-problem-discovery/01-continuous-discovery-and-opportunity-solution-tr.md).
 
+**Twyman's law**: any figure that looks interesting or unusual is probably wrong; check for bugs before celebrating a surprising result. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
+
 **Undertrust**: users ignore or redo an AI's work even when it's right, so it adds no value. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
 
 **Unit economics**: the money made or lost on one unit of the business, such as one customer or one task. See [B5.1](../part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md).
+
+**Unit of randomisation**: the thing a test flips the coin for: a user, device, session, store or city. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
 
 **Usability heuristics (Nielsen's 10)**: Jakob Nielsen's ten rules of thumb for interface design, unchanged since 1994, such as visibility of system status and error prevention. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 

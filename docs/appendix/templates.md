@@ -940,3 +940,40 @@ Go / no-go decision, date, attendees:
 Hypercare period:           Announce after:
 Post-launch review date:    Release flag removal date:
 ```
+
+## Experiment brief
+
+Fill in before any code is written. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
+
+```text
+Experiment name:                         Owner (PM):          Analyst:
+Decision this test informs:
+Hypothesis: If we [change] for [users], then [metric] will [rise/fall] by about [amount], because [reason].
+
+Variants:   A (control):                 B (treatment):
+Unit of randomisation: user | device | session | store | city      Split: __ / __
+Eligible users (who could notice the change):
+Primary metric (decider), with exact definition:
+Secondary metrics (explain why):
+Guardrails (2-4) and tolerable harm for each:
+Quality checks: sample ratio | event logging in both variants | A/A (new platform)
+Marketplace/interference risk? (do groups compete for supply?)  yes / no -> design:
+Ethics/legal check needed? (pricing, money, vulnerable users)   yes / no
+```
+
+## Test sizing and decision rule card
+
+Agree before the test starts; apply mechanically at the end. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
+
+```text
+Baseline (primary metric):          Eligible users per week:
+MDE (smallest effect worth shipping):         why:
+Alpha:  0.05 two-sided (stricter if risky)    Power: 80%
+Users per group (calculator):        Duration (full weeks):     Read date:
+Stopping: fixed horizon | sequential (method: ______)
+Decision rule: Ship if primary is significantly better AND every guardrail
+               is not worse than its margin AND quality checks pass.
+Readout: estimate | 95% CI | p-value | CI pattern (win / loss / flat-precise / flat-vague)
+Value at cautious end of CI (per year):     Cost to build and maintain:
+Decision:            Holdout kept? (size, length):     Learning (one line):
+```
