@@ -100,7 +100,11 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Build trap**: when a company measures success by how much it ships rather than by the value it creates (Melissa Perri). See [A2.4](../part-a/02-problem-discovery/04-outcomes-over-outputs-escaping-the-build-trap.md).
 
+**Bullseye framework**: Weinberg and Mares's three-step method for choosing growth channels: brainstorm every channel, test the three most promising, focus on the one that works. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
+
 **CAC (customer acquisition cost)**: what you spend to win one new customer. See [A8.3](../part-a/08-product-metrics/03-aarrr-and-google-s-heart-framework.md).
+
+**CAC payback**: how many months of a customer's profit it takes to earn back the cost of winning them. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
 
 **Calibrated trust**: users trust an AI as much as its real accuracy deserves: more where it's good, less where it's weak. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
 
@@ -113,6 +117,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Catastrophic forgetting**: a fine-tuned model getting worse at skills it wasn't trained on during fine-tuning. See [B1.4](../part-b/01-building-blocks/04-prompting-vs-rag-vs-fine-tuning-how-to-decide.md).
 
 **Chain of thought**: getting an AI model to work through a problem step by step before answering. Helps some models; adds delay on reasoning models. See [B1.1](../part-b/01-building-blocks/01-prompt-engineering-for-pms.md).
+
+**Chasm (adoption)**: Geoffrey Moore's name for the gap between early adopters, who buy a vision, and the early majority, who want proof from peers. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
 
 **Chunk**: a small piece of a document (often a few hundred tokens) stored and retrieved on its own in a RAG system. See [B1.2](../part-b/01-building-blocks/02-rag-giving-ai-your-knowledge.md).
 
@@ -284,6 +290,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Example mapping**: a short team session that breaks a story into rules, concrete examples and open questions. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
 
+**Experiment review**: a short, regular check of tests before launch (sizing, unit, logging) and a shared reading of results after. See [A9.3](../part-a/09-experimentation/03-experiment-pitfalls-and-culture.md).
+
+**Experimentation maturity (crawl, walk, run, fly)**: stages a company moves through, from a few hand-run tests to testing most changes cheaply and safely. See [A9.3](../part-a/09-experimentation/03-experiment-pitfalls-and-culture.md).
+
 **Explicit feedback**: feedback users give on purpose, such as thumbs up/down, ratings or 'report a problem'. See [B4.1](../part-b/04-data-safety-and-law/01-data-strategy-and-feedback-loops.md).
 
 **Failure mode**: one specific, named way an AI feature goes wrong, such as promising a refund time the policy doesn't allow. See [B3.1](../part-b/03-quality/01-evals-the-ai-pm-s-most-important-skill.md).
@@ -336,6 +346,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Goodhart's law**: when a measure becomes a target, people game it and it stops being a good measure. See [A8.1](../part-a/08-product-metrics/01-metric-basics-leading-lagging-input-output-vanit.md).
 
+**Go-to-market (GTM) strategy**: the plan for who you'll sell to first, what you'll say, how they'll buy and start using the product, and in what order you'll expand. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
+
 **GPAI model**: general-purpose AI model: a model that can do many tasks, such as a large language model; its makers have separate duties under the EU AI Act. See [B4.3](../part-b/04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md).
 
 **Graceful failure**: when an AI can't help, it fails safely and clearly and offers the user a next step. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
@@ -345,6 +357,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Gross margin**: (revenue − direct costs) ÷ revenue; what you keep from each rupee before salaries and marketing. See [B5.1](../part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md).
 
 **Ground truth**: the verified correct answer for a case, confirmed by an expert or a real-world outcome. See [B4.1](../part-b/04-data-safety-and-law/01-data-strategy-and-feedback-loops.md).
+
+**GTM motion**: the main engine by which customers come to buy: product-led, sales-led, marketing-led, partner-led or community-led. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
 
 **Guardrail**: any control that stops an AI product from causing harm, such as a filter, a system prompt rule, a tool permission limit or a human check. See [B4.2](../part-b/04-data-safety-and-law/02-responsible-ai-safety-and-guardrails.md).
 
@@ -368,6 +382,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **High-risk AI system**: under the EU AI Act, an AI use that can seriously affect safety or rights, such as hiring, credit or education. See [B4.3](../part-b/04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md).
 
+**HiPPO**: "Highest Paid Person's Opinion": deciding by seniority instead of evidence. See [A9.3](../part-a/09-experimentation/03-experiment-pitfalls-and-culture.md).
+
 **How Might We (HMW)**: a question that turns a problem into an open invitation for ideas, e.g. "How might we help first-time sellers finish their listing?" See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
 
 **Human-in-the-loop**: a design where a person checks, approves or corrects the AI's work before it matters. See [B0.1](../part-b/00-foundations/01-what-makes-ai-products-different.md).
@@ -381,6 +397,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Hypercare**: a period right after launch when the team watches metrics and support closely and fixes issues fast. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
 
 **ICE score**: Impact × Confidence × Ease, each rated 1–10; a quick way to rank small experiments. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
+
+**Ideal customer profile (ICP)**: a description of the customers who get the most value and are easiest to win and keep. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
 
 **Impact (business)**: the big business result that outcomes add up to, such as revenue, profit or market share. See [A2.4](../part-a/02-problem-discovery/04-outcomes-over-outputs-escaping-the-build-trap.md).
 
@@ -437,6 +455,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Leading metric**: an early signal that predicts a future result. See [A8.1](../part-a/08-product-metrics/01-metric-basics-leading-lagging-input-output-vanit.md).
 
 **Leading question**: an interview question that hints at the answer you want ("Wouldn't it be easier if…?"). See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
+
+**Learning rate (experiments)**: the share of experiments that gave a valid, decision-ready result: a win, a regression caught, or a well-powered flat result (Spotify, 2025). See [A9.3](../part-a/09-experimentation/03-experiment-pitfalls-and-culture.md).
 
 **Least privilege**: giving an agent or system only the permissions a task needs, and no more. See [B1.3](../part-b/01-building-blocks/03-agents-tool-use-and-mcp.md).
 
@@ -524,6 +544,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Paper prototype**: hand-drawn screens on paper; a teammate plays "the computer" and swaps screens as the user taps. See [A6.3](../part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md).
 
+**Partner-led (channel) motion**: selling through someone who already has the customer, such as a distributor, telco or bank. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
+
 **pass@k and pass^k**: pass@k: the AI succeeds at least once in k tries; pass^k: it succeeds every time in k tries. See [B3.1](../part-b/03-quality/01-evals-the-ai-pm-s-most-important-skill.md).
 
 **Payback period**: how long a customer's profit takes to repay the cost of acquiring them. See [A8.4](../part-a/08-product-metrics/04-lean-analytics-one-metric-that-matters-and-stage.md).
@@ -599,6 +621,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Product vision**: the future a product will create for its users, usually 2–5 years out for software; a persuasion tool, not a spec. See [A4.1](../part-a/04-strategy-and-vision/01-vision-and-mission.md).
 
 **Product Vision Board**: Roman Pichler's one-page canvas: vision, target group, needs, product and business goals. See [A4.1](../part-a/04-strategy-and-vision/01-vision-and-mission.md).
+
+**Product-led sales**: a hybrid where users start on their own and sales teams approach accounts whose usage is growing. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
 
 **Product-market fit (PMF)**: being in a good market with a product that satisfies it, shown by a segment of users who stay, pay and recommend it. See [A4.4](../part-a/04-strategy-and-vision/04-product-market-fit.md).
 
@@ -681,6 +705,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Scrum Master**: the Scrum accountability for helping the team use Scrum well and removing blockers; a coach, not a boss. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
 **Sean Ellis test (40% test)**: a survey asking how users would feel if they could no longer use a product; 40%+ "very disappointed" is the common benchmark for fit. See [A4.4](../part-a/04-strategy-and-vision/04-product-market-fit.md).
+
+**Segment fishing**: slicing a flat test result many ways until some slice looks like a win by chance. See [A9.3](../part-a/09-experimentation/03-experiment-pitfalls-and-culture.md).
+
+**Self-selection bias**: comparing people who chose to do something with people who didn't; the groups differed before, so the gap isn't caused by the choice. See [A9.3](../part-a/09-experimentation/03-experiment-pitfalls-and-culture.md).
 
 **Sequential testing**: statistical methods that allow repeated looks at a test without inflating false positives. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
 
@@ -846,11 +874,17 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **WCAG**: the W3C's Web Content Accessibility Guidelines; version 2.2 (October 2023) is current, with levels A, AA and AAA. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
+**Whole product**: everything a mainstream customer needs to succeed, beyond the core product: set-up, training, integrations, support. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
+
 **Why–how ladder**: asking "why?" to broaden a problem towards the user's goal, or "how?" to narrow it towards solutions. See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
 
 **Willingness to pay (WTP)**: the most a customer would pay for the value they get. See [B5.1](../part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md).
 
+**Win rate (experiments)**: the share of experiments that clearly improved the main metric without harming any guardrail. See [A9.3](../part-a/09-experimentation/03-experiment-pitfalls-and-culture.md).
+
 **Win-loss analysis**: interviewing buyers after a decision to learn why they chose you or a rival. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
+
+**Winner's curse**: tests picked because they won tend to show a bigger effect than the true one, so summed wins overstate impact. See [A9.3](../part-a/09-experimentation/03-experiment-pitfalls-and-culture.md).
 
 **WIP limit**: a cap on how many items a team works on at the same time. See [A5.3](../part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md).
 

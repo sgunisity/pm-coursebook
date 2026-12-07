@@ -4,6 +4,12 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 8 Dec 2026 — Two new chapters: experiment pitfalls and culture, and go-to-market strategy
+
+- **[A9.3 Experiment pitfalls and culture](part-a/09-experimentation/03-experiment-pitfalls-and-culture.md):** why most ideas don't win, pitfalls at each stage of a test (no decision, low power, peeking, broken splits, the winner's curse, segment fishing, users-vs-non-users comparisons, summing wins), the HiPPO and three tenets of experiment culture, Spotify's learning rate vs win rate, the crawl–walk–run–fly stages and Microsoft's flywheel, an experiment review and learning log, when not to test, long-term costs, overlapping tests, build vs buy, ethics and AI, with an exam-prep portfolio worked example and the Spotify and Flipkart Labs cases.
+- **[A10.1 Go-to-market strategy](part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md):** the five GTM questions, ideal customer profiles and beachheads, Moore's chasm and the whole product, messages for users and buyers, product-led, sales-led, marketing-led, partner-led and community-led motions, the Bullseye method for channels, CAC, LTV and payback, sequencing and expansion triggers, B2B vs B2C, GTM in India, bundles, feature GTM and AI products, with a dental-clinic worked example and the Airtel–Perplexity and Microsoft 365 Copilot cases.
+- 17 new glossary terms, two new templates (experiment review and learning log, GTM one-pager) and new reading-list entries.
+
 ## 7 Dec 2026 — Two new chapters: A/B testing basics, and statistics in plain English
 
 - **[A9.1 A/B testing basics](part-a/09-experimentation/01-a-b-testing-basics.md):** why random assignment isolates cause, why before/after comparisons are fooled by festivals and salary days, the seven parts of a test, writing hypotheses, primary metrics, guardrails and quality checks, choosing the unit of randomisation and triggering, sizing and full-week durations, reading wins, losses and flat results, when not to A/B test, sample ratio mismatch, A/A tests and Twyman's law, novelty effects and long-term holdouts, marketplace interference, pricing tests, ethics, low-traffic products and AI features, with a fee-in-cart worked example and the Zomato platform fee and OpenAI–Statsig cases.

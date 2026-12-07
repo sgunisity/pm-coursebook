@@ -481,3 +481,18 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [Evan Miller: How Not To Run an A/B Test](https://www.evanmiller.org/how-not-to-run-an-ab-test.html) and [Evan's Awesome A/B Tools](https://www.evanmiller.org/ab-testing): peeking and sample-size calculators.
 - [Spotify: Choosing a sequential testing framework](https://engineering.atspotify.com/2023/3/choosing-sequential-testing-framework-comparisons-and-discussions) (2023) and [Risk-aware product decisions in A/B tests with multiple metrics](https://engineering.atspotify.com/2024/3/risk-aware-product-decisions-in-a-b-tests-with-multiple-metrics) (2024).
 - [Deng, Xu, Kohavi and Walker: CUPED](https://exp-platform.com/cuped/) (2013): variance reduction with pre-experiment data.
+
+## Added with A9.3 Experiment pitfalls and culture
+
+- [Spotify: Beyond winning, the Experiments with Learning framework](https://engineering.atspotify.com/2025/9/spotifys-experiments-with-learning-framework) (2025): learning rate vs win rate.
+- [Airbnb: Selection bias in online experimentation](https://medium.com/airbnb-engineering/selection-bias-in-online-experimentation-c3d67795cceb) (2017): the winner's curse and how to correct for it.
+- [It takes a flywheel to fly](https://www.microsoft.com/en-us/research/articles/it-takes-a-flywheel-to-fly-kickstarting-and-keeping-the-a-b-testing-momentum/) (Microsoft, 2020), Fabijan, Arai, Dmitriev and Vermeer: growing an A/B testing culture.
+- [Democratizing online controlled experiments at Booking.com](https://arxiv.org/abs/1710.08217) (2017): letting anyone run trustworthy tests.
+- [Experimentation Masters podcast: Aleksander Fabijan on the experimentation flywheel](https://www.buzzsprout.com/1813089/episodes/15180766-ep018-aleksander-fabijan-the-experimentation-flywheel-growing-a-b-testing-momentum-at-scale).
+
+## Added with A10.1 Go-to-market strategy
+
+- [Crossing the Chasm](https://bookshop.org/book/9780062292988) (3rd ed. 2014; first 1991), Geoffrey Moore: beachheads, the whole product and reaching the mainstream.
+- [Traction](https://www.penguinrandomhouse.com/books/319121/traction-by-gabriel-weinberg-and-justin-mares/) (2015), Gabriel Weinberg and Justin Mares: nineteen channels and the Bullseye method.
+- [Lenny's Newsletter: How today's fastest growing B2B businesses found their first ten customers](https://www.lennysnewsletter.com/p/how-todays-fastest-growing-b2b-businesses).
+- [ICONIQ: State of GTM 2026](https://www.iconiq.com/growth/reports/state-of-go-to-market-2026): survey data on B2B sales cycles, self-serve and pricing.

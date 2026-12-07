@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="Inter, Arial, sans-serif">
+  <rect width="680" height="400" fill="#ffffff"/>
+  <text x="340" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">The adoption curve and the chasm</text>
+  <text x="340" y="50" text-anchor="middle" font-size="12" fill="#6B7280">Based on Geoffrey Moore's Crossing the Chasm (1991); original drawing</text>
+  <!-- baseline -->
+  <line x1="40" y1="300" x2="640" y2="300" stroke="#9CA3AF"/>
+  <!-- left part of bell: innovators + early adopters -->
+  <path d="M40,298 C90,296 130,280 165,240 C185,215 200,190 215,170 L215,300 L40,300 Z" fill="#E5E7EB" stroke="#9CA3AF"/>
+  <!-- right part after chasm -->
+  <path d="M250,140 C280,105 310,92 340,92 C370,92 400,105 430,140 C470,190 520,260 560,285 C590,296 620,298 640,298 L640,300 L250,300 Z" fill="#F3F4F6" stroke="#9CA3AF"/>
+  <!-- early majority highlight -->
+  <path d="M250,140 C280,105 310,92 340,92 L340,300 L250,300 Z" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <!-- divider lines -->
+  <line x1="110" y1="278" x2="110" y2="300" stroke="#9CA3AF"/>
+  <line x1="340" y1="92" x2="340" y2="300" stroke="#9CA3AF"/>
+  <line x1="470" y1="190" x2="470" y2="300" stroke="#9CA3AF"/>
+  <!-- chasm -->
+  <text x="232" y="125" text-anchor="middle" font-size="13" font-weight="700" fill="#4F46E5">CHASM</text>
+  <path d="M232,135 L232,290" stroke="#4F46E5" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- labels -->
+  <g font-size="12" fill="#111827" text-anchor="middle">
+    <text x="72" y="322" font-weight="700">Innovators</text><text x="72" y="338" fill="#374151">love tech</text>
+    <text x="165" y="322" font-weight="700">Early adopters</text><text x="165" y="338" fill="#374151">want a leap</text>
+    <text x="295" y="322" font-weight="700">Early majority</text><text x="295" y="338" fill="#374151">want proof</text>
+    <text x="405" y="322" font-weight="700">Late majority</text><text x="405" y="338" fill="#374151">want it easy</text>
+    <text x="560" y="322" font-weight="700">Laggards</text><text x="560" y="338" fill="#374151">avoid change</text>
+  </g>
+  <rect x="40" y="355" width="600" height="34" rx="6" fill="#EEF2FF" stroke="#4F46E5"/>
+  <text x="340" y="377" text-anchor="middle" font-size="12" fill="#111827">Early adopters buy a vision; the early majority buys references from people like them</text>
+</svg>

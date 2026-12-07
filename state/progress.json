@@ -1,6 +1,6 @@
 {
   "status": "building",
-  "next_track": "B",
+  "next_track": "A",
   "chapters": [
     {
       "id": "A0.1",
@@ -408,9 +408,9 @@
       "section": "A9 Experimentation",
       "title": "Experiment pitfalls and culture",
       "path": "docs/part-a/09-experimentation/03-experiment-pitfalls-and-culture.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-08",
+      "summary": "Experiment pitfalls by stage (design: no decision, underpowered, wrong metric/unit; run: peeking, SRM, mid-test changes, outside events; read: winner's curse, segment fishing, users-vs-non-users self-selection, Twyman, novelty/primacy; after: summing wins, no log, flat=failure); success rates (Microsoft ~1/3, Spotify ~12%); Kohavi's three tenets, HiPPO, Bing headline; Spotify Experiments with Learning (learning rate ~64%); crawl-walk-run-fly and Microsoft flywheel; Booking democratisation; experiment review and learning log; when not to test, long-term costs, overlapping tests, build vs buy, ethics, AI; exam-prep portfolio worked example; Spotify and Flipkart Labs cases."
     },
     {
       "id": "A10.1",
@@ -418,9 +418,9 @@
       "section": "A10 Growth and Go-to-Market",
       "title": "Go-to-market strategy",
       "path": "docs/part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-08",
+      "summary": "GTM as who/why/how/how much/when; ICP and beachhead; Moore's adoption curve, chasm, whole product, bowling alley; message per decision-maker; motions (product-led, sales-led, marketing-led, partner-led, community-led, hybrids, product-led sales) and mismatches; Bullseye channel testing and channel-product fit; CAC, LTV, payback using profit; sequencing and expansion triggers; B2B vs B2C (ICONIQ 2026), India GTM, bundles, pricing, feature GTM, category, AI GTM; dental-clinic reminder tool worked example; Airtel-Perplexity and Microsoft 365 Copilot (ACCC) cases."
     },
     {
       "id": "A10.2",
@@ -735,11 +735,6 @@
   ],
   "runs": [
     {
-      "date": "2026-11-28",
-      "mode": "DAILY",
-      "did": "Added A4.3 and B6.1"
-    },
-    {
       "date": "2026-11-29",
       "mode": "DAILY",
       "did": "Added B6.2 and A4.4"
@@ -783,6 +778,11 @@
       "date": "2026-12-07",
       "mode": "DAILY",
       "did": "Added A9.1 and A9.2 (both from track A; Part B complete)"
+    },
+    {
+      "date": "2026-12-08",
+      "mode": "DAILY",
+      "did": "Added A9.3 and A10.1 (both from track A; Part B complete)"
     }
   ]
 }

@@ -977,3 +977,47 @@ Readout: estimate | 95% CI | p-value | CI pattern (win / loss / flat-precise / f
 Value at cautious end of CI (per year):     Cost to build and maintain:
 Decision:            Holdout kept? (size, length):     Learning (one line):
 ```
+
+## Experiment review and learning log
+
+Use the review before launch and the log entry after every test, including losses and flats. See [A9.3](../part-a/09-experimentation/03-experiment-pitfalls-and-culture.md).
+
+```text
+PRE-LAUNCH REVIEW (15 min, peer PM or analyst)
+Decision rule card signed?  yes / no     Powered for the MDE?  yes / no
+Unit of randomisation right?  yes / no   Interference risk handled?  yes / no / n.a.
+Events fire in both variants?  yes / no  Other live tests on the same screen?  ______
+Pre-registered segments (if any):
+
+LEARNING LOG ENTRY
+Test name:              Dates:            Owner:
+Hypothesis:
+Result vs rule: estimate | 95% CI | guardrails
+Outcome: win | regression caught | powered flat | unpowered | invalid | aborted
+Why (if no learning):
+Decision taken:                  Learning (one line):
+Readout link:
+
+QUARTERLY PORTFOLIO
+Tests run:    Win rate:    Learning rate:    Top reasons for no learning:
+Sum of claimed wins:       Holdout-measured combined effect:
+```
+
+## GTM one-pager
+
+One page, reviewed monthly. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
+
+```text
+Product / feature:                       Owner (PM):         PMM / Sales / Partner owners:
+ICP (one sentence):
+Beachhead segment (who, where, how many):
+Message:  user: ____________  buyer: ____________  influencer: ____________
+Whole product gaps (set-up, data import, training, language, integrations, support):
+Motion: product-led | sales-led | marketing-led | partner-led | community-led | hybrid
+  Why not the others (one line each):
+Channel tests (Bullseye, 3 max):  channel | test | budget | target CAC | result
+Unit economics per channel: CAC | monthly profit/customer | churn | LTV | payback
+First 90 days:
+Expansion triggers (measurable):
+Risks and trust checks (end-of-offer, renewal, pricing changes):
+```

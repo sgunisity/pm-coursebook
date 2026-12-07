@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" font-family="Inter, Arial, sans-serif">
+  <rect width="680" height="430" fill="#ffffff"/>
+  <text x="340" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">Where experiments go wrong</text>
+  <text x="340" y="50" text-anchor="middle" font-size="12" fill="#6B7280">Pitfalls at each stage of one test's life</text>
+  <!-- stage headers -->
+  <g font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <rect x="20" y="70" width="150" height="36" rx="6" fill="#4F46E5"/><text x="95" y="93">1. Design</text>
+    <rect x="185" y="70" width="150" height="36" rx="6" fill="#4F46E5"/><text x="260" y="93">2. Run</text>
+    <rect x="350" y="70" width="150" height="36" rx="6" fill="#4F46E5"/><text x="425" y="93">3. Read</text>
+    <rect x="515" y="70" width="150" height="36" rx="6" fill="#4F46E5"/><text x="590" y="93">4. After</text>
+  </g>
+  <g stroke="#9CA3AF" stroke-width="2" fill="none">
+    <line x1="170" y1="88" x2="185" y2="88"/><line x1="335" y1="88" x2="350" y2="88"/><line x1="500" y1="88" x2="515" y2="88"/>
+  </g>
+  <g font-size="12" fill="#111827">
+    <!-- design -->
+    <rect x="20" y="120" width="150" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="30" y="143" font-weight="700">No decision attached</text><text x="30" y="162" fill="#374151">"Let's just see"</text>
+    <rect x="20" y="190" width="150" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="30" y="213" font-weight="700">Underpowered</text><text x="30" y="232" fill="#374151">Too few users to see it</text>
+    <rect x="20" y="260" width="150" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="30" y="283" font-weight="700">Wrong metric</text><text x="30" y="302" fill="#374151">Clicks, not value</text>
+    <!-- run -->
+    <rect x="185" y="120" width="150" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="195" y="143" font-weight="700">Peeking, early stop</text><text x="195" y="162" fill="#374151">Stop on a lucky day</text>
+    <rect x="185" y="190" width="150" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="195" y="213" font-weight="700">Broken split (SRM)</text><text x="195" y="232" fill="#374151">Bugs, bots, crashes</text>
+    <rect x="185" y="260" width="150" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="195" y="283" font-weight="700">Mid-test changes</text><text x="195" y="302" fill="#374151">New code, new split</text>
+    <!-- read -->
+    <rect x="350" y="120" width="150" height="60" rx="6" fill="#EEF2FF" stroke="#4F46E5"/>
+    <text x="360" y="143" font-weight="700">Winner's curse</text><text x="360" y="162" fill="#374151">Wins look bigger</text>
+    <rect x="350" y="190" width="150" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="360" y="213" font-weight="700">Segment fishing</text><text x="360" y="232" fill="#374151">"It won in Pune!"</text>
+    <rect x="350" y="260" width="150" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="360" y="283" font-weight="700">Users vs non-users</text><text x="360" y="302" fill="#374151">Not a real test</text>
+    <!-- after -->
+    <rect x="515" y="120" width="150" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="525" y="143" font-weight="700">Adding up wins</text><text x="525" y="162" fill="#374151">Sum ≠ real total</text>
+    <rect x="515" y="190" width="150" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="525" y="213" font-weight="700">No learning saved</text><text x="525" y="232" fill="#374151">Same test, re-run</text>
+    <rect x="515" y="260" width="150" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="525" y="283" font-weight="700">"Flat = failure"</text><text x="525" y="302" fill="#374151">Teams stop testing</text>
+  </g>
+  <rect x="20" y="340" width="645" height="70" rx="8" fill="#EEF2FF" stroke="#4F46E5"/>
+  <text x="342" y="368" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Culture fix: pre-register the decision rule, review every test, log every result</text>
+  <text x="342" y="390" text-anchor="middle" font-size="12" fill="#374151">Count learning (wins + regressions caught + powered flats), not just wins</text>
+</svg>
