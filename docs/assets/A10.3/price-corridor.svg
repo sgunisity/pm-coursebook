@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" font-family="Inter, Arial, sans-serif">
+  <rect width="680" height="380" fill="#ffffff"/>
+  <text x="340" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">The price corridor</text>
+  <text x="340" y="50" text-anchor="middle" font-size="12" fill="#6B7280">Original drawing; example numbers from the BolBuddy worked example</text>
+  <!-- axis -->
+  <line x1="50" y1="200" x2="630" y2="200" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="340" y="228" text-anchor="middle" font-size="12" fill="#6B7280">Price per month →</text>
+  <!-- corridor band -->
+  <rect x="140" y="110" width="420" height="80" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2" rx="6"/>
+  <text x="350" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="#4F46E5">Where your price can live</text>
+  <!-- floor -->
+  <line x1="140" y1="80" x2="140" y2="260" stroke="#111827" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="140" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">Cost floor</text>
+  <text x="140" y="296" text-anchor="middle" font-size="11" fill="#374151">cost to serve + fees</text>
+  <!-- reference -->
+  <line x1="300" y1="80" x2="300" y2="260" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="300" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">Reference</text>
+  <text x="300" y="296" text-anchor="middle" font-size="11" fill="#374151">alternatives, competitors</text>
+  <!-- ceiling -->
+  <line x1="560" y1="80" x2="560" y2="260" stroke="#111827" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="560" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">Value ceiling</text>
+  <text x="560" y="296" text-anchor="middle" font-size="11" fill="#374151">value to the customer</text>
+  <!-- tiers -->
+  <circle cx="230" cy="150" r="8" fill="#9CA3AF"/>
+  <text x="230" y="135" text-anchor="middle" font-size="12" fill="#111827">Plus yearly</text>
+  <text x="230" y="174" text-anchor="middle" font-size="11" fill="#374151">~₹100 a month</text>
+  <circle cx="360" cy="150" r="9" fill="#4F46E5"/>
+  <text x="360" y="135" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">Plus ₹149</text>
+  <text x="360" y="174" text-anchor="middle" font-size="11" fill="#374151">target tier</text>
+  <circle cx="480" cy="150" r="8" fill="#9CA3AF"/>
+  <text x="480" y="135" text-anchor="middle" font-size="12" fill="#111827">Pro ₹349</text>
+  <text x="480" y="174" text-anchor="middle" font-size="11" fill="#374151">high-WTP segment</text>
+  <!-- below floor / above ceiling -->
+  <text x="90" y="150" text-anchor="middle" font-size="11" fill="#6B7280">Loss on</text>
+  <text x="90" y="165" text-anchor="middle" font-size="11" fill="#6B7280">every sale</text>
+  <text x="598" y="150" text-anchor="middle" font-size="11" fill="#6B7280">No one</text>
+  <text x="598" y="165" text-anchor="middle" font-size="11" fill="#6B7280">buys</text>
+  <rect x="40" y="320" width="600" height="40" rx="6" fill="#EEF2FF" stroke="#4F46E5"/>
+  <text x="340" y="345" text-anchor="middle" font-size="12" fill="#111827">Each segment has its own value ceiling, so tiers spread across the corridor.</text>
+</svg>

@@ -1,6 +1,6 @@
 {
   "status": "building",
-  "next_track": "A",
+  "next_track": "B",
   "chapters": [
     {
       "id": "A0.1",
@@ -428,9 +428,9 @@
       "section": "A10 Growth and Go-to-Market",
       "title": "Product-led growth and growth loops",
       "path": "docs/part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-09",
+      "summary": "PLG: product as main path (fast time to value, start alone, low entry price, value grows with use); free door choices (freemium, trial, card-upfront, reverse trial) compared per 1,000 visitors; funnels vs growth loops (Reforge); loop types; K and cycle time, K<1 as amplifier; activation as hinge; PQLs and product-led sales; GST-invoice exposure-loop worked example; Cursor and Groww cases."
     },
     {
       "id": "A10.3",
@@ -438,9 +438,9 @@
       "section": "A10 Growth and Go-to-Market",
       "title": "Pricing and monetisation",
       "path": "docs/part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-09",
+      "summary": "Pricing: corridor between cost floor, reference and value ceiling; monetisation models; value metric; good-better-best packaging and fences; anchoring, decoy, charm, framing; WTP methods (Van Westendorp, Gabor-Granger, conjoint, price tests); Monetizing Innovation; price changes and grandfathering; elasticity, B2B, marketplaces, India, AI costs, discounts, fairness; AI English-tutor worked example; JioHotstar and ChatGPT Go cases."
     },
     {
       "id": "A10.4",
@@ -735,11 +735,6 @@
   ],
   "runs": [
     {
-      "date": "2026-11-29",
-      "mode": "DAILY",
-      "did": "Added B6.2 and A4.4"
-    },
-    {
       "date": "2026-11-30",
       "mode": "DAILY",
       "did": "Added A5.1 and B7.1"
@@ -783,6 +778,11 @@
       "date": "2026-12-08",
       "mode": "DAILY",
       "did": "Added A9.3 and A10.1 (both from track A; Part B complete)"
+    },
+    {
+      "date": "2026-12-09",
+      "mode": "DAILY",
+      "did": "Added A10.2 and A10.3 (both from track A; Part B complete)"
     }
   ]
 }

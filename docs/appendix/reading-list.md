@@ -496,3 +496,17 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [Traction](https://www.penguinrandomhouse.com/books/319121/traction-by-gabriel-weinberg-and-justin-mares/) (2015), Gabriel Weinberg and Justin Mares: nineteen channels and the Bullseye method.
 - [Lenny's Newsletter: How today's fastest growing B2B businesses found their first ten customers](https://www.lennysnewsletter.com/p/how-todays-fastest-growing-b2b-businesses).
 - [ICONIQ: State of GTM 2026](https://www.iconiq.com/growth/reports/state-of-go-to-market-2026): survey data on B2B sales cycles, self-serve and pricing.
+
+## Added with A10.2 Product-led growth and growth loops
+
+- [Product-Led Growth](https://productled.com/book) (2019), Wes Bush: choosing a free model and designing self-serve onboarding.
+- [The Cold Start Problem](https://a16z.com/books/the-cold-start-problem/) (2021), Andrew Chen: how network-effect products start and scale.
+- [Growth loops are the new funnels](https://www.reforge.com/blog/growth-loops) (Reforge, 2018), Brian Balfour, Casey Winters, Kevin Kwok and Andrew Chen.
+- [Elena Verna: Reverse trials examples](https://www.elenaverna.com/p/reverse-trials-examples) (2024).
+- [ChartMogul SaaS conversion report](https://chartmogul.com/reports/saas-conversion-report/) (2026): freemium and trial conversion benchmarks.
+
+## Added with A10.3 Pricing and monetisation
+
+- [Monetizing Innovation](https://oreilly.com/library/view/monetizing-innovation/9781119240860) (2016), Madhavan Ramanujam and Georg Tacke: designing the product around the price.
+- [Growth Unhinged: The state of B2B monetization in 2026](https://www.growthunhinged.com/p/the-state-of-b2b-monetization-in-2026), Kyle Poyar: hybrid, usage and AI pricing data.
+- [Sketchplanations: The decoy price](https://www.sketchplanations.com/the-decoy-price): Ariely's subscription experiment in one picture.

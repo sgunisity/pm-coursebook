@@ -4,6 +4,12 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 9 Dec 2026 — Two new chapters: product-led growth and growth loops, and pricing and monetisation
+
+- **[A10.2 Product-led growth and growth loops](part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md):** what PLG is and the four conditions it needs, freemium vs free trial vs card-upfront trial vs reverse trial, why to compare paying customers per 1,000 visitors, funnels vs growth loops, viral, content, paid, sales and referral loops, the viral coefficient (K) and cycle time, activation as the hinge, PQLs and product-led sales, the cost of free AI users, the user–buyer gap, loop decay, network effects and the cold start problem, PLG in India and dark patterns, with a GST-invoice exposure-loop worked example and the Cursor and Groww cases.
+- **[A10.3 Pricing and monetisation](part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md):** the price corridor (cost floor, reference, value ceiling), monetisation models, choosing a value metric, good–better–best packaging and fences, anchoring, decoys, charm pricing and framing, measuring willingness to pay (Van Westendorp, Gabor–Granger, conjoint, price tests), *Monetizing Innovation*, price changes and grandfathering, elasticity, B2B discounts, marketplaces, pricing in India, AI costs, discounts, free as a price and fairness, with an AI English-tutor worked example and the JioHotstar and ChatGPT Go cases.
+- 23 new glossary terms, two new templates (growth loop map, pricing decision card) and new reading-list entries.
+
 ## 8 Dec 2026 — Two new chapters: experiment pitfalls and culture, and go-to-market strategy
 
 - **[A9.3 Experiment pitfalls and culture](part-a/09-experimentation/03-experiment-pitfalls-and-culture.md):** why most ideas don't win, pitfalls at each stage of a test (no decision, low power, peeking, broken splits, the winner's curse, segment fishing, users-vs-non-users comparisons, summing wins), the HiPPO and three tenets of experiment culture, Spotify's learning rate vs win rate, the crawl–walk–run–fly stages and Microsoft's flywheel, an experiment review and learning log, when not to test, long-term costs, overlapping tests, build vs buy, ethics and AI, with an exam-prep portfolio worked example and the Spotify and Flipkart Labs cases.

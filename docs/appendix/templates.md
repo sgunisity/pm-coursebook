@@ -1021,3 +1021,43 @@ First 90 days:
 Expansion triggers (measurable):
 Risks and trust checks (end-of-offer, renewal, pricing changes):
 ```
+
+## Growth loop map
+
+One per loop, reviewed monthly. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
+
+```text
+Product:                         Loop name:                     Owner:
+Loop type: viral (invite / exposure) | content (UGC / SEO) | paid | sales | referral
+Free door: freemium | free trial | card-upfront trial | reverse trial
+Activation event (and median time to value):
+1. Input (who enters):
+2. Action (what they do that creates output):
+3. Output and channel (what carries it to new people):
+4. Re-entry (how a new person becomes an input):
+Arrow rates:  step 1 ____%  step 2 ____%  step 3 ____%  step 4 ____%
+K per cycle = ____     Cycle time = ____     K last month / last quarter:
+Weakest arrow and next experiment:
+PQL definition (behaviour that signals ready to buy):
+Guardrails (people the loop reaches; spam, blocks, complaints):
+Saturation check (are we reaching new people or the same ones?):
+```
+
+## Pricing decision card
+
+One per plan or price change. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
+
+```text
+Product / plan:                       Owner (PM):        Finance / marketing owners:
+Monetisation model(s):                Who pays:
+Value metric (what we charge per) and why it tracks value and cost:
+Segments and value ceiling for each (evidence):
+Cost floor per user per month (serving cost + fees):
+Reference alternatives and their prices:
+WTP evidence: interviews | Van Westendorp range | Gabor-Granger | conjoint | price test
+Packaging:  tier | who it's for | fences | price | annual price
+Test plan: arms | population (new users only?) | duration | primary metric (lifetime contribution)
+Guardrails: refunds, reviews mentioning price, free-user activation, churn
+Existing customers: grandfather? for how long? notice date:
+Fairness check: total price shown upfront | easy cancel | no sensitive traits | test clean-up
+```

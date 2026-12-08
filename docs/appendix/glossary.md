@@ -32,6 +32,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Ambient AI**: AI that runs in the background and starts work when an event happens (a new ticket, an overdue invoice), rather than when a user asks. See [B2.2](../part-b/02-discovery-and-design/02-ai-ux-patterns-chat-copilot-agent-ambient.md).
 
+**Anchoring**: people judge a price against the first number they see. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
+
 **Annotation (wireframe)**: a short numbered note on a wireframe explaining behaviour the picture can't show, such as rules, states, errors and data sources. See [A6.3](../part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md).
 
 **Anti-persona**: a description of a user you deliberately are not building for, so the team doesn't optimise for them. See [A1.3](../part-a/01-understanding-users-user-sense/03-personas-and-jobs-to-be-done.md).
@@ -41,6 +43,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Applied AI PM**: a PM who uses AI models to solve a user problem inside a product, such as a support assistant or AI search. See [B6.1](../part-b/06-the-ai-pm-role/01-ai-pm-careers-teams-and-using-ai-in-your-own-pm.md).
 
 **Approval fatigue**: when users are asked to approve AI actions so often that they click "yes" without really checking. See [B2.2](../part-b/02-discovery-and-design/02-ai-ux-patterns-chat-copilot-agent-ambient.md).
+
+**ARPU (average revenue per user)**: total revenue divided by users over a period. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
 
 **Articulation barrier**: the difficulty many people have in describing what they want in words, which makes typed prompts hard to use. See [B2.2](../part-b/02-discovery-and-design/02-ai-ux-patterns-chat-copilot-agent-ambient.md).
 
@@ -132,6 +136,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Cohort**: a group of users who share a start point, such as everyone who signed up in the same week. See [A8.5](../part-a/08-product-metrics/05-funnels-cohorts-and-retention-curves.md).
 
+**Cold start problem**: a network product is weak until enough people join, so it must be seeded one small network at a time. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
+
 **Committed OKR**: a goal the team agrees will be fully achieved; any score below 1.0 needs an explanation. See [A4.3](../part-a/04-strategy-and-vision/03-okrs-and-goal-setting.md).
 
 **Competitive alternatives**: everything a customer would use if your product didn't exist, including doing nothing (April Dunford). See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
@@ -192,6 +198,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Cycle time**: how long one work item takes from started to finished. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
+**Cycle time (growth loop)**: how long one trip round a growth loop takes. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
+
 **Dark launch**: running new code in production without showing it to users, to test load and correctness safely. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
 
 **Dark pattern**: a design that tricks or pressures users into something they didn't intend, like hidden fees or hard-to-cancel subscriptions. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
@@ -207,6 +215,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **DAU / MAU**: daily active users / monthly active users. DAU ÷ MAU shows how often people come back ("stickiness"). See [A8.1](../part-a/08-product-metrics/01-metric-basics-leading-lagging-input-output-vanit.md).
 
 **Decision log**: a dated list in a PRD of what was decided, changed or ruled out, and why. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
+
+**Decoy effect**: a clearly worse option makes a nearby option look like better value. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
 
 **DEEP backlog**: a healthy backlog: Detailed appropriately, Estimated, Emergent, Prioritised. See [A5.3](../part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md).
 
@@ -261,6 +271,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Drip pricing**: showing a low price first and adding fees step by step until checkout; named as a dark pattern in India's 2023 guidelines. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
 
 **Dual-track agile**: discovery (learning what to build) and delivery (building it) running side by side, done by the same team. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
+
+**Dynamic pricing**: prices that change with demand, such as surge pricing at peak hours. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
 
 **Edge case**: an unusual but possible situation the product must handle, such as no internet, a partial payment or a very long name. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
 
@@ -332,6 +344,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Four risks**: value, usability, feasibility and viability, the four ways a product idea can fail (Marty Cagan). See [A0.1](../part-a/00-the-pm-role/01-what-a-pm-actually-does.md).
 
+**Free trial**: premium access for a set time, after which the user pays or loses access. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
+
+**Freemium**: a free-forever plan with limits, with paid plans above it. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
+
 **Full-stack builder**: a person who can take a product from idea to launch across PM, design and code, with help from AI tools. See [B6.1](../part-b/06-the-ai-pm-role/01-ai-pm-careers-teams-and-using-ai-in-your-own-pm.md).
 
 **Funnel**: the series of steps a user takes toward a goal, showing how many drop off at each step. See [A8.5](../part-a/08-product-metrics/05-funnels-cohorts-and-retention-curves.md).
@@ -348,15 +364,21 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Go-to-market (GTM) strategy**: the plan for who you'll sell to first, what you'll say, how they'll buy and start using the product, and in what order you'll expand. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
 
+**Good–better–best**: three pricing tiers, each a clear step up, so customers pick the one that fits. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
+
 **GPAI model**: general-purpose AI model: a model that can do many tasks, such as a large language model; its makers have separate duties under the EU AI Act. See [B4.3](../part-b/04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md).
 
 **Graceful failure**: when an AI can't help, it fails safely and clearly and offers the user a next step. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
 
 **Grader (eval)**: whatever scores an AI's answer in an eval: code, another AI model, or a person. See [B3.1](../part-b/03-quality/01-evals-the-ai-pm-s-most-important-skill.md).
 
+**Grandfathering**: letting existing customers keep their old price for a while after a price change. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
+
 **Gross margin**: (revenue − direct costs) ÷ revenue; what you keep from each rupee before salaries and marketing. See [B5.1](../part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md).
 
 **Ground truth**: the verified correct answer for a case, confirmed by an expert or a real-world outcome. See [B4.1](../part-b/04-data-safety-and-law/01-data-strategy-and-feedback-loops.md).
+
+**Growth loop**: a closed cycle where what users do creates the input for the next round of users. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
 
 **GTM motion**: the main engine by which customers come to buy: product-led, sales-led, marketing-led, partner-led or community-led. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
 
@@ -498,11 +520,15 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Moment that matters**: a step in a journey that strongly shapes how users feel about the whole experience. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
 
+**Monetisation model**: how a product makes money: subscription, transaction fee, usage, ads, one-time purchase, or a mix. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
+
 **Monte Carlo forecast**: a forecast made by simulating many possible futures from a team's past weekly throughput, giving dates with probabilities. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
 
 **MoSCoW**: sorting work for a fixed deadline into Must, Should, Could and Won't have this time. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
 
 **MVP (minimum viable product)**: the smallest thing you can put in front of real users to learn whether they'll use or pay for it (Eric Ries). See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
+
+**Network effect**: a product becomes more valuable to each user as more people use it. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
 
 **Non-functional requirement (NFR)**: a quality the product must have, such as speed, reliability, security, accessibility, language support or compliance. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
 
@@ -539,6 +565,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Outcome-based roadmap**: a roadmap whose items are problems to solve and results to achieve, not features with dates. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
 
 **Over-refusal**: when an AI refuses or waters down a reasonable request; a real cost to users, not a safe default. See [B4.2](../part-b/04-data-safety-and-law/02-responsible-ai-safety-and-guardrails.md).
+
+**Packaging (pricing)**: which features and limits go into which plan. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
 
 **Pain point**: a moment where a user is confused, slowed down, worried or annoyed. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
 
@@ -586,6 +614,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Power (7 Powers)**: Hamilton Helmer's term for a moat: a benefit to you plus a barrier that stops rivals getting it. See [B5.2](../part-b/05-strategy-and-business/02-ai-native-strategy-and-moats.md).
 
+**PQL (product-qualified lead)**: a user or account whose behaviour in the product shows they're ready to buy or upgrade. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
+
 **PRD (product requirements document)**: a living document explaining the problem, goals, non-goals, success metrics and requirements for a feature. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
 
 **Preprint**: a research paper shared publicly (often on arXiv) before formal peer review; fast and useful, but not yet checked. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
@@ -595,6 +625,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Pretraining**: the first, most expensive stage of building an LLM, where it learns to predict the next token across vast amounts of text. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
 
 **PR/FAQ**: Amazon's working-backwards document: an imagined press release plus FAQs, written before building. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
+
+**Price elasticity**: how much demand changes when the price changes. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
 
 **Pricing unit (value metric)**: the thing a customer is charged for: seats, usage, credits, tasks or outcomes. See [B5.1](../part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md).
 
@@ -621,6 +653,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Product vision**: the future a product will create for its users, usually 2–5 years out for software; a persuasion tool, not a spec. See [A4.1](../part-a/04-strategy-and-vision/01-vision-and-mission.md).
 
 **Product Vision Board**: Roman Pichler's one-page canvas: vision, target group, needs, product and business goals. See [A4.1](../part-a/04-strategy-and-vision/01-vision-and-mission.md).
+
+**Product-led growth (PLG)**: a go-to-market approach where users find, try, buy and spread the product mostly by using it, with little or no sales help. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
 
 **Product-led sales**: a hybrid where users start on their own and sales teams approach accounts whose usage is growing. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
 
@@ -670,6 +704,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Retrospective**: a regular team meeting to look at how the team works and pick one or two improvements. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
+**Reverse trial**: every new user starts on a premium trial, then moves to the free plan if they don't pay. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
+
 **RICE score**: (Reach × Impact × Confidence) ÷ Effort; a prioritisation score created at Intercom. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
 
 **Riskiest assumption**: the belief behind an idea that is most important and has the least evidence; test it first. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
@@ -709,6 +745,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Segment fishing**: slicing a flat test result many ways until some slice looks like a win by chance. See [A9.3](../part-a/09-experimentation/03-experiment-pitfalls-and-culture.md).
 
 **Self-selection bias**: comparing people who chose to do something with people who didn't; the groups differed before, so the gap isn't caused by the choice. See [A9.3](../part-a/09-experimentation/03-experiment-pitfalls-and-culture.md).
+
+**Self-serve**: a customer can sign up, start and pay without talking to anyone. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
 
 **Sequential testing**: statistical methods that allow repeated looks at a test without inflating false positives. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
 
@@ -778,6 +816,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Table stakes**: features every option must have just to be considered; missing them loses deals, having them doesn't win them. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
 
+**Take rate**: the share of each transaction a marketplace keeps as its fee. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
+
 **Take-home (interview)**: an assignment done outside the interview, such as a short PRD or a prototype link. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
 
 **TAM (total addressable market)**: everyone who could ever pay for this kind of product, if you had no limits. See [A3.1](../part-a/03-market-research/01-market-sizing-tam-sam-som.md).
@@ -803,6 +843,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Time horizon (AI agents)**: METR's measure of the length of task, in skilled-human time, that an AI agent completes about half the time. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
 
 **Time to first token (TTFT)**: seconds from sending a request to an AI model until the first word of the reply arrives. See [B0.3](../part-b/00-foundations/03-choosing-models-capability-cost-latency-open-vs.md).
+
+**Time to value**: how long a new user takes to get their first real benefit from a product. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
 
 **Timeline roadmap**: the classic roadmap of features placed on a calendar; tidy-looking but built on guesses. See [A5.1](../part-a/05-roadmaps-and-prioritisation/01-outcome-based-roadmaps-now-next-later.md).
 
@@ -849,6 +891,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **User sense**: the trained ability to predict how real users will behave and feel, built from regular contact with them. See [A1.1](../part-a/01-understanding-users-user-sense/01-building-user-sense-and-empathy.md).
 
 **User story**: a short description of a user need (who, what, why), small enough to build in a few days, plus a conversation and acceptance criteria. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
+
+**Value-based pricing**: setting the price from the value the customer gets, not from your cost. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
+
+**Van Westendorp price sensitivity meter**: a four-question survey (too cheap, bargain, getting expensive, too expensive) that gives an acceptable price range (1976). See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
 
 **Vanity metric**: a number that looks good but doesn't help you make a decision (e.g. total downloads ever). See [A8.1](../part-a/08-product-metrics/01-metric-basics-leading-lagging-input-output-vanit.md).
 
