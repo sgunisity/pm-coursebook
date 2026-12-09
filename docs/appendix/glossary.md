@@ -194,11 +194,15 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **CUPED**: a variance-reduction method that uses each user's pre-test behaviour to remove noise, so tests need fewer users. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
 
+**CURR (current user retention rate)**: the share of current (recently active) users who are still active in the next period; often the biggest lever on active users. See [A10.4](../part-a/10-growth-and-go-to-market/04-retention-and-engagement.md).
+
 **Curse of knowledge**: once you know something, it's hard to imagine not knowing it, which makes experts poor judges of what confuses beginners. See [A1.1](../part-a/01-understanding-users-user-sense/01-building-user-sense-and-empathy.md).
 
 **Cycle time**: how long one work item takes from started to finished. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
 **Cycle time (growth loop)**: how long one trip round a growth loop takes. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
+
+**DACI**: a decision-role tool: Driver (runs the process), Approver (one person who decides), Contributors (input, no vote), Informed. See [A11.1](../part-a/11-stakeholder-management-and-com/01-stakeholder-mapping-and-raci.md).
 
 **Dark launch**: running new code in production without showing it to users, to test load and correctness safely. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
 
@@ -285,6 +289,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Empathy map**: a one-page picture of what one type of user says, does, thinks and feels. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
 
 **Empowered product team**: a team handed a problem and a target outcome, trusted to find the best solution, and judged on results. See [A0.2](../part-a/00-the-pm-role/02-product-teams-the-trio-empowered-vs-feature-team.md).
+
+**Engagement**: how often and how deeply active users use a product (depth), as opposed to retention (breadth). See [A10.4](../part-a/10-growth-and-go-to-market/04-retention-and-engagement.md).
 
 **Epic**: a large piece of work, too big for one sprint, that is split into many user stories. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
 
@@ -406,6 +412,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **HiPPO**: "Highest Paid Person's Opinion": deciding by seniority instead of evidence. See [A9.3](../part-a/09-experimentation/03-experiment-pitfalls-and-culture.md).
 
+**Hook Model**: Nir Eyal's four-step habit loop: trigger, action, variable reward, investment. See [A10.4](../part-a/10-growth-and-go-to-market/04-retention-and-engagement.md).
+
 **How Might We (HMW)**: a question that turns a problem into an open invitation for ideas, e.g. "How might we help first-time sellers finish their listing?" See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
 
 **Human-in-the-loop**: a design where a person checks, approves or corrects the AI's work before it matters. See [B0.1](../part-b/00-foundations/01-what-makes-ai-products-different.md).
@@ -443,6 +451,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Interview snapshot**: a one-page summary of a single customer interview, made right after it: who, a key quote, the story and the opportunities heard. See [A2.1](../part-a/02-problem-discovery/01-continuous-discovery-and-opportunity-solution-tr.md).
 
 **INVEST**: Bill Wake's checklist for good user stories: Independent, Negotiable, Valuable, Estimable, Small, Testable. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
+
+**Involuntary churn**: losing users or subscribers by accident, such as failed payments or expired cards, rather than by their choice. See [A10.4](../part-a/10-growth-and-go-to-market/04-retention-and-engagement.md).
 
 **Jagged frontier**: AI being excellent at some tasks and surprisingly weak at others that look similar or easier. See [B0.1](../part-b/00-foundations/01-what-makes-ai-products-different.md).
 
@@ -527,6 +537,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **MoSCoW**: sorting work for a fixed deadline into Must, Should, Could and Won't have this time. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
 
 **MVP (minimum viable product)**: the smallest thing you can put in front of real users to learn whether they'll use or pay for it (Eric Ries). See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
+
+**Natural frequency**: how often a user genuinely needs a product (daily, weekly, monthly, yearly); the rhythm at which to measure "active". See [A10.4](../part-a/10-growth-and-go-to-market/04-retention-and-engagement.md).
 
 **Network effect**: a product becomes more valuable to each user as more people use it. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
 
@@ -614,6 +626,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Power (7 Powers)**: Hamilton Helmer's term for a moat: a benefit to you plus a barrier that stops rivals getting it. See [B5.2](../part-b/05-strategy-and-business/02-ai-native-strategy-and-moats.md).
 
+**Power-interest grid (Mendelow's matrix)**: a 2×2 sorting stakeholders by power and interest into manage closely, keep satisfied, keep informed and monitor. See [A11.1](../part-a/11-stakeholder-management-and-com/01-stakeholder-mapping-and-raci.md).
+
+**Power user curve (L30)**: a histogram of how many users were active on 1, 2 … 30 days in a month; a bump on the right shows a daily habit. See [A10.4](../part-a/10-growth-and-go-to-market/04-retention-and-engagement.md).
+
 **PQL (product-qualified lead)**: a user or account whose behaviour in the product shows they're ready to buy or upgrade. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
 
 **PRD (product requirements document)**: a living document explaining the problem, goals, non-goals, success metrics and requirements for a feature. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
@@ -680,7 +696,11 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **p-value**: how often noise alone would produce a difference at least this big if the change did nothing; not the chance that B is better. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
 
+**RACI**: a table saying, for each task, who is Responsible, Accountable (exactly one), Consulted and Informed. See [A11.1](../part-a/11-stakeholder-management-and-com/01-stakeholder-mapping-and-raci.md).
+
 **RAG (retrieval-augmented generation)**: finding relevant text from your own documents and adding it to the prompt so the model can answer from it. See [B1.2](../part-b/01-building-blocks/02-rag-giving-ai-your-knowledge.md).
+
+**RAPID**: Bain's decision-role tool: Recommend, Agree, Perform, Input, Decide. See [A11.1](../part-a/11-stakeholder-management-and-com/01-stakeholder-mapping-and-raci.md).
 
 **Reasoning model**: an AI model that produces hidden step-by-step "thinking" before answering; better on hard problems, slower and costlier. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
 
@@ -699,6 +719,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Repositioning**: deliberately changing a product's frame because the market, the alternatives or the product has changed. See [A3.3](../part-a/03-market-research/03-positioning.md).
 
 **Reranker**: a second model that re-reads the top search results and orders them by real relevance. See [B1.2](../part-b/01-building-blocks/02-rag-giving-ai-your-knowledge.md).
+
+**Resurrection (reactivation)**: a user who had gone inactive becomes active again. See [A10.4](../part-a/10-growth-and-go-to-market/04-retention-and-engagement.md).
 
 **Retention**: the share of users who keep coming back over time. See [A8.5](../part-a/08-product-metrics/05-funnels-cohorts-and-retention-curves.md).
 
@@ -775,6 +797,10 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Sprint Goal**: the single objective for a sprint, ideally one outcome-linked sentence rather than a list of tickets. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
 **Staged rollout (phased release)**: releasing a change to a small percentage of users first, then growing step by step as checks pass. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
+
+**Stakeholder**: anyone who can affect your work or is affected by it, inside or outside the company. See [A11.1](../part-a/11-stakeholder-management-and-com/01-stakeholder-mapping-and-raci.md).
+
+**Stakeholder salience**: how much a stakeholder's claim needs attention, judged by power, legitimacy and urgency. See [A11.1](../part-a/11-stakeholder-management-and-com/01-stakeholder-mapping-and-raci.md).
 
 **STAR method**: a shape for behavioural interview answers: situation, task, action, result. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
 
@@ -889,6 +915,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Usage-based pricing**: charging for what a customer actually uses: tokens, calls, minutes or messages. See [B5.1](../part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md).
 
 **User sense**: the trained ability to predict how real users will behave and feel, built from regular contact with them. See [A1.1](../part-a/01-understanding-users-user-sense/01-building-user-sense-and-empathy.md).
+
+**User-state growth model**: a model that puts every user in a state (new, current, at-risk, dormant, resurrected …) and tracks the rates of moving between states. See [A10.4](../part-a/10-growth-and-go-to-market/04-retention-and-engagement.md).
 
 **User story**: a short description of a user need (who, what, why), small enough to build in a few days, plus a conversation and acceptance criteria. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
 

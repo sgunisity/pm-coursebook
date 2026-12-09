@@ -4,6 +4,12 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 10 Dec 2026 — Two new chapters: retention and engagement, and stakeholder mapping and RACI
+
+- **[A10.4 Retention and engagement](part-a/10-growth-and-go-to-market/04-retention-and-engagement.md):** retention (breadth) vs engagement (depth), measuring at the natural frequency, early, middle and late retention windows, Duolingo's user-state growth model and why current-user retention (CURR) is often the biggest lever, the Hook Model, frequency, breadth and depth, the power user curve, voluntary vs involuntary churn, streaks, notifications as a budget, dark patterns and India's rules, when less engagement is better, the mix effect, B2B retention, the monetisation trade-off and win-back, with a spoken-English app worked example and the Duolingo and Swiggy cases.
+- **[A11.1 Stakeholder mapping and RACI](part-a/11-stakeholder-management-and-com/01-stakeholder-mapping-and-raci.md):** finding stakeholders up, across, inside and outside, the power-interest grid, attitude gaps, salience (power, legitimacy, urgency), RACI with exactly one Accountable, DACI and RAPID for decisions, engagement plans, the Map → Assign → Engage routine, stale maps, too many Consulted, matrix organisations, outside stakeholders, stage and culture, and AI agents on the RACI, with a COD-fee launch worked example and the Zomato Pure Veg Fleet and Reddit API cases.
+- 14 new glossary terms, two new templates (retention diagnosis card, stakeholder map and RACI) and new reading-list entries.
+
 ## 9 Dec 2026 — Two new chapters: product-led growth and growth loops, and pricing and monetisation
 
 - **[A10.2 Product-led growth and growth loops](part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md):** what PLG is and the four conditions it needs, freemium vs free trial vs card-upfront trial vs reverse trial, why to compare paying customers per 1,000 visitors, funnels vs growth loops, viral, content, paid, sales and referral loops, the viral coefficient (K) and cycle time, activation as the hinge, PQLs and product-led sales, the cost of free AI users, the user–buyer gap, loop decay, network effects and the cold start problem, PLG in India and dark patterns, with a GST-invoice exposure-loop worked example and the Cursor and Groww cases.

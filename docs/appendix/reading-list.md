@@ -510,3 +510,18 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [Monetizing Innovation](https://oreilly.com/library/view/monetizing-innovation/9781119240860) (2016), Madhavan Ramanujam and Georg Tacke: designing the product around the price.
 - [Growth Unhinged: The state of B2B monetization in 2026](https://www.growthunhinged.com/p/the-state-of-b2b-monetization-in-2026), Kyle Poyar: hybrid, usage and AI pricing data.
 - [Sketchplanations: The decoy price](https://www.sketchplanations.com/the-decoy-price): Ariely's subscription experiment in one picture.
+
+## Added with A10.4 Retention and engagement
+
+- [Hooked](https://www.penguinrandomhouse.com/books/317898/hooked-by-nir-eyal/9781591847786) (2014), Nir Eyal: the Hook Model of habit-forming products.
+- [Duolingo: Meet the Growth Model](https://blog.duolingo.com/growth-model-duolingo/) (2023): user states and why current-user retention mattered most.
+- [Duolingo: Improving the streak](https://blog.duolingo.com/improving-the-streak): one retention experiment, start to finish.
+- [The Power User Curve](https://andrewchen.com/power-user-curve/), Andrew Chen: reading the L30 chart.
+- [Lenny's Podcast: Behind the product: Duolingo streaks](https://lennysnewsletter.com/p/behind-the-product-duolingo-streaks) (Dec 2024): lessons from 600+ streak experiments.
+
+## Added with A11.1 Stakeholder mapping and RACI
+
+- [NN/g: Stakeholder Analysis for UX Projects](https://www.nngroup.com/articles/stakeholder-analysis/), Maria Rosala: power-interest grid, attitude and engagement plans.
+- [Atlassian Team Playbook: DACI](https://www.atlassian.com/team-playbook/plays/daci): a free decision-making play with template.
+- [Bain: Who has the D?](https://www.bain.com/insights/who-has-the-d), Paul Rogers and Marcia Blenko: the RAPID decision roles.
+- [PMI: Stakeholder management and RACI](https://www.pmi.org/blog/stakeholder-management-raci) (2026): combining maps and RACI, including AI agents.

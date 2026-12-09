@@ -1061,3 +1061,42 @@ Guardrails: refunds, reviews mentioning price, free-user activation, churn
 Existing customers: grandfather? for how long? notice date:
 Fairness check: total price shown upfront | easy cancel | no sensitive traits | test clean-up
 ```
+
+## Retention diagnosis card
+
+Use this before starting any "improve retention" project. See [A10.4](../part-a/10-growth-and-go-to-market/04-retention-and-engagement.md).
+
+```text
+Product:                         Owner (PM):
+Natural frequency (daily / weekly / monthly / yearly) and why:
+"Active" means (core value action, not app open):
+Where users leak:  early (to day 7) | middle (weeks 2-8) | late (month 3+)
+User states and rates this period:  new → current (NURR) | current → current (CURR) | at-risk → current | dormant → resurrected
+Lever with the biggest simulated impact (same relative change for each):
+What stayers do that slippers don't (evidence):
+Hook for this product:  trigger | action | variable reward | investment
+Churn split: voluntary % | involuntary % (failed payments, expired mandates)
+Experiments: hypothesis | primary metric | guardrail (opt-outs, uninstalls, complaints)
+Ethics check: is cancelling as easy as joining? Would users thank us for this habit?
+```
+
+## Stakeholder map and RACI
+
+One per cross-team project or launch. See [A11.1](../part-a/11-stakeholder-management-and-com/01-stakeholder-mapping-and-raci.md).
+
+```text
+Project:                         PM:                     Sponsor (settles disputes):
+Stakeholders (up / across / inside / outside):
+  Name | power 1-5 | interest 1-5 | quadrant | attitude now → needed | main concern | low power but high legitimacy? (Y/N)
+
+RACI (exactly one A per row; at least one R; few Cs)
+  Task / decision | PM | ... | ... | ... | ...
+
+Big decisions and their decider (DACI / RAPID):
+  Decision | Driver | Approver (one) | Contributors | Informed | due date
+
+Engagement plan (key stakeholders):
+  Stakeholder | what they care about | what we need from them | channel | rhythm | relationship owner
+
+Review the map on: each milestone | after reorgs or leadership changes | after public feedback
+```
