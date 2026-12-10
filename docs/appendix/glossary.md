@@ -50,6 +50,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Aspirational OKR (stretch OKR)**: an ambitious goal where reaching about 70% (a score of 0.7) counts as success. See [A4.3](../part-a/04-strategy-and-vision/03-okrs-and-goal-setting.md).
 
+**Assertion–evidence slide**: a slide whose title is a full-sentence claim, backed by a chart or picture instead of bullets. See [A11.3](../part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md).
+
 **Assistive technology**: tools people use to access digital products, such as screen readers, magnifiers, switch controls and voice control. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
 **Assumption mapping**: plotting assumptions on importance × evidence to find the riskiest ones to test first (David Bland). See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
@@ -80,7 +82,11 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Barriers to entry**: things that make it hard for new companies to start competing, such as scale, network effects, licences or switching costs. See [A3.4](../part-a/03-market-research/04-industry-analysis-porter-s-five-forces-and-swot.md).
 
+**Bases of power**: the sources of one person's influence over another: legitimate, reward, coercive, expert, referent and informational (French and Raven). See [A11.2](../part-a/11-stakeholder-management-and-com/02-influence-without-authority.md).
+
 **Batch processing (AI APIs)**: sending AI work that can wait (like overnight jobs) in bulk, usually at a big discount. See [B0.3](../part-b/00-foundations/03-choosing-models-capability-cost-latency-open-vs.md).
+
+**BATNA (best alternative to a negotiated agreement)**: what you will do if the other side says no; knowing it stops you over-pushing. See [A11.2](../part-a/11-stakeholder-management-and-com/02-influence-without-authority.md).
 
 **Battlecard**: a one-page guide for sales on how to compete against a specific rival: what buyers believe, questions to ask, proof to show. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
 
@@ -95,6 +101,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **BHAG (Big Hairy Audacious Goal)**: a bold, clear, long-range goal with a finish line that unites a company's effort (Collins and Porras). See [A4.1](../part-a/04-strategy-and-vision/01-vision-and-mission.md).
 
 **Blast radius**: how many users, or how much money, a problem can affect before it is caught and stopped. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
+
+**BLUF (bottom line up front)**: putting your main point or request in the first line of a message. See [A11.3](../part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md).
 
 **Bonferroni correction**: a simple fix for testing several success metrics: divide the significance level between them (0.05 ÷ 3 ≈ 0.017 each). See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
 
@@ -196,6 +204,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **CURR (current user retention rate)**: the share of current (recently active) users who are still active in the next period; often the biggest lever on active users. See [A10.4](../part-a/10-growth-and-go-to-market/04-retention-and-engagement.md).
 
+**Currency (influence)**: anything another person values that you can honestly offer in exchange for their help: inspiration, task help, position, relationship or personal growth. See [A11.2](../part-a/11-stakeholder-management-and-com/02-influence-without-authority.md).
+
 **Curse of knowledge**: once you know something, it's hard to imagine not knowing it, which makes experts poor judges of what confuses beginners. See [A1.1](../part-a/01-understanding-users-user-sense/01-building-user-sense-and-empathy.md).
 
 **Cycle time**: how long one work item takes from started to finished. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
@@ -219,6 +229,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **DAU / MAU**: daily active users / monthly active users. DAU ÷ MAU shows how often people come back ("stickiness"). See [A8.1](../part-a/08-product-metrics/01-metric-basics-leading-lagging-input-output-vanit.md).
 
 **Decision log**: a dated list in a PRD of what was decided, changed or ruled out, and why. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
+
+**Decision memo**: a short document written to get one decision made: options, trade-offs, a recommendation and a deadline. See [A11.3](../part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md).
 
 **Decoy effect**: a clearly worse option makes a nearby option look like better value. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
 
@@ -255,6 +267,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Diagnosis (strategy)**: a clear explanation of the challenge you face and why it's hard; the first part of Rumelt's kernel. See [A4.2](../part-a/04-strategy-and-vision/02-good-strategy-vs-bad-strategy-the-kernel.md).
 
 **Direct vs indirect competitor**: direct: same job, same customer, similar product. Indirect: a different kind of product solving the same job. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
+
+**Disagree and commit**: voicing disagreement clearly, then fully backing the decision once it is made. See [A11.2](../part-a/11-stakeholder-management-and-com/02-influence-without-authority.md).
 
 **Discovery**: the work of figuring out what to build by understanding problems and testing ideas cheaply before full building. See [A0.1](../part-a/00-the-pm-role/01-what-a-pm-actually-does.md).
 
@@ -307,6 +321,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Eval (evaluation)**: a repeatable test that scores an AI's outputs across many real examples. See [B0.1](../part-b/00-foundations/01-what-makes-ai-products-different.md).
 
 **Example mapping**: a short team session that breaks a story into rules, concrete examples and open questions. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
+
+**Executive summary**: a few lines at the top of a document that a busy reader could act on without reading further. See [A11.3](../part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md).
 
 **Experiment review**: a short, regular check of tests before launch (sizing, unit, logging) and a shared reading of results after. See [A9.3](../part-a/09-experimentation/03-experiment-pitfalls-and-culture.md).
 
@@ -438,6 +454,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Inference**: one run of an AI model to produce an answer; each run has a cost. See [B0.1](../part-b/00-foundations/01-what-makes-ai-products-different.md).
 
+**Influence without authority**: getting people who don't report to you to choose to help, through shared goals, fair exchange and trust. See [A11.2](../part-a/11-stakeholder-management-and-com/02-influence-without-authority.md).
+
 **Initiative (OKRs)**: a piece of work you bet will move a key result, such as a feature or campaign; kept separate from the key results. See [A4.3](../part-a/04-strategy-and-vision/03-okrs-and-goal-setting.md).
 
 **Input metric**: a number your team can move directly that drives a bigger result. See [A8.1](../part-a/08-product-metrics/01-metric-basics-leading-lagging-input-output-vanit.md).
@@ -461,6 +479,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Job story**: a need written as "When [situation], I want to [motivation], so I can [outcome]." See [A1.3](../part-a/01-understanding-users-user-sense/03-personas-and-jobs-to-be-done.md).
 
 **Jobs-to-be-done (JTBD)**: the progress a person is trying to make in a particular situation; they "hire" a product to get it. See [A1.3](../part-a/01-understanding-users-user-sense/03-personas-and-jobs-to-be-done.md).
+
+**Joint escalation**: two people who disagree going together to a shared manager with fair options, instead of going around each other. See [A11.2](../part-a/11-stakeholder-management-and-com/02-influence-without-authority.md).
 
 **Journey map**: a picture of the steps one person takes to reach a goal, with what they do, think and feel at each. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
 
@@ -512,6 +532,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **MDE (minimum detectable effect)**: the smallest effect a test is designed to detect reliably; halving it needs about four times the users. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
 
+**MECE**: mutually exclusive, collectively exhaustive: grouping points so they don't overlap and nothing important is missing. See [A11.3](../part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md).
+
 **Messaging**: the exact words used to express a positioning on a page, in an ad or in a pitch. See [A3.3](../part-a/03-market-research/03-positioning.md).
 
 **Metric tree**: a diagram that breaks one big metric into the smaller metrics that add or multiply up to it. See [A8.2](../part-a/08-product-metrics/02-north-star-metric-and-metric-trees.md).
@@ -537,6 +559,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **MoSCoW**: sorting work for a fixed deadline into Must, Should, Could and Won't have this time. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
 
 **MVP (minimum viable product)**: the smallest thing you can put in front of real users to learn whether they'll use or pay for it (Eric Ries). See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
+
+**Narrative memo (six-pager)**: ideas written in full sentences and paragraphs, read silently at the start of a meeting, instead of slides (Amazon's practice). See [A11.3](../part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md).
 
 **Natural frequency**: how often a user genuinely needs a product (daily, weekly, monthly, yearly); the rhythm at which to measure "active". See [A10.4](../part-a/10-growth-and-go-to-market/04-retention-and-engagement.md).
 
@@ -636,9 +660,13 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Preprint**: a research paper shared publicly (often on arXiv) before formal peer review; fast and useful, but not yet checked. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
 
+**Pre-read**: a document sent before a meeting so the meeting can be spent discussing, not explaining. See [A11.3](../part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md).
+
 **Pretotyping**: Alberto Savoia's term for faking a product cheaply to test whether people will really use it, before building a prototype. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
 
 **Pretraining**: the first, most expensive stage of building an LLM, where it learns to predict the next token across vast amounts of text. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
+
+**Pre-wiring**: meeting key stakeholders one-to-one before a group decision, so concerns are heard early and there are no surprises. See [A11.2](../part-a/11-stakeholder-management-and-com/02-influence-without-authority.md).
 
 **PR/FAQ**: Amazon's working-backwards document: an imagined press release plus FAQs, written before building. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
 
@@ -696,9 +724,13 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **p-value**: how often noise alone would produce a difference at least this big if the change did nothing; not the chance that B is better. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
 
+**Pyramid Principle**: Barbara Minto's method of writing: one main idea first, then grouped supporting points, then evidence. See [A11.3](../part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md).
+
 **RACI**: a table saying, for each task, who is Responsible, Accountable (exactly one), Consulted and Informed. See [A11.1](../part-a/11-stakeholder-management-and-com/01-stakeholder-mapping-and-raci.md).
 
 **RAG (retrieval-augmented generation)**: finding relevant text from your own documents and adding it to the prompt so the model can answer from it. See [B1.2](../part-b/01-building-blocks/02-rag-giving-ai-your-knowledge.md).
+
+**RAG status**: red, amber or green: a traffic-light signal of how a project is doing. See [A11.3](../part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md).
 
 **RAPID**: Bain's decision-role tool: Recommend, Agree, Perform, Input, Decide. See [A11.1](../part-a/11-stakeholder-management-and-com/01-stakeholder-mapping-and-raci.md).
 
@@ -751,6 +783,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Saturation (research)**: the point where new interviews stop teaching you anything new. See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
 
 **Say–do gap**: the difference between what people say they do and what they actually do. See [A1.1](../part-a/01-understanding-users-user-sense/01-building-user-sense-and-empathy.md).
+
+**SCQA**: situation, complication, question, answer: a four-step opening that leads the reader to your main point. See [A11.3](../part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md).
 
 **Screen reader**: software that reads the screen aloud (for example TalkBack on Android, VoiceOver on iPhone) for blind and low-vision users. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
@@ -894,6 +928,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Triggering**: analysing only the users who could actually see a change, so the effect isn't diluted by everyone else. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
 
+**Trust equation**: trust = (credibility + reliability + intimacy) ÷ self-orientation (Maister, Green and Galford). See [A11.2](../part-a/11-stakeholder-management-and-com/02-influence-without-authority.md).
+
 **TTFT (time to first token)**: how long before the first word of an AI answer appears. See [B3.2](../part-b/03-quality/02-ai-product-metrics-and-production-monitoring.md).
 
 **Two-pizza team**: Amazon's idea that a team should be small enough for two pizzas to feed, ideally under ten people. See [A0.2](../part-a/00-the-pm-role/02-product-teams-the-trio-empowered-vs-feature-team.md).
@@ -946,6 +982,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Walking skeleton**: the thinnest version of a product that works end to end, from the first user activity to the last. See [A6.2](../part-a/06-product-design-and-ux/02-user-story-mapping.md).
 
+**Watermelon status**: a project reported green on the outside while it is red on the inside; it destroys trust when it surfaces. See [A11.3](../part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md).
+
 **WCAG**: the W3C's Web Content Accessibility Guidelines; version 2.2 (October 2023) is current, with levels A, AA and AAA. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
 **Whole product**: everything a mainstream customer needs to succeed, beyond the core product: set-up, training, integrations, support. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
@@ -969,6 +1007,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Work item age**: how long an unfinished item has been in progress; a key early warning in Kanban. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
 **Workflow (AI)**: an AI system where your code fixes the steps in advance and the model fills in parts; the simpler alternative to an agent. See [B1.3](../part-b/01-building-blocks/03-agents-tool-use-and-mcp.md).
+
+**Workslop**: AI-generated work that looks polished but doesn't move the task forward, leaving the reader to fix it. See [A11.3](../part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md).
 
 **Wrapper (AI)**: a product that is mostly an interface on top of someone else's AI model, with little of its own underneath. See [B5.2](../part-b/05-strategy-and-business/02-ai-native-strategy-and-moats.md).
 

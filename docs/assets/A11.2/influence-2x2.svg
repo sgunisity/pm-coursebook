@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" font-family="Inter, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Influence strategy 2x2: trust versus alignment with their goals</title>
+  <desc id="d">A two by two grid. Vertical axis is how much they trust you, horizontal axis is how well your ask fits their goals. High trust and high fit: make the ask and agree details. High trust and low fit: find currencies and trade. Low trust and high fit: build credibility with evidence and small kept promises. Low trust and low fit: start with the relationship, or escalate the goal conflict.</desc>
+  <rect width="560" height="440" fill="#ffffff"/>
+  <rect x="80" y="30" width="220" height="170" fill="#F3F4F6" stroke="#9CA3AF"/>
+  <rect x="300" y="30" width="220" height="170" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <rect x="80" y="200" width="220" height="170" fill="#F9FAFB" stroke="#9CA3AF"/>
+  <rect x="300" y="200" width="220" height="170" fill="#F3F4F6" stroke="#9CA3AF"/>
+  <g text-anchor="middle">
+    <text x="190" y="62" font-size="14" font-weight="700" fill="#111827">Trade</text>
+    <text x="190" y="90" font-size="12" fill="#374151">They trust you, but your</text>
+    <text x="190" y="108" font-size="12" fill="#374151">ask isn't their priority.</text>
+    <text x="190" y="134" font-size="12" fill="#374151">Find currencies they value;</text>
+    <text x="190" y="152" font-size="12" fill="#374151">reshape the ask to fit</text>
+    <text x="190" y="170" font-size="12" fill="#374151">their goals.</text>
+
+    <text x="410" y="62" font-size="14" font-weight="700" fill="#4F46E5">Ask and agree</text>
+    <text x="410" y="90" font-size="12" fill="#374151">Trust and fit are both high.</text>
+    <text x="410" y="116" font-size="12" fill="#374151">Make a precise ask, agree</text>
+    <text x="410" y="134" font-size="12" fill="#374151">owners and dates, then</text>
+    <text x="410" y="152" font-size="12" fill="#374151">deliver your side first.</text>
+
+    <text x="190" y="232" font-size="14" font-weight="700" fill="#111827">Repair or escalate</text>
+    <text x="190" y="260" font-size="12" fill="#374151">Low trust, poor fit.</text>
+    <text x="190" y="286" font-size="12" fill="#374151">Start with the relationship.</text>
+    <text x="190" y="304" font-size="12" fill="#374151">If goals truly conflict,</text>
+    <text x="190" y="322" font-size="12" fill="#374151">escalate jointly to the</text>
+    <text x="190" y="340" font-size="12" fill="#374151">person who sets them.</text>
+
+    <text x="410" y="232" font-size="14" font-weight="700" fill="#111827">Earn credibility</text>
+    <text x="410" y="260" font-size="12" fill="#374151">The ask helps them, but they</text>
+    <text x="410" y="278" font-size="12" fill="#374151">doubt you can deliver.</text>
+    <text x="410" y="304" font-size="12" fill="#374151">Show evidence, a prototype,</text>
+    <text x="410" y="322" font-size="12" fill="#374151">and small promises kept.</text>
+  </g>
+  <line x1="80" y1="370" x2="530" y2="370" stroke="#374151" stroke-width="1.5"/>
+  <line x1="80" y1="370" x2="80" y2="25" stroke="#374151" stroke-width="1.5"/>
+  <text x="300" y="398" font-size="13" text-anchor="middle" fill="#374151">How well your ask fits their goals (low → high)</text>
+  <text x="40" y="200" font-size="13" text-anchor="middle" fill="#374151" transform="rotate(-90 40 200)">How much they trust you (low → high)</text>
+</svg>

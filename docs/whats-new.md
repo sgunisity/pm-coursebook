@@ -4,6 +4,12 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 11 Dec 2026 — Two new chapters: influence without authority, and writing and presenting for leaders
+
+- **[A11.2 Influence without authority](part-a/11-stakeholder-management-and-com/02-influence-without-authority.md):** where a PM's power really comes from (French and Raven's bases of power), influence as exchange and the five kinds of currency (Cohen and Bradford), diagnosing a stakeholder's world before you ask, the trust equation, which influence tactics build commitment (Yukl and Tracey), Cialdini's principles used honestly, pre-wiring, disagree and commit, joint escalation, influencing upward, hierarchy and culture, remote influence, the first 90 days, structural conflicts and AI-made evidence, with a WhatsApp-alerts platform-team worked example and the Ather LECCS and Model Context Protocol cases.
+- **[A11.3 Writing and presenting for leaders](part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md):** what leaders need from your updates, BLUF, the Pyramid Principle with SCQA and MECE, choosing the right document, skimmable writing, charts that make one point, memos vs slides (Amazon's six-pagers, Tufte, assertion–evidence slides), presenting in the room, adapting to different leaders, bad news and watermelon status, writing with AI and "workslop", lakh/crore for global audiences and async chat updates, with an EMI-launch email rewrite worked example and the Duolingo AI-first memo and Eternal CEO-letter cases.
+- 20 new glossary terms, two new templates (influence plan, decision memo) and new reading-list entries.
+
 ## 10 Dec 2026 — Two new chapters: retention and engagement, and stakeholder mapping and RACI
 
 - **[A10.4 Retention and engagement](part-a/10-growth-and-go-to-market/04-retention-and-engagement.md):** retention (breadth) vs engagement (depth), measuring at the natural frequency, early, middle and late retention windows, Duolingo's user-state growth model and why current-user retention (CURR) is often the biggest lever, the Hook Model, frequency, breadth and depth, the power user curve, voluntary vs involuntary churn, streaks, notifications as a budget, dark patterns and India's rules, when less engagement is better, the mix effect, B2B retention, the monetisation trade-off and win-back, with a spoken-English app worked example and the Duolingo and Swiggy cases.

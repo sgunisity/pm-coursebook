@@ -525,3 +525,21 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [Atlassian Team Playbook: DACI](https://www.atlassian.com/team-playbook/plays/daci): a free decision-making play with template.
 - [Bain: Who has the D?](https://www.bain.com/insights/who-has-the-d), Paul Rogers and Marcia Blenko: the RAPID decision roles.
 - [PMI: Stakeholder management and RACI](https://www.pmi.org/blog/stakeholder-management-raci) (2026): combining maps and RACI, including AI agents.
+
+## Added with A11.2 Influence without authority
+
+- [Influence Without Authority](https://www.wiley-vch.de/en/areas-interest/finance-economics-law/influence-without-authority-978-1-119-34771-2) (3rd edition, 2017), Allan R. Cohen and David L. Bradford: influence as exchange, and the five currencies.
+- [Influence](https://www.influenceatwork.com/announcement/the-new-revision-of-influence/) (revised edition, 2021), Robert Cialdini: the seven principles of persuasion, including unity.
+- [Getting to Yes](https://www.penguinrandomhouse.com/books/324551/getting-to-yes-by-roger-fisher/9780143118756/), Roger Fisher, William Ury and Bruce Patton: interests not positions, and BATNA.
+- [The Trust Equation: a primer](https://trustedadvisor.com/articles/the-trust-equation-a-primer), Trusted Advisor Associates: credibility, reliability, intimacy and self-orientation.
+- [A PM's guide to influence](https://www.lennysnewsletter.com/p/a-pms-guide-to-influence) (Oct 2024), Jules Walter in Lenny's Newsletter: stakeholder tactics from Google, YouTube and Slack (partly paywalled).
+
+## Added with A11.3 Writing and presenting for leaders
+
+- [The Minto Pyramid Principle](https://barbaraminto.com/), Barbara Minto: answer first, then grouped support.
+- [Storytelling with Data](https://www.storytellingwithdata.com/book), Cole Nussbaumer Knaflic: charts that make one point.
+- [Amazon 2017 letter to shareholders](https://www.aboutamazon.com/news/company-news/2017-letter-to-shareholders): six-page narratives and why great memos take a week or more.
+- [The Cognitive Style of PowerPoint](https://www.edwardtufte.com/notebook/new-edition-of-the-cognitive-style-of-powerpoint/), Edward Tufte: the classic critique of bullet-point thinking.
+- [How little do users read?](https://www.nngroup.com/articles/how-little-do-users-read/), Jakob Nielsen (NN/g): why readers skim and answer-first works.
+</content>
+</invoke>

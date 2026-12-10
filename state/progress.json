@@ -1,6 +1,6 @@
 {
   "status": "building",
-  "next_track": "A",
+  "next_track": "B",
   "chapters": [
     {
       "id": "A0.1",
@@ -468,9 +468,9 @@
       "section": "A11 Stakeholder Management and Communication",
       "title": "Influence without authority",
       "path": "docs/part-a/11-stakeholder-management-and-com/02-influence-without-authority.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-11",
+      "summary": "Influence without authority: French-Raven bases of power (expert, referent, informational); Cohen-Bradford exchange model and five currencies; diagnosing their world; trust equation; Yukl-Tracey tactics (rational persuasion, inspiration, consultation vs pressure); Cialdini principles used honestly; pre-wiring; disagree and commit, joint escalation; structural conflicts; WhatsApp-alerts platform-team worked example; Ather LECCS and MCP cases."
     },
     {
       "id": "A11.3",
@@ -478,9 +478,9 @@
       "section": "A11 Stakeholder Management and Communication",
       "title": "Writing and presenting for leaders",
       "path": "docs/part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-11",
+      "summary": "Writing and presenting for leaders: what leaders need (decide, unblock, warn, trust); BLUF; Minto Pyramid Principle with SCQA and MECE; document types (decision memo, status, narrative, chat); skimmable writing and one-point charts; memos vs slides (Amazon six-pager, Tufte, assertion-evidence); bad news early, watermelon status, AI workslop; EMI-launch email rewrite worked example; Duolingo AI-first memo and Eternal CEO letter cases."
     },
     {
       "id": "A11.4",
@@ -735,11 +735,6 @@
   ],
   "runs": [
     {
-      "date": "2026-12-01",
-      "mode": "DAILY",
-      "did": "Added A5.2 and A5.3 (Part B complete, both from track A)"
-    },
-    {
       "date": "2026-12-02",
       "mode": "DAILY",
       "did": "Added A6.1 and A6.2 (both from track A; Part B complete)"
@@ -783,6 +778,11 @@
       "date": "2026-12-10",
       "mode": "DAILY",
       "did": "Added A10.4 and A11.1 (both from track A; Part B complete)"
+    },
+    {
+      "date": "2026-12-11",
+      "mode": "DAILY",
+      "did": "Added A11.2 and A11.3 (both from track A; Part B complete)"
     }
   ]
 }

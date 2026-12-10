@@ -1100,3 +1100,42 @@ Engagement plan (key stakeholders):
 
 Review the map on: each milestone | after reorgs or leadership changes | after public feedback
 ```
+
+## Influence plan
+
+Fill in before a big ask of someone outside your reporting line. See [A11.2](../part-a/11-stakeholder-management-and-com/02-influence-without-authority.md).
+
+```text
+Person / team:                    My ask (what, how much, by when):
+Must-have vs nice-to-have parts of the ask:
+Their world:  measured on | current pressures | what "yes" costs them | what they worry about | how they like to decide
+Currencies I can honestly offer:  inspiration | task | position | relationship | personal
+Trust today (1-5):  credibility | reliability | intimacy | self-orientation (lower is better)  → one action to improve the weakest
+Pre-wiring order:  supporter first: ____  sceptic next: ____  question to ask: "What would worry you about this?"
+My fallback (BATNA) if they say no:
+If stuck: joint escalation to ____ with options A / B and a decision date
+What I deliver first, and when:
+```
+
+## Decision memo (BLUF)
+
+For any decision you need from a leader. See [A11.3](../part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md).
+
+```text
+Subject: Decision needed by <day, time>: <the decision in a few words>
+
+Recommendation (1-2 lines): <what you recommend> — I need <the decision / action> by <date> because <why the date>.
+
+Why (2-4 non-overlapping reasons, each with a number):
+  1.
+  2.
+  3.
+
+What changed / context (SCQA, 2-3 lines):
+Options considered:  A ____ | B ____ | C ____ (recommended) — with impact, cost and main risk for each
+Risks and how we'll handle them:
+What happens next if you agree (owners, dates):
+Details: <link to doc / data>
+```
+</content>
+</invoke>
