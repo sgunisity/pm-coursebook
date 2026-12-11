@@ -1,6 +1,6 @@
 {
   "status": "building",
-  "next_track": "B",
+  "next_track": "A",
   "chapters": [
     {
       "id": "A0.1",
@@ -488,9 +488,9 @@
       "section": "A11 Stakeholder Management and Communication",
       "title": "Handling conflict and saying no",
       "path": "docs/part-a/11-stakeholder-management-and-com/04-handling-conflict-and-saying-no.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-12",
+      "summary": "Conflict as structural (different scorecards); task/process/relationship/status conflict and the evidence (De Dreu & Weingart; Yuan et al.); Thomas-Kilmann five modes and stakes x relationship picking; positions vs interests, objective criteria, BATNA; facts vs stories (Crucial Conversations), Radical Candor; Ury's positive no (Yes! No. Yes?); joint escalation and disagree and commit; repair; Conflict-to-Clarity routine; custom SAP export worked example with expected value; indirect no in India, saying no upward and to B2B sales, picking battles, chat conflict, trio conflict, AI in hard conversations; Unity Runtime Fee and NRAI vs Zomato/Swiggy cases."
     },
     {
       "id": "A12.1",
@@ -498,9 +498,9 @@
       "section": "A12 Career and Interviews",
       "title": "The PM career ladder and skills",
       "path": "docs/part-a/12-career-and-interviews/01-the-pm-career-ladder-and-skills.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-12",
+      "summary": "PM career ladder (APM to CPO) and what changes: scope, ambiguity, time horizon, leverage; level as scope, autonomy and impact (Cracking the PM Career); Ravi Mehta's 12 competencies in four areas and how weight shifts with seniority; dual track (Ken Norton): group PM/director vs principal PM; entry routes (APM programmes, internal move, MBA, startup); how promotion works (evidence, manager case, calibration, sponsors, brag doc); AI-era skills; competency self-assessment worked example; titles vs levels, specialisations, management as career change, senior PM plateau, inside vs moving, India's leaner market; Airbnb 2023 and Indian PM market cases."
     },
     {
       "id": "A12.2",
@@ -735,11 +735,6 @@
   ],
   "runs": [
     {
-      "date": "2026-12-02",
-      "mode": "DAILY",
-      "did": "Added A6.1 and A6.2 (both from track A; Part B complete)"
-    },
-    {
       "date": "2026-12-03",
       "mode": "DAILY",
       "did": "Added A6.3 and A6.4 (both from track A; Part B complete)"
@@ -783,6 +778,11 @@
       "date": "2026-12-11",
       "mode": "DAILY",
       "did": "Added A11.2 and A11.3 (both from track A; Part B complete)"
+    },
+    {
+      "date": "2026-12-12",
+      "mode": "DAILY",
+      "did": "Added A11.4 and A12.1 (both from track A; Part B complete)"
     }
   ]
 }

@@ -1139,3 +1139,41 @@ Details: <link to doc / data>
 ```
 </content>
 </invoke>
+
+## Positive no and conflict prep card
+
+Fill in before a hard "no" or a tense disagreement. See [A11.4](../part-a/11-stakeholder-management-and-com/04-handling-conflict-and-saying-no.md).
+
+```text
+Their request (position):                     Requested by / by when:
+Conflict type:  task | process | relationship | status
+Mode I'll use (and why):  competing | collaborating | compromising | avoiding | accommodating
+Their likely interests (2-3):                 My interests:
+Criteria we can agree on:  revenue at risk | users affected | strategic fit | legal need | other:
+Options (at least 3, incl. one middle path):  A ____  B ____  C ____
+Expected value / cost of each:
+If it's my call — positive no:
+  Yes! (what I'm protecting, that they also value):
+  No.  (one clear sentence):
+  Yes? (offer, later date, or condition):
+If it's not my call — joint escalation to ____ with options and a decision date ____
+Repair: thank-you / follow-up on result by ____
+```
+
+## PM competency self-assessment
+
+Rate yourself, then compare with your manager. See [A12.1](../part-a/12-career-and-interviews/01-the-pm-career-ladder-and-skills.md).
+
+```text
+Current level:            Target level:            Review date:
+Competency (1-5)              Me   Manager   Next-level bar   Example / evidence
+Execution:  feature specification | product delivery | product quality
+Customer insight:  fluency with data | voice of the customer | UX design
+Strategy:  business outcome ownership | vision and roadmapping | strategic impact
+Influence:  stakeholder management | team leadership | managing up
+Biggest perception gaps (me vs manager):
+Two gaps I'll close:   1. ____  action ____  evidence ____  checkpoint ____
+                       2. ____  action ____  evidence ____  checkpoint ____
+Sponsor(s) who know my work:
+```
+

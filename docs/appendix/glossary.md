@@ -54,6 +54,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Assistive technology**: tools people use to access digital products, such as screen readers, magnifiers, switch controls and voice control. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
+**Associate product manager (APM)**: an entry-level PM, often hired from college or through a structured programme, who owns a feature with close guidance. See [A12.1](../part-a/12-career-and-interviews/01-the-pm-career-ladder-and-skills.md).
+
 **Assumption mapping**: plotting assumptions on importance × evidence to find the riskiest ones to test first (David Bland). See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
 
 **Assumption types (discovery)**: the five kinds of belief a solution depends on: desirability, viability, feasibility, usability and ethical. See [A2.1](../part-a/02-problem-discovery/01-continuous-discovery-and-opportunity-solution-tr.md).
@@ -108,6 +110,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Bottom-up sizing**: estimating a market by counting real buyers and multiplying by what each would pay. See [A3.1](../part-a/03-market-research/01-market-sizing-tam-sam-som.md).
 
+**Brag document**: a running list of your outcomes, with numbers and links, that makes your promotion case easy to write. See [A12.1](../part-a/12-career-and-interviews/01-the-pm-career-ladder-and-skills.md).
+
 **Break-even accuracy**: the AI accuracy below which checking and fixing its output costs more than doing the task by hand. See [B2.1](../part-b/02-discovery-and-design/01-finding-ai-opportunities-and-when-not-to-use-ai.md).
 
 **Build trap**: when a company measures success by how much it ships rather than by the value it creates (Melissa Perri). See [A2.4](../part-a/02-problem-discovery/04-outcomes-over-outputs-escaping-the-build-trap.md).
@@ -120,11 +124,15 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Calibrated trust**: users trust an AI as much as its real accuracy deserves: more where it's good, less where it's weak. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
 
+**Calibration**: meetings where managers compare their people against one standard before final ratings and promotions. See [A12.1](../part-a/12-career-and-interviews/01-the-pm-career-ladder-and-skills.md).
+
 **Canary case**: a known-wrong AI output slipped into a review queue to check that human reviewers still catch errors. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
 
 **Canary release**: sending a small slice of real traffic or users to a new version first, to catch problems before everyone gets it. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
 
 **Capability eval vs regression eval**: a capability eval checks whether the AI can do something hard yet (starts with a low pass rate); a regression eval checks it still does what it used to (should stay near 100%). See [B3.1](../part-b/03-quality/01-evals-the-ai-pm-s-most-important-skill.md).
+
+**Career ladder**: a company's written list of levels and what each one is expected to do. See [A12.1](../part-a/12-career-and-interviews/01-the-pm-career-ladder-and-skills.md).
 
 **Catastrophic forgetting**: a fine-tuned model getting worse at skills it wasn't trained on during fine-tuning. See [B1.4](../part-b/01-building-blocks/04-prompting-vs-rag-vs-fine-tuning-how-to-decide.md).
 
@@ -159,6 +167,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Confidence interval (CI)**: the range of effect sizes that fit your test data; more useful than a p-value because it shows both direction and size. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
 
 **Confidence threshold**: a cut-off score above which the AI acts on its own and below which a human decides. See [B2.3](../part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md).
+
+**Conflict modes (Thomas-Kilmann)**: five ways of handling conflict, set by how assertive and how cooperative you are: competing, collaborating, compromising, avoiding, accommodating. See [A11.4](../part-a/11-stakeholder-management-and-com/04-handling-conflict-and-saying-no.md).
 
 **Consent manager**: a registered company in India that lets people give, manage and withdraw data consent across many apps from one place (DPDP). See [B4.3](../part-b/04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md).
 
@@ -287,6 +297,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Drift**: quality slowly changing over time because users, data or the model changed. See [B3.2](../part-b/03-quality/02-ai-product-metrics-and-production-monitoring.md).
 
 **Drip pricing**: showing a low price first and adding fees step by step until checkout; named as a dark pattern in India's 2023 guidelines. See [A1.4](../part-a/01-understanding-users-user-sense/04-journey-maps-and-empathy-maps.md).
+
+**Dual career path**: separate management and individual-contributor ladders after senior PM, with comparable pay and status. See [A12.1](../part-a/12-career-and-interviews/01-the-pm-career-ladder-and-skills.md).
 
 **Dual-track agile**: discovery (learning what to build) and delivery (building it) running side by side, done by the same team. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
@@ -442,6 +454,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Hypercare**: a period right after launch when the team watches metrics and support closely and fixes issues fast. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
 
+**IC track (individual contributor)**: growing in seniority without managing people, e.g. senior PM to principal PM. See [A12.1](../part-a/12-career-and-interviews/01-the-pm-career-ladder-and-skills.md).
+
 **ICE score**: Impact × Confidence × Ease, each rated 1–10; a quick way to rank small experiments. See [A5.2](../part-a/05-roadmaps-and-prioritisation/02-prioritisation-frameworks-rice-ice-moscow-kano.md).
 
 **Ideal customer profile (ICP)**: a description of the customers who get the most value and are easiest to win and keep. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
@@ -513,6 +527,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Least privilege**: giving an agent or system only the permissions a task needs, and no more. See [B1.3](../part-b/01-building-blocks/03-agents-tool-use-and-mcp.md).
 
 **Lethal trifecta**: an AI agent with private data, exposure to untrusted content and a way to communicate externally: the combination that enables data leaks (Simon Willison). See [B1.3](../part-b/01-building-blocks/03-agents-tool-use-and-mcp.md).
+
+**Level vs title**: level is your real seniority band (scope, pay); title is the name on your profile. They don't always match across companies. See [A12.1](../part-a/12-career-and-interviews/01-the-pm-career-ladder-and-skills.md).
 
 **Little's Law**: for a stable system, average cycle time = average work in progress ÷ average throughput. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
@@ -640,11 +656,15 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Point-of-view (POV) statement**: a design-thinking format for a problem: user + need + insight. See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
 
+**Position vs interest**: a position is what someone says they want; an interest is the need or worry underneath it. Resolving conflict starts with interests. See [A11.4](../part-a/11-stakeholder-management-and-com/04-handling-conflict-and-saying-no.md).
+
 **Positioning**: the context you put a product in so the right customers see why it is the best choice for them. See [A3.3](../part-a/03-market-research/03-positioning.md).
 
 **Positioning map (perceptual map)**: a chart placing options on two dimensions customers care about, to reveal gaps. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
 
 **Positioning statement**: a short internal sentence naming the target customer, need, category, key value, main alternative and key difference. See [A3.3](../part-a/03-market-research/03-positioning.md).
+
+**Positive no**: William Ury's way of refusing: Yes! (to what you protect) No. (clear) Yes? (an offer or condition). See [A11.4](../part-a/11-stakeholder-management-and-com/04-handling-conflict-and-saying-no.md).
 
 **POUR**: the four WCAG principles: content must be Perceivable, Operable, Understandable and Robust. See [A6.4](../part-a/06-product-design-and-ux/04-usability-heuristics-and-accessibility.md).
 
@@ -676,11 +696,17 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Primary metric (OEC)**: the one metric agreed in advance that decides whether a test wins; Kohavi calls it the Overall Evaluation Criterion. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
 
+**Principal PM**: a senior PM on the IC track who owns the hardest, most cross-team product problems without managing a large team. See [A12.1](../part-a/12-career-and-interviews/01-the-pm-career-ladder-and-skills.md).
+
 **Probabilistic**: producing a likely guess that can vary and can be wrong, as most AI does (the opposite of deterministic). See [B0.1](../part-b/00-foundations/01-what-makes-ai-products-different.md).
 
 **Problem space / solution space**: everything about the user's situation and struggle, before a solution is chosen / all the possible ways to solve the chosen problem. See [A6.1](../part-a/06-product-design-and-ux/01-design-thinking-and-the-double-diamond.md).
 
 **Problem statement**: a short, evidence-backed description of who is struggling, in what situation, why, and how you'll know it's fixed, without naming a solution. See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
+
+**Process conflict**: disagreement about how work gets done: who decides, who does what, which deadline. See [A11.4](../part-a/11-stakeholder-management-and-com/04-handling-conflict-and-saying-no.md).
+
+**Product Competency model**: Ravi Mehta's 12 PM competencies in four areas: execution, customer insight, strategy and influencing people. See [A12.1](../part-a/12-career-and-interviews/01-the-pm-career-ladder-and-skills.md).
 
 **Product kata**: Melissa Perri's routine for working towards an outcome: direction, current state, target condition, obstacles, experiments, repeat. See [A2.4](../part-a/02-problem-discovery/04-outcomes-over-outputs-escaping-the-build-trap.md).
 
@@ -746,6 +772,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Reframing**: looking at a problem from a different angle (for example "the wait is annoying" instead of "the elevator is slow") so new solutions appear. See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
 
+**Relationship conflict**: personal friction between people (distrust, feeling disrespected), as opposed to disagreement about the work. See [A11.4](../part-a/11-stakeholder-management-and-com/04-handling-conflict-and-saying-no.md).
+
 **Release slice**: a horizontal line across a story map; everything above it goes into that release. See [A6.2](../part-a/06-product-design-and-ux/02-user-story-mapping.md).
 
 **Repositioning**: deliberately changing a product's frame because the market, the alternatives or the product has changed. See [A3.3](../part-a/03-market-research/03-positioning.md).
@@ -783,6 +811,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Saturation (research)**: the point where new interviews stop teaching you anything new. See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
 
 **Say–do gap**: the difference between what people say they do and what they actually do. See [A1.1](../part-a/01-understanding-users-user-sense/01-building-user-sense-and-empathy.md).
+
+**Scope, autonomy and impact**: the three things that set a PM's level: how big a problem you own, how independently you work, and what changes as a result. See [A12.1](../part-a/12-career-and-interviews/01-the-pm-career-ladder-and-skills.md).
 
 **SCQA**: situation, complication, question, answer: a four-step opening that leads the reader to your main point. See [A11.3](../part-a/11-stakeholder-management-and-com/03-writing-and-presenting-for-leaders.md).
 
@@ -825,6 +855,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Spec-driven development**: building software with AI coding agents from a written spec, then a plan, then small tasks checked by a person. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
 
 **Spike**: a short, time-boxed piece of research to answer a question the team can't yet estimate. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
+
+**Sponsor**: a senior person who actively speaks up for you in promotion and staffing decisions. See [A12.1](../part-a/12-career-and-interviews/01-the-pm-career-ladder-and-skills.md).
 
 **Sprint**: a fixed period of one month or less (usually two weeks) in which a Scrum team builds a usable increment. See [A7.3](../part-a/07-execution-and-delivery/03-agile-scrum-and-kanban.md).
 
@@ -881,6 +913,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Take-home (interview)**: an assignment done outside the interview, such as a short PRD or a prototype link. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
 
 **TAM (total addressable market)**: everyone who could ever pay for this kind of product, if you had no limits. See [A3.1](../part-a/03-market-research/01-market-sizing-tam-sam-som.md).
+
+**Task conflict**: disagreement about the work itself: what to build, which option or data is right. See [A11.4](../part-a/11-stakeholder-management-and-com/04-handling-conflict-and-saying-no.md).
 
 **Team models (design system)**: ways to run a design system: solitary (one team), centralised (a dedicated team) or federated (shared across teams). See [A6.5](../part-a/06-product-design-and-ux/05-working-with-designers-and-design-systems.md).
 

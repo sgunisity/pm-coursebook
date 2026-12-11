@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" width="640" height="500" font-family="Inter, Arial, sans-serif">
+  <title>The five conflict modes plotted on assertiveness and cooperativeness</title>
+  <rect width="640" height="500" fill="#ffffff"/>
+  <!-- axes -->
+  <line x1="90" y1="430" x2="600" y2="430" stroke="#6B7280" stroke-width="2"/>
+  <line x1="90" y1="430" x2="90" y2="30" stroke="#6B7280" stroke-width="2"/>
+  <polygon points="600,430 590,424 590,436" fill="#6B7280"/>
+  <polygon points="90,30 84,40 96,40" fill="#6B7280"/>
+  <text x="345" y="470" font-size="15" text-anchor="middle" fill="#111827">Cooperativeness: meeting THEIR concerns →</text>
+  <text x="40" y="230" font-size="15" text-anchor="middle" fill="#111827" transform="rotate(-90 40 230)">Assertiveness: meeting YOUR concerns →</text>
+  <text x="100" y="452" font-size="12" fill="#6B7280">low</text>
+  <text x="575" y="452" font-size="12" fill="#6B7280">high</text>
+  <!-- grid -->
+  <line x1="345" y1="40" x2="345" y2="430" stroke="#E5E7EB" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <line x1="90" y1="235" x2="600" y2="235" stroke="#E5E7EB" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <!-- competing -->
+  <rect x="115" y="60" width="180" height="90" rx="10" fill="#F3F4F6" stroke="#9CA3AF"/>
+  <text x="205" y="92" font-size="16" font-weight="bold" text-anchor="middle" fill="#111827">Competing</text>
+  <text x="205" y="116" font-size="12" text-anchor="middle" fill="#374151">"My way." Safety, legal,</text>
+  <text x="205" y="133" font-size="12" text-anchor="middle" fill="#374151">ethics, crises</text>
+  <!-- collaborating -->
+  <rect x="395" y="60" width="180" height="90" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="485" y="92" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">Collaborating</text>
+  <text x="485" y="116" font-size="12" text-anchor="middle" fill="#374151">"A better way together."</text>
+  <text x="485" y="133" font-size="12" text-anchor="middle" fill="#374151">High stakes, time to explore</text>
+  <!-- compromising -->
+  <rect x="255" y="190" width="180" height="90" rx="10" fill="#F3F4F6" stroke="#9CA3AF"/>
+  <text x="345" y="222" font-size="16" font-weight="bold" text-anchor="middle" fill="#111827">Compromising</text>
+  <text x="345" y="246" font-size="12" text-anchor="middle" fill="#374151">"Meet halfway." Quick,</text>
+  <text x="345" y="263" font-size="12" text-anchor="middle" fill="#374151">temporary, equal power</text>
+  <!-- avoiding -->
+  <rect x="115" y="320" width="180" height="90" rx="10" fill="#F3F4F6" stroke="#9CA3AF"/>
+  <text x="205" y="352" font-size="16" font-weight="bold" text-anchor="middle" fill="#111827">Avoiding</text>
+  <text x="205" y="376" font-size="12" text-anchor="middle" fill="#374151">"Not now." Trivial issue,</text>
+  <text x="205" y="393" font-size="12" text-anchor="middle" fill="#374151">tempers too hot</text>
+  <!-- accommodating -->
+  <rect x="395" y="320" width="180" height="90" rx="10" fill="#F3F4F6" stroke="#9CA3AF"/>
+  <text x="485" y="352" font-size="16" font-weight="bold" text-anchor="middle" fill="#111827">Accommodating</text>
+  <text x="485" y="376" font-size="12" text-anchor="middle" fill="#374151">"Your way." You're wrong,</text>
+  <text x="485" y="393" font-size="12" text-anchor="middle" fill="#374151">or it matters more to them</text>
+</svg>

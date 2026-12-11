@@ -543,3 +543,20 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [How little do users read?](https://www.nngroup.com/articles/how-little-do-users-read/), Jakob Nielsen (NN/g): why readers skim and answer-first works.
 </content>
 </invoke>
+
+## Added with A11.4 Handling conflict and saying no
+
+- [The Power of a Positive No](https://www.penguinrandomhouse.com/books/182089/the-power-of-a-positive-no-by-william-ury/9780553384260) (2007), William Ury: Yes! No. Yes?, for refusing without damaging the relationship.
+- [Crucial Conversations](https://cruciallearning.com/press/crucial-learning-releases-third-edition-of-acclaimed-bestselling-book-crucial-conversations/) (3rd edition, 2021), Patterson, Grenny, McMillan and Switzler: high-stakes conversations, facts vs stories.
+- [Radical Candor](https://www.radicalcandor.com/), Kim Scott: care personally, challenge directly.
+- [History and validity of the TKI](https://shop.themyersbriggs.com/Products/tki/tki_info.aspx): the five conflict modes (Thomas and Kilmann, 1974).
+- [De Dreu and Weingart (2003)](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Performance/DeDreu_%26_Weingart_2003_Task_versus_Relationship_Conflict.pdf): meta-analysis of task vs relationship conflict.
+
+## Added with A12.1 The PM career ladder and skills
+
+- [Cracking the PM Career](https://crackingthepmcareer.com/) (2021), Jackie Bavaro and Gayle Laakmann McDowell: PM skills and career ladders; level as scope, autonomy and impact.
+- [Empowered](https://www.wiley-vch.de/en/areas-interest/finance-economics-law/empowered-978-1-119-69129-7), Marty Cagan with Chris Jones: how product leaders coach and grow PMs.
+- [The product manager competency model](https://www.reforge.com/blog/product-manager-skills), Ravi Mehta (Reforge): 12 competencies in four areas.
+- [It's time to fight for a dual product management career path](https://www.bringthedonuts.com/essays/dual-product-management-career-path/) (2021), Ken Norton: the case for a real IC track.
+- [State of the tech job market, late 2026](https://www.lennysnewsletter.com/i/224206488/takeaway-4-everybody-now-needs-to-ai), Lenny's Newsletter: PM demand and in-demand skills (partly paywalled).
+

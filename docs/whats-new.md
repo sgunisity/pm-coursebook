@@ -4,6 +4,12 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 12 Dec 2026 — Two new chapters: handling conflict and saying no, and the PM career ladder
+
+- **[A11.4 Handling conflict and saying no](part-a/11-stakeholder-management-and-com/04-handling-conflict-and-saying-no.md):** why PM conflict is structural, task, process and relationship conflict (and what the research says about "good" conflict), the Thomas-Kilmann five conflict modes, positions vs interests, facts vs stories, William Ury's positive no (Yes! No. Yes?), joint escalation and disagree and commit, repair, the indirect no, saying no upward and to B2B sales, picking battles, conflict in chat and inside the trio, and AI in hard conversations, with a custom-SAP-export worked example and the Unity Runtime Fee and NRAI vs Zomato/Swiggy cases.
+- **[A12.1 The PM career ladder and skills](part-a/12-career-and-interviews/01-the-pm-career-ladder-and-skills.md):** the ladder from APM to CPO, what changes at each level (scope, ambiguity, time horizon, leverage), Ravi Mehta's 12 PM competencies, management vs IC tracks, routes into product, how promotions really work, skills that matter more in the AI era, titles vs levels, specialisations, the senior PM plateau, and India's leaner PM market, with a competency self-assessment worked example and the Airbnb 2023 and Indian PM-market cases.
+- 17 new glossary terms, two new templates (positive no and conflict prep card, PM competency self-assessment) and new reading-list entries.
+
 ## 11 Dec 2026 — Two new chapters: influence without authority, and writing and presenting for leaders
 
 - **[A11.2 Influence without authority](part-a/11-stakeholder-management-and-com/02-influence-without-authority.md):** where a PM's power really comes from (French and Raven's bases of power), influence as exchange and the five kinds of currency (Cohen and Bradford), diagnosing a stakeholder's world before you ask, the trust equation, which influence tactics build commitment (Yukl and Tracey), Cialdini's principles used honestly, pre-wiring, disagree and commit, joint escalation, influencing upward, hierarchy and culture, remote influence, the first 90 days, structural conflicts and AI-made evidence, with a WhatsApp-alerts platform-team worked example and the Ather LECCS and Model Context Protocol cases.
