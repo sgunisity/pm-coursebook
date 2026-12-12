@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" font-family="Inter, Arial, sans-serif">
+  <title>Pain point matrix: how often a pain happens versus how bad it is, for hostel students ordering food</title>
+  <rect width="640" height="520" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/>
+    </marker>
+  </defs>
+  <!-- quadrants -->
+  <rect x="90" y="40" width="250" height="200" fill="#F9FAFB" stroke="#D1D5DB"/>
+  <rect x="340" y="40" width="250" height="200" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <rect x="90" y="240" width="250" height="200" fill="#F9FAFB" stroke="#D1D5DB"/>
+  <rect x="340" y="240" width="250" height="200" fill="#F9FAFB" stroke="#D1D5DB"/>
+  <!-- quadrant labels -->
+  <text x="105" y="65" font-size="13" font-weight="bold" fill="#6B7280">Rare but serious</text>
+  <text x="355" y="65" font-size="13" font-weight="bold" fill="#4F46E5">Solve first</text>
+  <text x="105" y="265" font-size="13" font-weight="bold" fill="#6B7280">Ignore for now</text>
+  <text x="355" y="265" font-size="13" font-weight="bold" fill="#6B7280">Frequent but mild</text>
+  <!-- points -->
+  <circle cx="500" cy="100" r="9" fill="#4F46E5"/>
+  <text x="465" y="130" font-size="12" text-anchor="middle" fill="#111827">Fees and minimum orders</text>
+  <text x="465" y="146" font-size="12" text-anchor="middle" fill="#111827">make cheap meals expensive</text>
+  <circle cx="420" cy="190" r="7" fill="#9CA3AF"/>
+  <text x="430" y="215" font-size="12" text-anchor="middle" fill="#374151">Nothing open late nearby</text>
+  <circle cx="190" cy="120" r="7" fill="#9CA3AF"/>
+  <text x="215" y="150" font-size="12" text-anchor="middle" fill="#374151">Hygiene worries about</text>
+  <text x="215" y="166" font-size="12" text-anchor="middle" fill="#374151">unknown cheap outlets</text>
+  <circle cx="470" cy="300" r="7" fill="#9CA3AF"/>
+  <text x="465" y="325" font-size="12" text-anchor="middle" fill="#374151">Group orders are awkward</text>
+  <circle cx="430" cy="380" r="7" fill="#9CA3AF"/>
+  <text x="465" y="405" font-size="12" text-anchor="middle" fill="#374151">Menus hard to compare on price</text>
+  <circle cx="170" cy="360" r="7" fill="#9CA3AF"/>
+  <text x="215" y="390" font-size="12" text-anchor="middle" fill="#374151">Packaging waste</text>
+  <!-- axes -->
+  <line x1="90" y1="460" x2="595" y2="460" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="340" y="490" font-size="14" text-anchor="middle" fill="#111827">How often it happens →</text>
+  <line x1="70" y1="440" x2="70" y2="45" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="40" y="240" font-size="14" text-anchor="middle" fill="#111827" transform="rotate(-90 40 240)">How bad it is →</text>
+</svg>

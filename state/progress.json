@@ -1,6 +1,6 @@
 {
   "status": "building",
-  "next_track": "A",
+  "next_track": "B",
   "chapters": [
     {
       "id": "A0.1",
@@ -508,9 +508,9 @@
       "section": "A12 Career and Interviews",
       "title": "Product sense and design interviews (CIRCLES)",
       "path": "docs/part-a/12-career-and-interviews/02-product-sense-and-design-interviews-circles.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-13",
+      "summary": "Product sense/design interviews: what's scored (empathy, structure, prioritisation, creativity, judgement); CIRCLES (Comprehend, Identify, Report, Cut, List, Evaluate, Summarise) as a quiet checklist; goal and segment first; stories, frequency x severity, ideas of different kinds, trade-offs and metrics; time budget; question shapes; company and seniority differences; AI-era formats; student-food worked example; Swiggy Toing and Google/Meta AI-era interview cases."
     },
     {
       "id": "A12.3",
@@ -518,9 +518,9 @@
       "section": "A12 Career and Interviews",
       "title": "Metrics, estimation and execution interviews",
       "path": "docs/part-a/12-career-and-interviews/03-metrics-estimation-and-execution-interviews.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-13",
+      "summary": "Analytical PM interviews: success metrics (GAME), metric-drop diagnosis (real? internal/external, segment, funnel; DEC), trade-off questions in one unit with guardrails, Fermi estimation (top-down vs bottom-up, sanity checks, lakh/crore), execution scenarios; mix effect, marketplaces, AI metrics, seniority; daily-UPI estimate worked example checked against NPCI; Threads 2023 and Swiggy platform-fee cases."
     },
     {
       "id": "A12.4",
@@ -735,11 +735,6 @@
   ],
   "runs": [
     {
-      "date": "2026-12-03",
-      "mode": "DAILY",
-      "did": "Added A6.3 and A6.4 (both from track A; Part B complete)"
-    },
-    {
       "date": "2026-12-04",
       "mode": "DAILY",
       "did": "Added A6.5 and A7.1 (both from track A; Part B complete)"
@@ -783,6 +778,11 @@
       "date": "2026-12-12",
       "mode": "DAILY",
       "did": "Added A11.4 and A12.1 (both from track A; Part B complete)"
+    },
+    {
+      "date": "2026-12-13",
+      "mode": "DAILY",
+      "did": "Added A12.2 and A12.3 (both from track A; Part B complete)"
     }
   ]
 }

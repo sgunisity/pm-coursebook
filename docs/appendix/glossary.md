@@ -2,9 +2,9 @@
 
 Plain-English meanings of the terms used in this book, A to Z. Each entry links to the chapter where it's explained.
 
-**AARRR (pirate metrics)**: five stages of a customer's life with your product: Acquisition, Activation, Retention, Referral, Revenue. See [A8.3](../part-a/08-product-metrics/03-aarrr-and-google-s-heart-framework.md).
-
 **A/A test**: a test where both groups get the same product, used to check that the testing system and statistics are fair. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
+
+**AARRR (pirate metrics)**: five stages of a customer's life with your product: Acquisition, Activation, Retention, Referral, Revenue. See [A8.3](../part-a/08-product-metrics/03-aarrr-and-google-s-heart-framework.md).
 
 **A/B test (online controlled experiment)**: users are split at random into groups that see different versions, so a difference in a metric can be credited to the change. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
 
@@ -142,6 +142,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Chunk**: a small piece of a document (often a few hundred tokens) stored and retrieved on its own in a RAG system. See [B1.2](../part-b/01-building-blocks/02-rag-giving-ai-your-knowledge.md).
 
+**CIRCLES method**: Lewis C. Lin's seven-step checklist for product design interview questions: Comprehend, Identify, Report, Cut, List, Evaluate, Summarise. See [A12.2](../part-a/12-career-and-interviews/02-product-sense-and-design-interviews-circles.md).
+
 **Clickable prototype**: linked screens in a design tool where taps move between screens, but nothing real happens behind them. See [A6.3](../part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md).
 
 **Code prototype**: a quickly built working app or page (often made with AI tools) that feels real but is not built to production standards. See [A6.3](../part-a/06-product-design-and-ux/03-wireframes-and-prototypes.md).
@@ -237,6 +239,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Data provenance**: where a piece of data came from, under what permission, and what has been done to it. See [B4.1](../part-b/04-data-safety-and-law/01-data-strategy-and-feedback-loops.md).
 
 **DAU / MAU**: daily active users / monthly active users. DAU ÷ MAU shows how often people come back ("stickiness"). See [A8.1](../part-a/08-product-metrics/01-metric-basics-leading-lagging-input-output-vanit.md).
+
+**DEC (metric drop structure)**: an interview checklist for "metric X dropped" questions: Define the change, Explore (real? internal or external? segments, funnel), Conclude with a cause, fix and what to watch. See [A12.3](../part-a/12-career-and-interviews/03-metrics-estimation-and-execution-interviews.md).
 
 **Decision log**: a dated list in a PRD of what was decided, changed or ruled out, and why. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
 
@@ -358,6 +362,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Feature team**: a team handed a roadmap of features to build and judged mainly on shipping them. See [A0.2](../part-a/00-the-pm-role/02-product-teams-the-trio-empowered-vs-feature-team.md).
 
+**Fermi estimate (guesstimate)**: estimating an unknown number by breaking it into smaller pieces you can reasonably guess, then multiplying; named after physicist Enrico Fermi. See [A12.3](../part-a/12-career-and-interviews/03-metrics-estimation-and-execution-interviews.md).
+
 **Few-shot prompting**: including a few worked examples in a prompt to show the model what good output looks like. See [B1.1](../part-b/01-building-blocks/01-prompt-engineering-for-pms.md).
 
 **Fine-tuning**: training an existing model further on your own examples so a behaviour is built into the model. See [B1.4](../part-b/01-building-blocks/04-prompting-vs-rag-vs-fine-tuning-how-to-decide.md).
@@ -382,23 +388,27 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Freemium**: a free-forever plan with limits, with paid plans above it. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
 
+**Frequency × severity**: a way to prioritise pain points: problems that happen often and hurt a lot come first. See [A12.2](../part-a/12-career-and-interviews/02-product-sense-and-design-interviews-circles.md).
+
 **Full-stack builder**: a person who can take a product from idea to launch across PM, design and code, with help from AI tools. See [B6.1](../part-b/06-the-ai-pm-role/01-ai-pm-careers-teams-and-using-ai-in-your-own-pm.md).
 
 **Funnel**: the series of steps a user takes toward a goal, showing how many drop off at each step. See [A8.5](../part-a/08-product-metrics/05-funnels-cohorts-and-retention-curves.md).
+
+**GAME (success metrics structure)**: an interview checklist for "how would you measure success?": Goals, Actions users take, Metrics (primary, inputs, guardrails), Evaluation of those metrics' weaknesses. See [A12.3](../part-a/12-career-and-interviews/03-metrics-estimation-and-execution-interviews.md).
 
 **Generative vs evaluative research**: research to discover problems and opportunities vs research to check whether a specific design works. See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
 
 **Given / When / Then**: a way of writing a test scenario: the starting situation, the action, and the expected result. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
 
+**Golden dataset**: a set of real or realistic test cases with agreed correct answers or pass/fail labels. See [B3.1](../part-b/03-quality/01-evals-the-ai-pm-s-most-important-skill.md).
+
 **Go/no-go**: a short, explicit decision before a release proceeds, with the owners of each readiness area present. See [A7.5](../part-a/07-execution-and-delivery/05-launches-and-release-management.md).
 
-**Golden dataset**: a set of real or realistic test cases with agreed correct answers or pass/fail labels. See [B3.1](../part-b/03-quality/01-evals-the-ai-pm-s-most-important-skill.md).
+**Good–better–best**: three pricing tiers, each a clear step up, so customers pick the one that fits. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
 
 **Goodhart's law**: when a measure becomes a target, people game it and it stops being a good measure. See [A8.1](../part-a/08-product-metrics/01-metric-basics-leading-lagging-input-output-vanit.md).
 
 **Go-to-market (GTM) strategy**: the plan for who you'll sell to first, what you'll say, how they'll buy and start using the product, and in what order you'll expand. See [A10.1](../part-a/10-growth-and-go-to-market/01-go-to-market-strategy.md).
-
-**Good–better–best**: three pricing tiers, each a clear step up, so customers pick the one that fits. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
 
 **GPAI model**: general-purpose AI model: a model that can do many tasks, such as a large language model; its makers have separate duties under the EU AI Act. See [B4.3](../part-b/04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md).
 
@@ -670,9 +680,9 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Power (7 Powers)**: Hamilton Helmer's term for a moat: a benefit to you plus a barrier that stops rivals getting it. See [B5.2](../part-b/05-strategy-and-business/02-ai-native-strategy-and-moats.md).
 
-**Power-interest grid (Mendelow's matrix)**: a 2×2 sorting stakeholders by power and interest into manage closely, keep satisfied, keep informed and monitor. See [A11.1](../part-a/11-stakeholder-management-and-com/01-stakeholder-mapping-and-raci.md).
-
 **Power user curve (L30)**: a histogram of how many users were active on 1, 2 … 30 days in a month; a bump on the right shows a daily habit. See [A10.4](../part-a/10-growth-and-go-to-market/04-retention-and-engagement.md).
+
+**Power-interest grid (Mendelow's matrix)**: a 2×2 sorting stakeholders by power and interest into manage closely, keep satisfied, keep informed and monitor. See [A11.1](../part-a/11-stakeholder-management-and-com/01-stakeholder-mapping-and-raci.md).
 
 **PQL (product-qualified lead)**: a user or account whose behaviour in the product shows they're ready to buy or upgrade. See [A10.2](../part-a/10-growth-and-go-to-market/02-product-led-growth-and-growth-loops.md).
 
@@ -708,6 +718,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Product Competency model**: Ravi Mehta's 12 PM competencies in four areas: execution, customer insight, strategy and influencing people. See [A12.1](../part-a/12-career-and-interviews/01-the-pm-career-ladder-and-skills.md).
 
+**Product design question**: an interview prompt such as "design X for Y" or "improve X" that tests product sense out loud. See [A12.2](../part-a/12-career-and-interviews/02-product-sense-and-design-interviews-circles.md).
+
 **Product kata**: Melissa Perri's routine for working towards an outcome: direction, current state, target condition, obstacles, experiments, repeat. See [A2.4](../part-a/02-problem-discovery/04-outcomes-over-outputs-escaping-the-build-trap.md).
 
 **Product manager (PM)**: the person responsible for deciding what a team builds and why, and for whether it creates value. See [A0.1](../part-a/00-the-pm-role/01-what-a-pm-actually-does.md).
@@ -717,6 +729,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Product owner**: in Scrum, the one person accountable for maximising the value of the team's work; often a hat the PM wears. See [A0.3](../part-a/00-the-pm-role/03-product-vs-project-vs-program-management-types-o.md).
 
 **Product principles**: beliefs that settle trade-offs inside a product, written as real choices (e.g. "trust beats conversion"). See [A4.1](../part-a/04-strategy-and-vision/01-vision-and-mission.md).
+
+**Product sense**: the skill of reliably creating products that have the impact you intended on users, built from empathy and creativity (Jules Walter). See [A12.2](../part-a/12-career-and-interviews/02-product-sense-and-design-interviews-circles.md).
 
 **Product trio**: the PM, designer and tech lead working together as one decision-making team. See [A0.1](../part-a/00-the-pm-role/01-what-a-pm-actually-does.md).
 
@@ -802,11 +816,13 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Rule of Two (agents)**: Meta's guideline that an agent session should have at most two of: untrusted input, sensitive data access, and the ability to act externally. See [B1.3](../part-b/01-building-blocks/03-agents-tool-use-and-mcp.md).
 
-**Sample ratio mismatch (SRM)**: when test groups end up with a different split from the one set (e.g. 52/48 instead of 50/50); a sign the test is broken. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
-
 **SAM (serviceable available market)**: the part of the TAM your product, price, language and reach can serve today. See [A3.1](../part-a/03-market-research/01-market-sizing-tam-sam-som.md).
 
+**Sample ratio mismatch (SRM)**: when test groups end up with a different split from the one set (e.g. 52/48 instead of 50/50); a sign the test is broken. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
+
 **Sandbagging**: setting targets low on purpose so you're sure to hit them. See [A4.3](../part-a/04-strategy-and-vision/03-okrs-and-goal-setting.md).
+
+**Sanity check**: a quick second calculation or comparison with a known figure that tells you whether an estimate is in the right range. See [A12.3](../part-a/12-career-and-interviews/03-metrics-estimation-and-execution-interviews.md).
 
 **Saturation (research)**: the point where new interviews stop teaching you anything new. See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
 
@@ -890,9 +906,9 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Success threshold**: the number, set before a test, that decides whether the assumption passed. See [A2.3](../part-a/02-problem-discovery/03-assumption-testing-prototypes-and-mvps.md).
 
-**Switchback test**: a marketplace test that flips a whole city or zone between versions over time slots, to avoid groups competing for the same supply. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
-
 **Switch interview**: a jobs-to-be-done interview about the moment someone recently switched to or from a product. See [A1.3](../part-a/01-understanding-users-user-sense/03-personas-and-jobs-to-be-done.md).
+
+**Switchback test**: a marketplace test that flips a whole city or zone between versions over time slots, to avoid groups competing for the same supply. See [A9.1](../part-a/09-experimentation/01-a-b-testing-basics.md).
 
 **Switching cost**: what a customer loses or must redo to change products: money, data, learning, risk. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
 
@@ -920,9 +936,9 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Tech spec (engineering design doc)**: the engineers' document explaining how a feature will be built: architecture, data, APIs and risks. See [A7.1](../part-a/07-execution-and-delivery/01-prds-and-specs.md).
 
-**Technical debt (tech debt)**: shortcuts or outdated design in code and systems that make future changes slower, riskier or costlier; a loan that charges interest. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
-
 **Technical debt quadrant**: Martin Fowler's 2x2 of debt: deliberate or inadvertent, reckless or prudent. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
+
+**Technical debt (tech debt)**: shortcuts or outdated design in code and systems that make future changes slower, riskier or costlier; a loan that charges interest. See [A7.4](../part-a/07-execution-and-delivery/04-working-with-engineers-estimates-and-tech-debt.md).
 
 **Temperature**: a setting that controls how varied an AI model's answers are; low is predictable, high is creative. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
 
@@ -956,6 +972,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Trace (AI)**: the full record of one AI interaction: the input, every step and tool call, and the final answer. See [B3.1](../part-b/03-quality/01-evals-the-ai-pm-s-most-important-skill.md).
 
+**Trade-off question**: an interview prompt where two goals conflict (e.g. revenue up, engagement down) and you must reason to a decision with a guardrail. See [A12.3](../part-a/12-career-and-interviews/03-metrics-estimation-and-execution-interviews.md).
+
 **Transformer**: the model design behind almost all modern LLMs, built around "attention" to earlier tokens. See [B0.2](../part-b/00-foundations/02-how-llms-work-for-pms.md).
 
 **Triage (backlog)**: quickly sorting new requests: duplicate or not, which problem, which goal, and now / next / maybe / no. See [A5.3](../part-a/05-roadmaps-and-prioritisation/03-managing-the-backlog-and-saying-no.md).
@@ -986,9 +1004,9 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **User sense**: the trained ability to predict how real users will behave and feel, built from regular contact with them. See [A1.1](../part-a/01-understanding-users-user-sense/01-building-user-sense-and-empathy.md).
 
-**User-state growth model**: a model that puts every user in a state (new, current, at-risk, dormant, resurrected …) and tracks the rates of moving between states. See [A10.4](../part-a/10-growth-and-go-to-market/04-retention-and-engagement.md).
-
 **User story**: a short description of a user need (who, what, why), small enough to build in a few days, plus a conversation and acceptance criteria. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
+
+**User-state growth model**: a model that puts every user in a state (new, current, at-risk, dormant, resurrected …) and tracks the rates of moving between states. See [A10.4](../part-a/10-growth-and-go-to-market/04-retention-and-engagement.md).
 
 **Value-based pricing**: setting the price from the value the customer gets, not from your cost. See [A10.3](../part-a/10-growth-and-go-to-market/03-pricing-and-monetisation.md).
 

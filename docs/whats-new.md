@@ -4,6 +4,12 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 13 Dec 2026 — Two new chapters: product sense interviews (CIRCLES), and metrics, estimation and execution interviews
+
+- **[A12.2 Product sense and design interviews (CIRCLES)](part-a/12-career-and-interviews/02-product-sense-and-design-interviews-circles.md):** what product sense rounds look like and what interviewers score, CIRCLES step by step, choosing a goal and segment first, pain points as stories and the frequency × severity grid, ideas that differ in kind, evaluating and committing, ending with metrics, a time budget, adjusting for "improve X" and "favourite product" questions, company and seniority differences, marketplaces and B2B, AI in answers and AI-era interview formats, ethics and how to practise, with a student-food worked example and the Swiggy Toing and Google/Meta interview-format cases.
+- **[A12.3 Metrics, estimation and execution interviews](part-a/12-career-and-interviews/03-metrics-estimation-and-execution-interviews.md):** the three families of analytical questions, defining success (GAME), diagnosing a metric drop (DEC), trade-off questions, Fermi estimation top-down and bottom-up, doing maths out loud and lakh/crore conversions, execution scenarios, the mix effect, marketplaces, AI product metrics and take-home data exercises, with a daily-UPI-payments worked example checked against NPCI data and the Threads 2023 and Swiggy platform-fee cases.
+- 9 new glossary terms, two new templates (product sense answer sheet, metrics and estimation answer sheet) and new reading-list entries.
+
 ## 12 Dec 2026 — Two new chapters: handling conflict and saying no, and the PM career ladder
 
 - **[A11.4 Handling conflict and saying no](part-a/11-stakeholder-management-and-com/04-handling-conflict-and-saying-no.md):** why PM conflict is structural, task, process and relationship conflict (and what the research says about "good" conflict), the Thomas-Kilmann five conflict modes, positions vs interests, facts vs stories, William Ury's positive no (Yes! No. Yes?), joint escalation and disagree and commit, repair, the indirect no, saying no upward and to B2B sales, picking battles, conflict in chat and inside the trio, and AI in hard conversations, with a custom-SAP-export worked example and the Unity Runtime Fee and NRAI vs Zomato/Swiggy cases.

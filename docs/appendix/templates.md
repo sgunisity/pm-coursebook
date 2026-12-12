@@ -1177,3 +1177,49 @@ Two gaps I'll close:   1. ____  action ____  evidence ____  checkpoint ____
 Sponsor(s) who know my work:
 ```
 
+
+## Product sense answer sheet
+
+A one-page structure for design questions. See [A12.2](../part-a/12-career-and-interviews/02-product-sense-and-design-interviews-circles.md).
+
+```text
+Prompt:
+Comprehend:  goal ____  context / constraints ____  my restatement ____
+Identify:    segments (3) ____ | criteria ____ | chosen segment + why ____
+Report:      user story 1 ____  user story 2 ____  pain points (4) ____
+Cut:         frequency x severity -> chosen pain point ____
+List:        small fix ____ | new feature ____ | new product ____ | bold idea ____
+Evaluate:    impact | effort | risk | goal fit  ->  choice ____  what I'm NOT doing ____
+Summarise:   one-sentence recommendation ____
+Metrics:     success ____  inputs ____  guardrail ____
+Main risk (safety / trust / ethics) and how I'd reduce it:
+```
+
+## Metrics and estimation answer sheet
+
+Checklists for analytical rounds. See [A12.3](../part-a/12-career-and-interviews/03-metrics-estimation-and-execution-interviews.md).
+
+```text
+DEFINE SUCCESS (GAME)
+  Goals (user / business):        Actions users take:
+  Primary metric:   Inputs:        Guardrails:
+  Weakness of my metrics, and how I'd check:
+
+METRIC DROP (DEC)
+  Definition, size, normal swing, sudden or gradual:
+  Is it real? (tracking, releases, second data source)
+  Internal (launches, outages) vs external (festival, weather, rivals, rules):
+  Segments checked:            Funnel step that broke:
+  Top 2 hypotheses + data to test:      Fix + what I'll watch:
+
+ESTIMATE (FERMI)
+  What exactly am I counting, where, per what period?
+  Approach: top-down / bottom-up      Formula:
+  Assumptions + one reason each:
+  Result:        Range:        Most sensitive assumption:
+  Sanity check (second method or known figure):
+
+TRADE-OFF
+  Goal right now:   Both sides in one unit:   Short vs long term:
+  Who is hit hardest (segments):   Decision + guardrail + rollback trigger:
+```

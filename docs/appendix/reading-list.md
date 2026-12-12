@@ -560,3 +560,17 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [It's time to fight for a dual product management career path](https://www.bringthedonuts.com/essays/dual-product-management-career-path/) (2021), Ken Norton: the case for a real IC track.
 - [State of the tech job market, late 2026](https://www.lennysnewsletter.com/i/224206488/takeaway-4-everybody-now-needs-to-ai), Lenny's Newsletter: PM demand and in-demand skills (partly paywalled).
 
+
+## Added with A12.2 Product sense and design interviews (CIRCLES)
+
+- [Decode and Conquer](https://lewis-lin-website.pages.dev/about), Lewis C. Lin: the origin of the CIRCLES method, with worked design answers.
+- [Cracking the PM Interview](https://www.crackingthepmcareer.com/authors), Gayle Laakmann McDowell and Jackie Bavaro: a broad guide to PM interviews.
+- [How to develop product sense](https://www.lennysnewsletter.com/p/product-sense) (2022), Jules Walter on Lenny's Newsletter: product sense as empathy plus creativity.
+- [Product sense: definition](https://nngroup.com/articles/product-sense-definition), Nielsen Norman Group: a UX research view of product sense.
+- [How we hire product managers at Razorpay](https://razorpay.com/unfiltered/how-we-hire-product-managers-and-what-to-expect-in-your-pm-interviews-at-razorpay/): an Indian company's own description of its PM rounds.
+
+## Added with A12.3 Metrics, estimation and execution interviews
+
+- [Meta analytical thinking (execution) interview guide](https://igotanoffer.com/blogs/product-manager/facebook-execution-interview), IGotAnOffer: question types, sample prompts, GAME and DEC.
+- [The art of guessing](https://plus.maths.org/content/art-guessing), Plus Magazine: a friendly introduction to Fermi problems.
+- [LLMs are overconfident: FermiEval](https://arxiv.org/html/2510.26995) (2025, preprint), Stanford: AI models' estimation ranges are too narrow.
