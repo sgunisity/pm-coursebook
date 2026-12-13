@@ -4,6 +4,15 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 14 Dec 2026 — Book complete: all 73 chapters are now live
+
+- The PM & AI PM Coursebook is complete. From now on, the book is kept current with weekly updates every Saturday: dated **Updates** notes at the end of chapters, refreshed "Research happening now" boxes and the living AI research tracker.
+
+## 14 Dec 2026 — Final chapter: behavioural interviews and building a PM portfolio
+
+- **[A12.4 Behavioural interviews and building a PM portfolio](part-a/12-career-and-interviews/04-behavioural-interviews-and-building-a-pm-portfol.md):** why companies judge your future by your past (and what the research says about structured interviews), the competencies interviewers score, STAR, STAR + L and DIGS, saying "I", using numbers and surviving probes, building an 8–12 story bank, re-tagging stories to company values, the questions every loop asks, and PM portfolios for experienced PMs and career switchers; plus the bar by level, framing vs fabrication, confidentiality, Indian context, AI interviewers and running interviews yourself, with a KYC-story worked example and the EY India screening and Shopify AI-memo cases.
+- 5 new glossary terms, a new template (behavioural story bank and STAR card) and new reading-list entries.
+
 ## 13 Dec 2026 — Two new chapters: product sense interviews (CIRCLES), and metrics, estimation and execution interviews
 
 - **[A12.2 Product sense and design interviews (CIRCLES)](part-a/12-career-and-interviews/02-product-sense-and-design-interviews-circles.md):** what product sense rounds look like and what interviewers score, CIRCLES step by step, choosing a goal and segment first, pain points as stories and the frequency × severity grid, ideas that differ in kind, evaluating and committing, ending with metrics, a time budget, adjusting for "improve X" and "favourite product" questions, company and seniority differences, marketplaces and B2B, AI in answers and AI-era interview formats, ethics and how to practise, with a student-food worked example and the Swiggy Toing and Google/Meta interview-format cases.

@@ -94,6 +94,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Beachhead market**: the first small, specific group of customers a product aims to win completely. See [A3.1](../part-a/03-market-research/01-market-sizing-tam-sam-som.md).
 
+**Behavioural interview**: questions about what you actually did in the past ("Tell me about a time when…"), used to predict how you'll act in the job. See [A12.4](../part-a/12-career-and-interviews/04-behavioural-interviews-and-building-a-pm-portfol.md).
+
 **Benchmark (AI)**: a fixed set of test tasks used to compare AI models; useful for shortlisting, not for deciding what ships. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
 
 **Benchmark saturation**: when top models score near 100% on a benchmark, so it can no longer tell them apart. See [B7.1](../part-b/07-living-research-tracker/01-living-research-tracker.md).
@@ -279,6 +281,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 **Deterministic software**: software that gives the same output for the same input every time, because people wrote the rules. See [B2.1](../part-b/02-discovery-and-design/01-finding-ai-opportunities-and-when-not-to-use-ai.md).
 
 **Diagnosis (strategy)**: a clear explanation of the challenge you face and why it's hard; the first part of Rumelt's kernel. See [A4.2](../part-a/04-strategy-and-vision/02-good-strategy-vs-bad-strategy-the-kernel.md).
+
+**DIGS method**: Lewis C. Lin's shape for behavioural answers: Dramatise the situation, Indicate the alternatives, Go through what you did, Summarise the impact. See [A12.4](../part-a/12-career-and-interviews/04-behavioural-interviews-and-building-a-pm-portfol.md).
 
 **Direct vs indirect competitor**: direct: same job, same customer, similar product. Indirect: a different kind of product solving the same job. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
 
@@ -662,6 +666,8 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Platform risk**: the danger that a company you depend on (a model provider, an app store) changes terms, prices, or competes with you. See [B5.2](../part-b/05-strategy-and-business/02-ai-native-strategy-and-moats.md).
 
+**PM portfolio**: 2–4 short written case studies (problem, your role, choices, artefact, result, lesson) that show how you think as a PM. See [A12.4](../part-a/12-career-and-interviews/04-behavioural-interviews-and-building-a-pm-portfol.md).
+
 **PMF collapse**: when a product that had product-market fit loses it, usually because a new technology resets what customers expect. See [A4.4](../part-a/04-strategy-and-vision/04-product-market-fit.md).
 
 **Point-of-view (POV) statement**: a design-thinking format for a problem: user + need + insight. See [A2.2](../part-a/02-problem-discovery/02-framing-the-problem-problem-statements.md).
@@ -884,7 +890,7 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Stakeholder salience**: how much a stakeholder's claim needs attention, judged by power, legitimacy and urgency. See [A11.1](../part-a/11-stakeholder-management-and-com/01-stakeholder-mapping-and-raci.md).
 
-**STAR method**: a shape for behavioural interview answers: situation, task, action, result. See [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
+**STAR method**: a shape for behavioural interview answers: situation, task, action, result; STAR + L adds what you learned. Introduced by DDI in 1974. See [A12.4](../part-a/12-career-and-interviews/04-behavioural-interviews-and-building-a-pm-portfol.md) and [B6.2](../part-b/06-the-ai-pm-role/02-ai-pm-interviews.md).
 
 **Statistical power**: the chance a test detects a real effect of at least the MDE; usually set to 80%. See [A9.2](../part-a/09-experimentation/02-statistics-in-plain-english.md).
 
@@ -892,11 +898,15 @@ Plain-English meanings of the terms used in this book, A to Z. Each entry links 
 
 **Status quo (competitor)**: the customer carrying on with what they do today; often the alternative that wins most deals. See [A3.2](../part-a/03-market-research/02-competitive-analysis.md).
 
+**Story bank**: your prepared set of 8–12 true stories, each mapped to the competencies it can prove. See [A12.4](../part-a/12-career-and-interviews/04-behavioural-interviews-and-building-a-pm-portfol.md).
+
 **Story map (user story map)**: a layout of user stories with the user's journey left to right and priority top to bottom, used to plan releases. See [A6.2](../part-a/06-product-design-and-ux/02-user-story-mapping.md).
 
 **Story points**: a relative size estimate for user stories, useful for one team's planning but harmful as a target or comparison. See [A7.2](../part-a/07-execution-and-delivery/02-user-stories-and-acceptance-criteria.md).
 
 **Story-based interviewing**: asking participants about a specific past event ("Tell me about the last time…") instead of general opinions. See [A1.2](../part-a/01-understanding-users-user-sense/02-user-research-methods-and-interviews.md).
+
+**Structured interview**: every candidate gets the same job-related questions and is scored on the same written scale; among the best predictors of job performance. See [A12.4](../part-a/12-career-and-interviews/04-behavioural-interviews-and-building-a-pm-portfol.md).
 
 **Structured output**: AI output in a fixed, machine-readable shape (such as JSON with named fields) that code can check and use. See [B1.1](../part-b/01-building-blocks/01-prompt-engineering-for-pms.md).
 

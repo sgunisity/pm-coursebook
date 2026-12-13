@@ -574,3 +574,13 @@ More books, newsletters, podcasts and talks are added here as each chapter is wr
 - [Meta analytical thinking (execution) interview guide](https://igotanoffer.com/blogs/product-manager/facebook-execution-interview), IGotAnOffer: question types, sample prompts, GAME and DEC.
 - [The art of guessing](https://plus.maths.org/content/art-guessing), Plus Magazine: a friendly introduction to Fermi problems.
 - [LLMs are overconfident: FermiEval](https://arxiv.org/html/2510.26995) (2025, preprint), Stanford: AI models' estimation ranges are too narrow.
+
+## Added with A12.4 Behavioural interviews and building a PM portfolio
+
+- [The STAR method](https://ddi.com/solutions/behavioral-interviewing/star-method), DDI: the firm that introduced STAR in 1974 with Targeted Selection.
+- [What is the DIGS method?](https://lewis-lin-website.pages.dev/posts/what-is-the-digs-method), Lewis C. Lin: Dramatise, Indicate alternatives, Go through, Summarise.
+- [What is the interviewer looking for?](https://jackiebavaro.substack.com/p/what-is-the-interviewer-looking-for-project-youre-proud-of) (2025), Jackie Bavaro: scope, autonomy and impact by level.
+- [Amazon Leadership Principles interview guide](https://www.aboutamazon.com/news/workplace/amazon-leadership-principles-interview) (2025), About Amazon: STAR, "I" not "we", and data.
+- [Is cognitive ability the best predictor of job performance?](https://www.siop.org/tip-article/is-cognitive-ability-the-best-predictor-of-job-performance), SIOP: Sackett et al.'s 2022 re-analysis, with structured interviews on top.
+- [Voice AI in Firms](https://arxiv.org/abs/2607.28222v2) (2026, preprint), Jabarian and Henkel: a field experiment on AI-run job interviews.
+

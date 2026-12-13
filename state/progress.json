@@ -1,6 +1,6 @@
 {
-  "status": "building",
-  "next_track": "B",
+  "status": "complete",
+  "next_track": "A",
   "chapters": [
     {
       "id": "A0.1",
@@ -528,9 +528,9 @@
       "section": "A12 Career and Interviews",
       "title": "Behavioural interviews and building a PM portfolio",
       "path": "docs/part-a/12-career-and-interviews/04-behavioural-interviews-and-building-a-pm-portfol.md",
-      "status": "todo",
-      "done_on": null,
-      "summary": ""
+      "status": "done",
+      "done_on": "2026-12-14",
+      "summary": "Behavioural interviews and portfolios: past behaviour predicts future (structured interviews top predictor, Sackett 2022); competencies scored (ownership, influence, conflict, ambiguity, failure, data, coaching); STAR (DDI 1974), STAR+L, DIGS; say I, numbers, probes; 8-12 story bank grid; re-tagging to company values (Amazon LPs); portfolio case studies and proof for switchers; level bar, honesty vs fabrication, confidentiality, India BGV, AI interviewers; KYC-story worked example with value estimate; EY India screening and Shopify AI-memo cases."
     },
     {
       "id": "B0.1",
@@ -735,11 +735,6 @@
   ],
   "runs": [
     {
-      "date": "2026-12-04",
-      "mode": "DAILY",
-      "did": "Added A6.5 and A7.1 (both from track A; Part B complete)"
-    },
-    {
       "date": "2026-12-05",
       "mode": "DAILY",
       "did": "Added A7.2 and A7.3 (both from track A; Part B complete)"
@@ -783,6 +778,11 @@
       "date": "2026-12-13",
       "mode": "DAILY",
       "did": "Added A12.2 and A12.3 (both from track A; Part B complete)"
+    },
+    {
+      "date": "2026-12-14",
+      "mode": "DAILY",
+      "did": "Added A12.4 (last chapter; Part B already complete). Book marked complete."
     }
   ]
 }

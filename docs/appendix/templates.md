@@ -1223,3 +1223,26 @@ TRADE-OFF
   Goal right now:   Both sides in one unit:   Short vs long term:
   Who is hit hardest (segments):   Decision + guardrail + rollback trigger:
 ```
+
+## Behavioural story bank and STAR card
+
+Prepare 8–12 true stories; every competency needs at least two. See [A12.4](../part-a/12-career-and-interviews/04-behavioural-interviews-and-building-a-pm-portfol.md).
+
+```text
+STORY BANK GRID (tick what each story can prove)
+  Story | Ownership | Influence | Conflict | Ambiguity | Failure | Data | Coaching
+  ...
+  Gaps (columns with fewer than 2 ticks):
+
+STAR + L CARD (one per story, 5–7 bullets, ~2 minutes out loud)
+  Title:                         Date / role / level:
+  Situation (20 sec, what was at stake):
+  Task (my goal + the constraint):
+  Action (my 2–3 decisions; "I chose X over Y because…"):
+  Result (before → after number; time window):
+  What it was worth (rough business value + assumptions):
+  Learning (what I'd do differently):
+  Probes ready: What did I do? / Options? / Who disagreed? / What next?
+  Confidential details to round or leave out:
+```
+
