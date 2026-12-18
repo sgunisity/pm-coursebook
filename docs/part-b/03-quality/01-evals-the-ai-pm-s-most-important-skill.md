@@ -1,7 +1,7 @@
 ---
 id: B3.1
 title: "Evals: the AI PM's most important skill"
-last_reviewed: 2026-11-21
+last_reviewed: 2026-12-19
 ---
 
 # B3.1 Evals: the AI PM's most important skill
@@ -478,4 +478,4 @@ Pick any AI chatbot you can access (a general assistant, or a support bot on a w
 
 ## Updates
 
-*No updates yet.*
+- **Update, 2026-12-19:** A new kind of model for evals is appearing: small "decision models" that return a probability for a fixed set of answers instead of writing text. Grafana Labs released Gavel-1, which reads an agent session and scores it fail, partial or pass, so teams can send low scores to human review. Grafana's own benchmark claims it beats a general LLM judge at a fraction of the cost, but Grafana also says the benchmark can't be independently reproduced, the scores aren't well calibrated and its smallest model misses many bad sessions ([Grafana](https://grafana.com/blog/introducing-gavel-1/)). NVIDIA released Nemotron 3.5 Decision, an 8B open model that picks from options you supply, for routing, triage and safety checks ([Techzine](https://www.techzine.eu/news/analytics/146613/nvidia-launches-nemotron-3-5-decision-for-rapid-agent-selection/)). **PM lesson:** cheaper judges make it affordable to score every session, not a sample. But a judge is a model too: check it against your own human-labelled examples before you trust its numbers.

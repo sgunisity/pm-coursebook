@@ -4,6 +4,17 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 19 Dec 2026 — Weekly update: agent controls, decision models, full-duplex voice, EU marking deadline
+
+- **[B7.1 Living research tracker](part-b/07-living-research-tracker/01-living-research-tracker.md):** four new items (decision models for judging agents, full-duplex voice, KPMG and EY surveys on agent governance) and the EU Digital Omnibus item brought up to date.
+- **[B1.3 Agents, tool use and MCP](part-b/01-building-blocks/03-agents-tool-use-and-mcp.md):** Meta's Muse agent launches in India with Swiggy, Zomato, MakeMyTrip and other connectors.
+- **[B2.2 AI UX patterns](part-b/02-discovery-and-design/02-ai-ux-patterns-chat-copilot-agent-ambient.md):** Google's full-duplex voice model and what it means for voice UX.
+- **[B2.3 Designing for trust](part-b/02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md):** KPMG finds fewer than half of agent users have tested their off-switch.
+- **[B3.1 Evals](part-b/03-quality/01-evals-the-ai-pm-s-most-important-skill.md):** small "decision models" as cheaper judges, with their caveats.
+- **[B4.2 Responsible AI](part-b/04-data-safety-and-law/02-responsible-ai-safety-and-guardrails.md):** EY's Trust in Agentic AI survey on detection and recovery.
+- **[B4.3 AI regulation](part-b/04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md):** the EU's 2 December 2026 output-marking deadline has passed.
+- **[B5.2 AI-native strategy and moats](part-b/05-strategy-and-business/02-ai-native-strategy-and-moats.md):** WhatsApp restricts rival AI agents ahead of Muse's India launch.
+
 ## 14 Dec 2026 — Book complete: all 73 chapters are now live
 
 - The PM & AI PM Coursebook is complete. From now on, the book is kept current with weekly updates every Saturday: dated **Updates** notes at the end of chapters, refreshed "Research happening now" boxes and the living AI research tracker.

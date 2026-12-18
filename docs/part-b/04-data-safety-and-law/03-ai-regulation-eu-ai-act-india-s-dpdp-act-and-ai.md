@@ -1,7 +1,7 @@
 ---
 id: B4.3
 title: "AI regulation: EU AI Act, India's DPDP Act and AI governance"
-last_reviewed: 2026-11-25
+last_reviewed: 2026-12-19
 ---
 
 # B4.3 AI regulation: EU AI Act, India's DPDP Act and AI governance
@@ -460,4 +460,4 @@ Pick an AI feature you use or know well: for example, an AI photo editor in a so
 
 ## Updates
 
-*No updates yet.*
+- **Update, 2026-12-19:** The 2 December 2026 grace period has now ended. Providers of generative AI systems that were on the EU market before 2 August 2026 must now mark outputs (synthetic audio, images, video and text) in a machine-readable, detectable way under Article 50(2). Systems launched after 2 August 2026 had to comply from day one. The Commission's Code of Practice on marking and labelling AI-generated content (published 31 July 2026) remains voluntary ([Nemko Digital](https://digital.nemko.com/news/eu-ai-act-article-502-marking-deadline-hits-legacy-ai-systems)). **PM lesson:** if your product generates content for EU users, output marking is now a live requirement, not a roadmap item.

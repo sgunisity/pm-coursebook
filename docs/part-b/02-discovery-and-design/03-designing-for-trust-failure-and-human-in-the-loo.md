@@ -1,7 +1,7 @@
 ---
 id: B2.3
 title: "Designing for trust, failure and human-in-the-loop"
-last_reviewed: 2026-11-19
+last_reviewed: 2026-12-19
 ---
 
 # B2.3 Designing for trust, failure and human-in-the-loop
@@ -439,4 +439,4 @@ Pick an AI feature you use (an email reply suggester, a shopping assistant, a ba
 
 ## Updates
 
-*No updates yet.*
+- **Update, 2026-12-19:** A KPMG survey of 300 AI decision-makers at large US public companies (published 14 December 2026) found that among firms using agentic AI, 60% feel confident they could shut down a misbehaving agent, but only 45% have tested this in a live or simulated drill. Only about a third keep complete, auditable records of agent activity ([KPMG](https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html)). **Status:** vendor survey, self-reported. **PM lesson:** a "stop" button you have never pressed is a hope, not a control. Add a kill-switch drill and an action log to your agent launch checklist.

@@ -1,7 +1,7 @@
 ---
 id: B2.2
 title: "AI UX patterns: chat, copilot, agent, ambient"
-last_reviewed: 2026-11-18
+last_reviewed: 2026-12-19
 ---
 
 # B2.2 AI UX patterns: chat, copilot, agent, ambient
@@ -492,4 +492,4 @@ Pick an app you use weekly (a bank, a food app, an email client, a job portal). 
 
 ## Updates
 
-*No updates yet.*
+- **Update, 2026-12-19:** Google released Gemini Live Duplex 1, which it calls its first "full-duplex" model: it can listen, watch your camera and talk at the same time. It gives short listening cues ("mm-hmm") and can interrupt to fix a mistake. A sister model, Gemini Live 1, targets production voice agents in 70+ languages. Google notes Duplex 1 is mainly optimised for English, and all its audio carries a SynthID watermark ([Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)). **PM lesson:** voice is moving from turn-taking (you speak, then it speaks) to real conversation. That changes the UX questions: when should the assistant interrupt, how does the user stop it, and how do you test this in Indian languages before launch?

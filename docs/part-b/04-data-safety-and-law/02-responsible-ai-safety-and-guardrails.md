@@ -1,7 +1,7 @@
 ---
 id: B4.2
 title: "Responsible AI, safety and guardrails"
-last_reviewed: 2026-11-24
+last_reviewed: 2026-12-19
 ---
 
 # B4.2 Responsible AI, safety and guardrails
@@ -486,4 +486,4 @@ Pick an AI feature you know: a shopping assistant, a resume screener, a WhatsApp
 
 ## Updates
 
-*No updates yet.*
+- **Update, 2026-12-19:** EY's first Trust in Agentic AI survey (1,754 senior leaders in 25 countries, designed with Oxford Economics, published December 2026) found that 99% reported at least one agent issue or near miss in the past 12 months, though severity wasn't measured. Only 6% had what EY calls an "agentic chain of control": monitoring, detection and recovery across most or all agents. Organisations with that chain stopped 77% of incorrect agent actions before they took effect, versus 62% for others. EY says these are correlations, not proof of cause ([EY](https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth)). **Status:** self-reported, unweighted survey. **PM lesson:** guardrails aren't only about blocking bad outputs. Plan how you will detect and undo a bad agent action too.

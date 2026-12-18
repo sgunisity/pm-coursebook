@@ -1,13 +1,13 @@
 ---
 id: B7.1
 title: "Living research tracker"
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-19
 ---
 
 # B7.1 Living research tracker
 
 !!! note "This page is refreshed every week"
-    **Last full refresh: 30 November 2026.** Items cover roughly the last 12 months. Older items move out as newer evidence arrives. Every item links to its source and says how solid it is.
+    **Last refresh: 19 December 2026.** Items cover roughly the last 12 months. Older items move out as newer evidence arrives. Every item links to its source and says how solid it is.
 
 ## In one line
 
@@ -157,6 +157,28 @@ Each item lists the date, who did it, the question, what they found, and its sta
 
     **So what for PMs:** adoption is no longer a differentiator; quality and trust are. Falling transparency means you'll learn less from model makers' documents, so your own evals and monitoring matter more ([B3.1](../03-quality/01-evals-the-ai-pm-s-most-important-skill.md)).
 
+!!! info "Small \"decision models\" for judging and routing agents (Grafana, NVIDIA, December 2026)"
+    **Who:** Grafana Labs and NVIDIA. **Date:** 10 and 15–16 December 2026.
+
+    **Question:** Can small, specialised models that pick from fixed options do agent checks (did the task succeed, which tool to use, is this a prompt injection) more cheaply than a general LLM?
+
+    **Finding:** Grafana's Gavel-1 scores agent sessions as fail, partial or pass. On Grafana's internal benchmark it scored 88.2 vs 66.0 for a general model used as a judge, at a fraction of the cost. Grafana itself flags that the benchmark can't be reproduced, scores aren't well calibrated, and its smallest model passes 45% of bad sessions ([Grafana](https://grafana.com/blog/introducing-gavel-1/)). NVIDIA's 8B Nemotron 3.5 Decision returns a probability per option; partner results quoted include 59 of 66 hidden prompt injections caught in a Thoughtworks test ([Techzine](https://www.techzine.eu/news/analytics/146613/nvidia-launches-nemotron-3-5-decision-for-rapid-agent-selection/)).
+
+    **Status:** vendor launches; vendor- and partner-reported numbers; not independently verified.
+
+    **So what for PMs:** scoring every session (not a sample) is becoming affordable. Validate any judge against your own human labels first ([B3.1](../03-quality/01-evals-the-ai-pm-s-most-important-skill.md)).
+
+!!! info "Full-duplex voice: models that listen and talk at once (Google, December 2026)"
+    **Who:** Google. **Date:** 16 December 2026.
+
+    **Question:** Can a voice assistant hold a natural conversation, with interruptions and listening cues, while also watching a camera feed?
+
+    **Finding:** Google says Gemini Live Duplex 1 ranks first on the Artificial Analysis Speech-to-Speech Index and scores 88.4% on Full-Duplex-Bench v1.5. It is mainly optimised for English ([Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)).
+
+    **Status:** company launch; benchmark figures reported by Google.
+
+    **So what for PMs:** expect voice products to shift from turn-taking to real conversation. Test interruption and "stop" behaviour, and test non-English users separately ([B2.2](../02-discovery-and-design/02-ai-ux-patterns-chat-copilot-agent-ambient.md)).
+
 ### Productivity and how people use AI
 
 !!! info "Measuring AI's effect on developers is getting harder (METR, February 2026)"
@@ -216,6 +238,28 @@ Each item lists the date, who did it, the question, what they found, and its sta
 
     **So what for PMs:** a model being robust in one setting tells you little about another. Red-team your own feature in its own setting ([B4.2](../04-data-safety-and-law/02-responsible-ai-safety-and-guardrails.md)).
 
+!!! info "Few companies have tested their agent off-switch (KPMG, December 2026)"
+    **Who:** KPMG US. **Date:** 14 December 2026.
+
+    **Question:** How well are large companies governing the AI agents they already run?
+
+    **Finding:** Among 300 AI decision-makers at US public companies with over $1 billion revenue, 48% use agentic AI. Of those, 60% feel confident they could shut down a misbehaving agent, but only 45% have tested it in a drill. About one-third keep complete, auditable records of agent activity. 83% use third-party AI, but only 51% assess the risks those vendors bring ([KPMG](https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html)).
+
+    **Status:** vendor survey; self-reported; US large companies only.
+
+    **So what for PMs:** add a kill-switch drill and action logging to every agent launch ([B2.3](../02-discovery-and-design/03-designing-for-trust-failure-and-human-in-the-loo.md)).
+
+!!! info "Almost every agent user has had an issue or near miss (EY, December 2026)"
+    **Who:** EY, with Oxford Economics. **Date:** December 2026 (fieldwork July–August 2026).
+
+    **Question:** How much are organisations trusting AI agents with real decisions, and what controls do they have?
+
+    **Finding:** Of 1,754 senior leaders in 25 countries, 41% let agents make or approve material business decisions. 99% reported at least one agent issue or near miss in 12 months (severity not measured). Only 6% have monitoring, detection and recovery across most or all agents. EY says links between controls and results are correlation, not cause ([EY](https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth)).
+
+    **Status:** self-reported, unweighted survey by a consulting firm.
+
+    **So what for PMs:** plan for agents to get things wrong. Detection and recovery are product features, not just compliance work ([B4.2](../04-data-safety-and-law/02-responsible-ai-safety-and-guardrails.md)).
+
 ### Regulation and policy
 
 !!! info "EU AI Act: high-risk rules delayed (Digital Omnibus, June 2026)"
@@ -223,7 +267,7 @@ Each item lists the date, who did it, the question, what they found, and its sta
 
     **What changed:** under the "Digital Omnibus on AI", high-risk rules now apply from **2 December 2027** for stand-alone high-risk systems (Annex III) and **2 August 2028** for AI built into regulated products (Annex I), instead of August 2026. The grace period for marking AI-generated content was shortened, with a new deadline of **2 December 2026**. A new ban covers AI apps that create non-consensual intimate images ("nudification"), due from December 2026. The law enters into force three days after publication in the EU's Official Journal ([EU announcement via EEAS](https://eeas.europa.eu/delegations/chile/artificial-intelligence-council-gives-final-green-light-simplify-and-streamline-rules_en)).
 
-    **Status:** adopted by the Council; check the Official Journal for the final text and date.
+    **Status:** in force since 27 July 2026 (see [B4.3](../04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md)). **December 2026 update:** the 2 December 2026 grace period for marking AI-generated output has now ended for generative AI systems placed on the EU market before 2 August 2026; the Commission's Code of Practice on marking and labelling remains voluntary ([Nemko Digital](https://digital.nemko.com/news/eu-ai-act-article-502-marking-deadline-hits-legacy-ai-systems)).
 
     **So what for PMs:** if you sell into Europe, labelling AI-generated content is the nearest deadline. High-risk work (hiring, credit, education tools) has more time, but not unlimited time ([B4.3](../04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md)).
 
@@ -447,4 +491,5 @@ Pick one item from the tracker above that touches a product you know (your own, 
 
 *Weekly refreshes are logged here, newest first.*
 
+- **19 December 2026:** added decision models for judging and routing agents, full-duplex voice models, KPMG's agent-governance survey and EY's Trust in Agentic AI survey; updated the EU Digital Omnibus item now that the 2 December 2026 marking deadline has passed.
 - **30 November 2026:** tracker created with items on agent task horizons, the AI Index 2026, developer productivity measurement, AI usage patterns, product-team AI use, prompt-injection research, the EU Digital Omnibus and the New Delhi Declaration.

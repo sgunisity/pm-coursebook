@@ -1,7 +1,7 @@
 ---
 id: B5.2
 title: "AI-native strategy and moats"
-last_reviewed: 2026-11-27
+last_reviewed: 2026-12-19
 ---
 
 # B5.2 AI-native strategy and moats
@@ -442,4 +442,4 @@ Pick an AI product you use or know well (an AI coding tool, a writing assistant,
 
 ## Updates
 
-*No updates yet.*
+- **Update, 2026-12-19:** Days before launching its Muse agent in India, Meta restricted rival AI agents, including Instinct and Twin, from operating on WhatsApp, according to [Analytics India Magazine](https://analyticsindiamag.com/ai-news/metas-muse-arrives-in-india-after-whatsapp-restricts-rival-ai-agents) and [Inc42](https://inc42.com/buzz/meta-brings-ai-agent-muse-to-india-after-blocking-rivals-on-whatsapp/). Neither report gives Meta's stated reason. Instinct responded by moving to Telegram, Signal and its own app. **PM lesson:** distribution you rent on someone else's platform is not a moat. If your AI product lives inside a platform that also builds agents, plan a direct channel to your users.
