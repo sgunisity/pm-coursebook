@@ -1,7 +1,7 @@
 ---
 id: B3.1
 title: "Evals: the AI PM's most important skill"
-last_reviewed: 2026-12-19
+last_reviewed: 2026-12-26
 ---
 
 # B3.1 Evals: the AI PM's most important skill
@@ -479,3 +479,4 @@ Pick any AI chatbot you can access (a general assistant, or a support bot on a w
 ## Updates
 
 - **Update, 2026-12-19:** A new kind of model for evals is appearing: small "decision models" that return a probability for a fixed set of answers instead of writing text. Grafana Labs released Gavel-1, which reads an agent session and scores it fail, partial or pass, so teams can send low scores to human review. Grafana's own benchmark claims it beats a general LLM judge at a fraction of the cost, but Grafana also says the benchmark can't be independently reproduced, the scores aren't well calibrated and its smallest model misses many bad sessions ([Grafana](https://grafana.com/blog/introducing-gavel-1/)). NVIDIA released Nemotron 3.5 Decision, an 8B open model that picks from options you supply, for routing, triage and safety checks ([Techzine](https://www.techzine.eu/news/analytics/146613/nvidia-launches-nemotron-3-5-decision-for-rapid-agent-selection/)). **PM lesson:** cheaper judges make it affordable to score every session, not a sample. But a judge is a model too: check it against your own human-labelled examples before you trust its numbers.
+- **Update, 2026-12-26:** A new preprint asks how much reported agent-benchmark progress survives once you account for teams picking the best of many tried configurations. It finds gains on new tasks in familiar environments are much easier to trust than gains on new environments. For example, SWE-bench Verified's 12 code repositories can support only a small amount of such selection when the claim is about new repositories, while a 41-repository multilingual version certified every gain of 25+ points ([arXiv](https://arxiv.org/abs/2612.36344)). **Status:** preprint, single author, not peer-reviewed. **PM lesson:** if you try many prompts or models and keep the best score, that score flatters you. Hold back a fresh test set, spread it across varied situations, and only score the final choice on it.

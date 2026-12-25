@@ -1,7 +1,7 @@
 ---
 id: B4.3
 title: "AI regulation: EU AI Act, India's DPDP Act and AI governance"
-last_reviewed: 2026-12-19
+last_reviewed: 2026-12-26
 ---
 
 # B4.3 AI regulation: EU AI Act, India's DPDP Act and AI governance
@@ -461,3 +461,4 @@ Pick an AI feature you use or know well: for example, an AI photo editor in a so
 ## Updates
 
 - **Update, 2026-12-19:** The 2 December 2026 grace period has now ended. Providers of generative AI systems that were on the EU market before 2 August 2026 must now mark outputs (synthetic audio, images, video and text) in a machine-readable, detectable way under Article 50(2). Systems launched after 2 August 2026 had to comply from day one. The Commission's Code of Practice on marking and labelling AI-generated content (published 31 July 2026) remains voluntary ([Nemko Digital](https://digital.nemko.com/news/eu-ai-act-article-502-marking-deadline-hits-legacy-ai-systems)). **PM lesson:** if your product generates content for EU users, output marking is now a live requirement, not a roadmap item.
+- **Update, 2026-12-26:** On 24 December 2026, MeitY released a consultation paper, "Regulatory Framework for Artificial Intelligence in India", asking whether and how India needs dedicated AI law. It poses 26 questions in six areas (risks and objectives, existing law, obligations and remedies, specific harms, governance and institutional capacity). Comments are due by **31 January 2027** ([The Hans India / PTI](https://www.thehansindia.com/business/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31-1155376)). It also flags liability gaps when AI agents pay, share personal data or give consent for users, and suggests that firms which substantially modify, fine-tune or rebrand an AI system could take on provider-level duties ([Inc42](https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/)). **Status:** consultation, not law. **PM lesson:** if you fine-tune or white-label a model for Indian users, you may one day carry the model maker's obligations. This is a chance to comment, and a signal to keep records of what you changed.

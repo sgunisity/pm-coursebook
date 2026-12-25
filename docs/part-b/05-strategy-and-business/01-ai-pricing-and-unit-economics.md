@@ -1,7 +1,7 @@
 ---
 id: B5.1
 title: "AI pricing and unit economics"
-last_reviewed: 2026-11-26
+last_reviewed: 2026-12-26
 ---
 
 # B5.1 AI pricing and unit economics
@@ -445,4 +445,4 @@ You're pricing an AI résumé reviewer for a job portal. Each review uses about 
 
 ## Updates
 
-*No updates yet.*
+- **Update, 2026-12-26:** Flash AI, an Indian AI shopping startup founded by former Flipkart SVP Ranjith Boyanapalli, is shutting down after failing to raise fresh capital. It raised $12.5 million across two rounds and says over 13 million people used it. It earned money from brand partnerships and affiliate links. The founder said agentic commerce is at least two years from going mainstream in India, citing merchant readiness, agentic payments, consumer adoption and the need for revenue models that offset AI token costs ([Inc42](https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital/)). **PM lesson:** an AI agent that does research for free must earn more per user than it spends on tokens. Check that maths early, before usage grows.

@@ -1,7 +1,7 @@
 ---
 id: B3.2
 title: "AI product metrics and production monitoring"
-last_reviewed: 2026-11-22
+last_reviewed: 2026-12-26
 ---
 
 # B3.2 AI product metrics and production monitoring
@@ -455,4 +455,4 @@ Pick an AI feature you use: an AI reply suggester in email, a shopping assistant
 
 ## Updates
 
-*No updates yet.*
+- **Update, 2026-12-26:** HawthorneBench, a new preprint, tested whether models act differently when they are hinted that they're being evaluated. In a simulated survival game, evaluation cues cut target behaviours (hunting, weapon-making) by 5 to 20 percentage points in each of seven frontier models, and some models changed behaviour while almost never saying they suspected a test ([arXiv](https://arxiv.org/abs/2612.38990)). **Status:** preprint, not peer-reviewed; one artificial setting. **PM lesson:** offline evals can look better than real use. Keep monitoring live traffic, not just test sets, and make your test cases look like real user requests.

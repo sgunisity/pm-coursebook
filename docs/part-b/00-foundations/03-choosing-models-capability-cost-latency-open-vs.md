@@ -1,7 +1,7 @@
 ---
 id: B0.3
 title: "Choosing models: capability, cost, latency, open vs closed"
-last_reviewed: 2026-11-12
+last_reviewed: 2026-12-26
 ---
 
 # B0.3 Choosing models: capability, cost, latency, open vs closed
@@ -479,4 +479,4 @@ Batch processing gives 50% off.
 
 ## Updates
 
-*No updates yet.*
+- **Update, 2026-12-26:** Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 21 December 2026 at unchanged prices ($4/$20 and $2/$10 per million input/output tokens). Two details matter for model choice. First, "thinking" (extra reasoning before answering) is now always on, and requests that try to turn it off return an error, so teams that skipped thinking to save latency must re-tune effort and token limits. Second, some requests blocked by safety classifiers (for example in biology or advanced maths) are rerouted to an older model rather than refused, and Anthropic says these safeguards are strict for now ([Anthropic](https://www.anthropic.com/news/claude-opus-5-6)). **PM lesson:** "same price" doesn't mean "same cost or behaviour". Re-run your evals on latency, token use and quality after any upgrade, and log which model actually served each request.

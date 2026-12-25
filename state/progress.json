@@ -735,11 +735,6 @@
   ],
   "runs": [
     {
-      "date": "2026-12-06",
-      "mode": "DAILY",
-      "did": "Added A7.4 and A7.5 (both from track A; Part B complete)"
-    },
-    {
       "date": "2026-12-07",
       "mode": "DAILY",
       "did": "Added A9.1 and A9.2 (both from track A; Part B complete)"
@@ -783,6 +778,11 @@
       "date": "2026-12-19",
       "mode": "WEEKLY",
       "did": "8 updates: B7.1 tracker refresh; Updates notes in B1.3, B2.2, B2.3, B3.1, B4.2, B4.3, B5.2"
+    },
+    {
+      "date": "2026-12-26",
+      "mode": "WEEKLY",
+      "did": "8 updates: B7.1 tracker refresh; Updates notes in B0.3, B1.3, B3.1, B3.2, B4.2, B4.3, B5.1"
     }
   ]
 }

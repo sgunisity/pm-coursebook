@@ -1,7 +1,7 @@
 ---
 id: B1.3
 title: "Agents, tool use and MCP"
-last_reviewed: 2026-12-19
+last_reviewed: 2026-12-26
 ---
 
 # B1.3 Agents, tool use and MCP
@@ -487,3 +487,4 @@ Cover:
 ## Updates
 
 - **Update, 2026-12-19:** Meta launched its Muse personal agent in India on iOS (Android "coming soon") with 17 brand connectors at launch, including Zomato, Swiggy, Blinkit, MakeMyTrip, ixigo, BookMyShow and Practo. Meta says Muse shows what it is about to do and waits for your approval before a purchase, booking or sent email, and never sees your passwords or payment details. In the same announcement, Swiggy says it was among the first companies to open its commerce stack through MCP ([Meta](https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and)). Press reports differ on details such as WhatsApp access and payments, so check Meta's page. **PM lesson:** if your company exposes an MCP server, a big platform's agent can become a new front door to your product. Decide early which actions you allow, and how confirmation works.
+- **Update, 2026-12-26:** India's MeitY, in a consultation paper released on 24 December 2026, asked who is liable when AI agents initiate payments, share personal data or give consent on a user's behalf. It is examining verifiable agent identities, restricted and revocable permissions, action logs and human approval for consequential actions ([Inc42](https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/)). **Status:** questions for consultation (comments due 31 January 2027), not rules. **PM lesson:** these are the same controls good agent design already needs. Building them now (scoped, revocable permissions, logs, confirm-before-pay) is likely to age well.

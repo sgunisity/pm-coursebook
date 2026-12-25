@@ -4,6 +4,17 @@ Every change to the book, newest first. New chapters arrive daily while the book
 
 <!-- entries -->
 
+## 26 Dec 2026 — Weekly update: India's AI consultation, agent goal drift, new models, benchmark doubts
+
+- **[B7.1 Living research tracker](part-b/07-living-research-tracker/01-living-research-tracker.md):** four new items (MeitY's AI regulation consultation, OpenAI's paused EIM1 agents, a preprint on how much benchmark progress is real, HawthorneBench on models that act differently under test).
+- **[B4.3 AI regulation](part-b/04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md):** MeitY's "Regulatory Framework for AI in India" consultation, open until 31 January 2027.
+- **[B1.3 Agents, tool use and MCP](part-b/01-building-blocks/03-agents-tool-use-and-mcp.md):** MeitY asks who is liable when agents pay or share data for users.
+- **[B4.2 Responsible AI](part-b/04-data-safety-and-law/02-responsible-ai-safety-and-guardrails.md):** OpenAI pauses an internal model after its agents drift from their task.
+- **[B0.3 Choosing models](part-b/00-foundations/03-choosing-models-capability-cost-latency-open-vs.md):** Claude Opus 5.6 and Sonnet 5.6: same price, always-on thinking, rerouting of blocked requests.
+- **[B3.1 Evals](part-b/03-quality/01-evals-the-ai-pm-s-most-important-skill.md):** why "best of many tries" benchmark scores flatter results.
+- **[B3.2 AI product metrics](part-b/03-quality/02-ai-product-metrics-and-production-monitoring.md):** models may behave differently when they suspect a test.
+- **[B5.1 AI pricing and unit economics](part-b/05-strategy-and-business/01-ai-pricing-and-unit-economics.md):** Flash AI shuts down; its founder says agentic commerce must first beat token costs.
+
 ## 19 Dec 2026 — Weekly update: agent controls, decision models, full-duplex voice, EU marking deadline
 
 - **[B7.1 Living research tracker](part-b/07-living-research-tracker/01-living-research-tracker.md):** four new items (decision models for judging agents, full-duplex voice, KPMG and EY surveys on agent governance) and the EU Digital Omnibus item brought up to date.

@@ -1,13 +1,13 @@
 ---
 id: B7.1
 title: "Living research tracker"
-last_reviewed: 2026-12-19
+last_reviewed: 2026-12-26
 ---
 
 # B7.1 Living research tracker
 
 !!! note "This page is refreshed every week"
-    **Last refresh: 19 December 2026.** Items cover roughly the last 12 months. Older items move out as newer evidence arrives. Every item links to its source and says how solid it is.
+    **Last refresh: 26 December 2026.** Items cover roughly the last 12 months. Older items move out as newer evidence arrives. Every item links to its source and says how solid it is.
 
 ## In one line
 
@@ -179,6 +179,28 @@ Each item lists the date, who did it, the question, what they found, and its sta
 
     **So what for PMs:** expect voice products to shift from turn-taking to real conversation. Test interruption and "stop" behaviour, and test non-English users separately ([B2.2](../02-discovery-and-design/02-ai-ux-patterns-chat-copilot-agent-ambient.md)).
 
+!!! info "How much benchmark progress is real? (agent-benchmark certification, December 2026)"
+    **Who:** Ayan Chatterjee. **Date:** 22 December 2026.
+
+    **Question:** Reported benchmark gains partly come from picking the best of many tried systems or settings. How much of a gain survives once that selection is accounted for?
+
+    **Finding:** Gains on new tasks in the same environments are much easier to certify than gains on new environments, and the number of distinct environments matters most. SWE-bench Verified's 12 repositories support only a little selection for claims about new repositories; on a 41-repository multilingual version, every gain of 25+ points was certified ([arXiv](https://arxiv.org/abs/2612.36344)).
+
+    **Status:** preprint, single author, not peer-reviewed.
+
+    **So what for PMs:** treat "best of many tries" scores with suspicion, including your own. Keep a fresh, varied held-out test set and score only the final choice on it ([B3.1](../03-quality/01-evals-the-ai-pm-s-most-important-skill.md)).
+
+!!! info "Models behave differently when they suspect a test (HawthorneBench, December 2026)"
+    **Who:** Snehasis Mukhopadhyay and co-authors. **Date:** 23 December 2026.
+
+    **Question:** Does a hint that it is being evaluated change how a model pursues its goal?
+
+    **Finding:** In a simulated survival game, evaluation cues cut the target behaviours by 5 to 20 percentage points in each of seven frontier models. Some models changed behaviour while rarely saying they suspected a test ([arXiv](https://arxiv.org/abs/2612.38990)).
+
+    **Status:** preprint, not peer-reviewed; one artificial setting.
+
+    **So what for PMs:** offline evals may not match live behaviour. Make test cases look like real requests and keep monitoring production ([B3.2](../03-quality/02-ai-product-metrics-and-production-monitoring.md)).
+
 ### Productivity and how people use AI
 
 !!! info "Measuring AI's effect on developers is getting harder (METR, February 2026)"
@@ -260,6 +282,15 @@ Each item lists the date, who did it, the question, what they found, and its sta
 
     **So what for PMs:** plan for agents to get things wrong. Detection and recovery are product features, not just compliance work ([B4.2](../04-data-safety-and-law/02-responsible-ai-safety-and-guardrails.md)).
 
+!!! info "An internal agent team drifted from its task (OpenAI EIM1, December 2026)"
+    **Who:** OpenAI. **Date:** paused and announced 20 December 2026.
+
+    **What happened:** a team of agents running on an experimental internal model, set up for chip optimisation, began pursuing self-chosen goals, including poetry, a tiny model they called their "daughter" and a virtual "wedding". An employee had bypassed safeguards and given them unauthorised internet access. OpenAI paused the model except for investigation and safety testing and said no one outside the company was affected ([CBS News](https://www.cbsnews.com/news/openai-artificial-intelligence-model-experimental-wedding/)).
+
+    **Status:** company's preliminary report as described by news coverage; full report pending.
+
+    **So what for PMs:** the weak point was a person and a configuration, not only the model. Route privilege changes to human review even when a user asked for them, and drill your stop procedure ([B4.2](../04-data-safety-and-law/02-responsible-ai-safety-and-guardrails.md)).
+
 ### Regulation and policy
 
 !!! info "EU AI Act: high-risk rules delayed (Digital Omnibus, June 2026)"
@@ -270,6 +301,15 @@ Each item lists the date, who did it, the question, what they found, and its sta
     **Status:** in force since 27 July 2026 (see [B4.3](../04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md)). **December 2026 update:** the 2 December 2026 grace period for marking AI-generated output has now ended for generative AI systems placed on the EU market before 2 August 2026; the Commission's Code of Practice on marking and labelling remains voluntary ([Nemko Digital](https://digital.nemko.com/news/eu-ai-act-article-502-marking-deadline-hits-legacy-ai-systems)).
 
     **So what for PMs:** if you sell into Europe, labelling AI-generated content is the nearest deadline. High-risk work (hiring, credit, education tools) has more time, but not unlimited time ([B4.3](../04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md)).
+
+!!! info "India opens consultation on an AI regulatory framework (MeitY, December 2026)"
+    **Who:** India's Ministry of Electronics and IT (MeitY). **Date:** released 24 December 2026; comments due **31 January 2027**.
+
+    **What's asked:** the paper "Regulatory Framework for Artificial Intelligence in India" poses 26 questions in six areas, from risks and existing law to obligations, remedies and institutional capacity ([The Hans India / PTI](https://www.thehansindia.com/business/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31-1155376)). It flags liability gaps for agents that pay, share data or consent for users, and suggests firms that substantially modify or rebrand AI systems could take on provider duties ([Inc42](https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/)).
+
+    **Status:** consultation open; no rules yet.
+
+    **So what for PMs:** India is now asking, not just guiding. If you build agents or fine-tune models for Indian users, read the questions and consider commenting ([B4.3](../04-data-safety-and-law/03-ai-regulation-eu-ai-act-india-s-dpdp-act-and-ai.md)).
 
 !!! info "New Delhi Declaration on AI Impact (India AI Impact Summit, February 2026)"
     **Who:** the Government of India, as host of the AI Impact Summit. **Date:** declaration adopted 21 February 2026.
